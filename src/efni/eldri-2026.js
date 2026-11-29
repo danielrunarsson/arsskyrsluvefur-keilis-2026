@@ -17,7 +17,15 @@ const sida = {
         { t: "p", texti: "Í sumar var líka prófuð **ný leið til að mæla árangur**: í stað stiga fyrir hvert sæti voru lögð saman fjögur bestu punktaskor hvers kylfings." },
         { t: "p", texti: "Vinamótin við jafnaldra okkar í GKG voru á sínum stað, og sumrinu lauk með lokahófi og verðlaunaafhendingu í golfskálanum." }],
       haegri: [
-        { t: "flogg", titill: "Hringir leiknir á mótaröðinni", eining: "hringir", aukastafir: 0, atridi: [{ ar: "2025", gildi: "234" }, { ar: "2026", gildi: "175" }] }] },
+        { t: "motadagatal", titill: "Leikdagar mótaraðarinnar sumarið 2026", atridi: [
+          { dags: "11. júní", stadur: "Hvaleyri" },
+          { dags: "24. júní", stadur: "Leirdalur", merki: "Vinamót" },
+          { dags: "2. júlí", stadur: "Hvaleyri", stada: "fellt" },
+          { dags: "23. júlí", stadur: "Hvaleyri", merki: "Vinamót" },
+          { dags: "6. ágúst", stadur: "Hvaleyri", stada: "fellt" },
+          { dags: "18. ágúst", stadur: "Hvaleyri", stada: "auka" },
+          { dags: "27. ágúst", stadur: "Hvaleyri" },
+          { dags: "10. sept.", stadur: "Hvaleyri" }] }] },
     { t: "mynd", breidd: "full", stada: "center 40%", src: M + "thoka-vid-strondina.jpg", alt: "Þokuslæða yfir grýttri strönd og grænum brautum Hvaleyrarvallar.", texti: "Veðrið lék aðalhlutverkið í sumar" },
 
     // ───────── Lykiltölur ─────────

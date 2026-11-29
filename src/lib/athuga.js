@@ -40,6 +40,8 @@ const BLOKKIR = {
   // Veitingagröf (src/components/Veitingagraf.astro).
   kvittun: ['*titill', '*atridi', '*lysing', 'undirtitill', 'vinsaelast', 'athugasemd', 'kvedja'],
   topplisti: ['*atridi', 'titill', 'snid', 'athugasemd'],
+  // Mótadagatal (src/components/Motadagatal.astro).
+  motadagatal: ['*atridi', 'titill'],
   // Band á heilsíðu (snid: "heilsida" á síðu): blokkir, tveir dálkar (vinstri | haegri) og eftir.
   hluti: ['snid', 'yfirmerking', 'afast', 'blokkir', 'vinstri', 'haegri', 'eftir', 'jafnt', 'midja', 'kort'],
 };
@@ -232,6 +234,13 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
             if (!(a?.heiti ?? a?.ar)) v(bs, `atriði ${j + 1}: heiti (eða ar) vantar`);
             if (!ER_TALA(String(a?.gildi ?? '').replace(/^\+/, ''))) v(bs, `atriði ${j + 1}: gildi á að vera tala, t.d. "63,1" (er ${a?.gildi})`);
             if (b.t === 'skorkort' && !ER_TALA(a?.fyrra ?? '')) v(bs, `atriði ${j + 1}: fyrra á að vera tala (er ${a?.fyrra})`);
+          });
+          break;
+        case 'motadagatal':
+          atr.forEach((a, j) => {
+            if (!/^\d{1,2}\. \S/.test(a?.dags ?? '')) v(bs, `dagur ${j + 1}: dags á að vera t.d. "11. júní" (er ${a?.dags})`);
+            if (!a?.stadur) v(bs, `dagur ${j + 1}: stadur vantar`);
+            if (a?.stada !== undefined && !['haldid', 'fellt', 'auka'].includes(a.stada)) v(bs, `dagur ${j + 1}: stada á að vera haldid, fellt eða auka (er ${a.stada})`);
           });
           break;
         case 'skref':
