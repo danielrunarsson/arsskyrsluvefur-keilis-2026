@@ -238,11 +238,11 @@ staðar. `deila: 1000000` (valkvætt) þýðir að gildi í efnisskránni eru í
 | `skorkort` | `titill`, `lidur`, `ar`, `fyrraAr`, `atridi: [{ heiti, gildi, fyrra }]`, `samtals: { gildi, fyrra }` | Tafla þar sem hver liður er „hola“: súla fyrir árið, strik fyrir fyrra ár, breyting í % |
 | `foss` | `titill`, `atridi: [{ heiti, gildi, heild? }]` | Lóðrétt fossrit (skrunast til hliðar á síma): `heild: true` = staða (upphaf/lok), annars hreyfing (+/−) |
 | `skipting` | `titill`, `atridi: [{ heiti, gildi }]`, `litir: "bjart"`, `merkiFra` (% sem þarf til að merki sjáist inni í stiku, sjálfgefið 12), `aukastafir`, `lina: false` | Heild skipt í hluta: lárétt stika með merkingum og lína með öllum tölum undir |
-| `arasulur` | `titill` (fyrir skjálesara; sýnilegur titill er `h3` á undan), `skyring: false`, `atridi: [{ ar, gildi, aherslu?, aaetlun? }]` | Lóðréttar súlur yfir ár; neikvæð gildi fara niður fyrir núll, `aaetlun` = röndótt |
+| `arasulur` | `titill` (fyrir skjálesara; sýnilegur titill er `h3` á undan), `skyring: false`, `aukastafir` (sjálfgefið 1), `atridi: [{ ar, gildi, aherslu?, aaetlun? }]` | Lóðréttar súlur yfir ár; neikvæð gildi fara niður fyrir núll, `aaetlun` = röndótt |
 | `tolukort` | `atridi: [{ heiti, tala, breyting?, texti? }]` | Lykiltölur í kortum; `breyting` („+11,1%“) græn, neikvæð („−…“) rauð |
 | `skyring` | `atridi: [{ heiti, gerd }]` (gerd: sula, strik, fyrri, aaetlun) | Sameiginleg skýring undir gröfum |
 | `skref` | `atridi: [{ dags, tala, texti, lokid? }]` | Greiðslur/áfangar í tímaröð |
-| `motadagatal` | `titill`, `atridi: [{ dags: "11. júní", stadur, stada?, merki? }]` (stada: `haldid` sjálfgefið, `fellt`, `auka`) | Mótadagatal (`src/components/Motadagatal.astro`): leikdagar sem reitir, fáni á flöt fyrir haldin mót, regnský og yfirstrikuð dagsetning fyrir mót sem féllu niður, gyllt flagg fyrir aukamót; samantekt undir. Góð tilbreyting frá `flogg` í haus síðu |
+| `motadagatal` | `titill`, `atridi: [{ dags: "11. júní", stadur, stada?, merki? }]` eða `atridi: [{ heiti, dags?, stada?, merki?, logo?, logoAlt? }]` (stada: `haldid` sjálfgefið, `fellt`, `auka`, `laust`), `samantekt: [{ stada, texti }]` (valkvætt, annars reiknuð; `[]` = engin samantekt) | Mótadagatal (`src/components/Motadagatal.astro`): leikdagar eða mót sem reitir. Fáni á flöt = haldið, regnský og yfirstrikuð dagsetning = féll niður, gyllt flagg = aukamót, auð flöt með gylltri holu og brotinni línu = `laust` (t.d. mót sem fellur af mótaskrá). Með `heiti` sýnir reiturinn nafn móts (og `dags` smátt fyrir ofan) í stað stórrar dagsetningar. `logo` (`myndir/...`, t.d. merki styrktaraðila eða gyllta Keilismerkið) kemur í stað fánans; `logoAlt` lýsir merkinu, annars er það skraut. Góð tilbreyting frá `flogg` í haus síðu |
 | `hluti` | `snid` (hetja, dokkt, kort, fotur), `yfirmerking`, `afast`, `blokkir`, `vinstri`, `haegri`, `eftir`, `jafnt`, `midja`, `kort` | Band í fullri breidd: blokkir, svo tveir dálkar (hlið við hlið frá 900px, hvor undir öðrum á síma), svo `eftir`. `kort: true` setur hægri dálk í spjald |
 
 Blokkir inni í `hluti` fara í gegnum sömu efnisathugun og aðrar blokkir.
@@ -280,6 +280,12 @@ fjármála- og veitingagröfin og sömu myndir og fjármálakaflinn.
 Síðan „Kvennastarfið“ í Félagsstarfi (slóðin `/kvennastarf/` er óbreytt) er heilsíða í sérskrá (`kvennastarf2026` í
 `efni-2025.js`), byggð á fréttunum „Haustferð Keiliskvenna“ og „Stuð á uppskeruhófi Kvennamótaraðarinnar“ á keilir.is.
 Myndirnar eru úr sömu fréttum, í `src/assets/myndir/kvennastarf-2026/`.
+
+## Mótahald og skemmtanir 2026 (`src/efni/motahald-2026.js`)
+
+Síðan „Mótahald og skemmtanir“ í Félagsstarfi (slóðin `/motahald/` er óbreytt) er heilsíða í sérskrá (`motahald2026` í
+`efni-2025.js`), byggð á skjalinu „Mótamál 2026 og mótaskrá 2027“ og tölum úr mótakerfi Keilis. Hún notar myndir úr
+fjármála- og íþróttakaflanum.
 
 ## Töflur á farsíma
 

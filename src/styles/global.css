@@ -3353,3 +3353,63 @@ html.hreyfing [data-vaxa].synilegt .f-dagatal__regn line {
     font-size: 13px;
   }
 }
+/* Mótadagatal með nöfnum móta (heiti í stað dagsetningar) og laus mót */
+.f-dagatal__heiti {
+  font: 400 17px / 1.15 var(--serif);
+  color: #fff;
+  min-height: 2.3em;
+  display: flex;
+  align-items: center;
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+.f-dagatal--nofn .f-dagatal__listi {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.f-dagatal__laushringur {
+  fill: none;
+  stroke: var(--gull);
+  stroke-width: 1.5;
+}
+.f-dagatal__dagur--laust {
+  border-style: dashed;
+  border-color: var(--gull);
+  background: rgba(174, 148, 83, 0.08);
+}
+.f-dagatal__dagur--laust .f-dagatal__merki {
+  color: #d2bd85;
+}
+.f-dagatal__lykill--laust {
+  background: none;
+  border: 1px dashed var(--gull);
+}
+@media (min-width: 900px) {
+  .f-dagatal__heiti {
+    font-size: 19px;
+  }
+  .f-dagatal--nofn .f-dagatal__listi {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+/* Mótadagatal: merki (styrktaraðila eða Keilis) í stað fánans, dagsetning fyrir ofan nafn */
+.f-dagatal__smadags {
+  margin: 0 0 6px;
+}
+.f-dagatal__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 56px;
+  width: 100%;
+  margin: 10px 0 2px;
+}
+.f-dagatal__logo picture {
+  display: contents;
+}
+.f-dagatal__logo img {
+  max-height: 100%;
+  max-width: 86%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}

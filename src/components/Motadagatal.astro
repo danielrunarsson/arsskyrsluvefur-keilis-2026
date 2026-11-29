@@ -1,31 +1,45 @@
 ---
-// Mótadagatal (blokk `motadagatal`): leikdagar sumarsins sem reitir. Haldin mót fá fána á flöt,
-// mót sem féllu niður fá regnský og yfirstrikaða dagsetningu, aukamót fær gyllt flagg.
+// Mótadagatal (blokk `motadagatal`): leikdagar eða mót sem reitir. Haldin mót fá fána á flöt,
+// mót sem féllu niður fá regnský og yfirstrikaða dagsetningu, aukamót fær gyllt flagg og
+// `laust` (mót sem fellur af mótaskrá) sýnir auða flöt með gylltri holu.
+// Reitur sýnir stóra dagsetningu (`dags`) eða nafn móts (`heiti`, þá er `dags` smátt fyrir ofan).
+// `logo` (mynd í src/assets, t.d. merki styrktaraðila) kemur í stað fánans; `logoAlt` lýsir því.
 // Reitirnir birtast hver á eftir öðrum (data-vaxa); án hreyfingar sjást þeir strax. Sjá README „Mótadagatal“.
+import Mynd from './Mynd.astro';
 const { b } = Astro.props as { b: any };
 
-const STADA: Record<string, string> = { haldid: 'Haldið', fellt: 'Féll niður', auka: 'Aukamót' };
+const STADA: Record<string, string> = { haldid: 'Haldið', fellt: 'Féll niður', auka: 'Aukamót', laust: 'Fellur niður' };
 const dagar = b.atridi.map((a: any, i: number) => {
-  const [dagur, ...rest] = String(a.dags).split(' ');
+  const [dagur, ...rest] = String(a.dags ?? '').split(' ');
   const stada = a.stada ?? 'haldid';
-  return { dagur, manudur: rest.join(' '), stadur: a.stadur, merki: a.merki ?? (stada === 'haldid' ? '' : STADA[stada]), stada, i };
+  return { heiti: a.heiti, logo: a.logo, logoAlt: a.logoAlt, dags: a.dags, dagur, manudur: rest.join(' '), stadur: a.stadur, merki: a.merki ?? (stada === 'haldid' ? '' : STADA[stada]), stada, i };
 });
+const nofn = dagar.some((d: any) => d.heiti);
 const fjoldi = (s: string) => dagar.filter((d: any) => d.stada === s).length;
 const haldin = fjoldi('haldid') + fjoldi('auka');
 const fellt = fjoldi('fellt');
 const auka = fjoldi('auka');
 ---
 
-<figure class="f-dagatal">
+<figure class:list={['f-dagatal', { 'f-dagatal--nofn': nofn }]}>
   {b.titill && <figcaption class="f-dagatal__titill">{b.titill}</figcaption>}
   <ol class="f-dagatal__listi" data-vaxa>
     {dagar.map((d: any) => (
       <li class:list={['f-dagatal__dagur', `f-dagatal__dagur--${d.stada}`]} style={`--i:${d.i}`}>
-        <span class="f-dagatal__dags">
-          <span class="f-dagatal__tala">{d.dagur}</span>
-          <span class="f-dagatal__manudur">{d.manudur}</span>
-        </span>
-        {d.stada === 'fellt' ? (
+        {d.heiti ? (
+          <>
+            {d.dags && <span class="f-dagatal__manudur f-dagatal__smadags">{d.dags}</span>}
+            <span class="f-dagatal__heiti">{d.heiti}</span>
+          </>
+        ) : (
+          <span class="f-dagatal__dags">
+            <span class="f-dagatal__tala">{d.dagur}</span>
+            <span class="f-dagatal__manudur">{d.manudur}</span>
+          </span>
+        )}
+        {d.logo ? (
+          <span class="f-dagatal__logo"><Mynd src={d.logo} alt={d.logoAlt ?? ''} skraut={!d.logoAlt} widths={[160, 320]} sizes="160px" /></span>
+        ) : d.stada === 'fellt' ? (
           <svg class="f-dagatal__takn" viewBox="0 0 40 40" aria-hidden="true">
             <g class="f-dagatal__regn">
               <line x1="13" y1="28" x2="11" y2="33" />
@@ -33,6 +47,12 @@ const auka = fjoldi('auka');
               <line x1="27" y1="28" x2="25" y2="33" />
             </g>
             <path class="f-dagatal__sky" d="M11 25a6 6 0 0 1 1-11.9A8.5 8.5 0 0 1 28.4 12 6.5 6.5 0 0 1 29 25Z" />
+          </svg>
+        ) : d.stada === 'laust' ? (
+          <svg class="f-dagatal__takn" viewBox="0 0 40 40" aria-hidden="true">
+            <ellipse cx="20" cy="33" rx="15" ry="4.5" class="f-dagatal__flot" />
+            <ellipse cx="20" cy="33" rx="4" ry="1.6" class="f-dagatal__hola" />
+            <ellipse cx="20" cy="33" rx="6.5" ry="2.6" class="f-dagatal__laushringur" />
           </svg>
         ) : (
           <svg class="f-dagatal__takn" viewBox="0 0 40 40" aria-hidden="true">
@@ -42,14 +62,22 @@ const auka = fjoldi('auka');
             <path d="M18 7 L30 11 L18 15Z" class="f-dagatal__flagg" />
           </svg>
         )}
-        <span class="f-dagatal__stadur">{d.stadur}</span>
-        {d.merki ? <span class="f-dagatal__merki">{d.merki}</span> : <span class="sr-only">, haldið</span>}
+        {d.stadur && <span class="f-dagatal__stadur">{d.stadur}</span>}
+        {d.merki ? <span class="f-dagatal__merki">{d.merki}</span> : <span class="sr-only">, {nofn ? 'heldur sér' : 'haldið'}</span>}
       </li>
     ))}
   </ol>
-  <p class="f-dagatal__samantekt">
-    <span><i class="f-dagatal__lykill f-dagatal__lykill--haldid" aria-hidden="true" />{haldin} mót haldin</span>
-    {fellt > 0 && <span><i class="f-dagatal__lykill f-dagatal__lykill--fellt" aria-hidden="true" />{fellt} féllu niður</span>}
-    {auka > 0 && <span><i class="f-dagatal__lykill f-dagatal__lykill--auka" aria-hidden="true" />{auka === 1 ? 'þar af eitt aukamót' : `þar af ${auka} aukamót`}</span>}
-  </p>
+  {b.samantekt ? b.samantekt.length > 0 && (
+    <p class="f-dagatal__samantekt">
+      {b.samantekt.map((s: any) => (
+        <span><i class={`f-dagatal__lykill f-dagatal__lykill--${s.stada ?? 'haldid'}`} aria-hidden="true" />{s.texti}</span>
+      ))}
+    </p>
+  ) : (
+    <p class="f-dagatal__samantekt">
+      <span><i class="f-dagatal__lykill f-dagatal__lykill--haldid" aria-hidden="true" />{haldin} mót haldin</span>
+      {fellt > 0 && <span><i class="f-dagatal__lykill f-dagatal__lykill--fellt" aria-hidden="true" />{fellt} féllu niður</span>}
+      {auka > 0 && <span><i class="f-dagatal__lykill f-dagatal__lykill--auka" aria-hidden="true" />{auka === 1 ? 'þar af eitt aukamót' : `þar af ${auka} aukamót`}</span>}
+    </p>
+  )}
 </figure>
