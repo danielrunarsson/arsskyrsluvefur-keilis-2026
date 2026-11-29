@@ -41,7 +41,7 @@ const BLOKKIR = {
   kvittun: ['*titill', '*atridi', '*lysing', 'undirtitill', 'vinsaelast', 'athugasemd', 'kvedja'],
   topplisti: ['*atridi', 'titill', 'snid', 'athugasemd'],
   // Mótadagatal (src/components/Motadagatal.astro).
-  motadagatal: ['*atridi', 'titill'],
+  motadagatal: ['*atridi', 'titill', 'samantekt'],
   // Band á heilsíðu (snid: "heilsida" á síðu): blokkir, tveir dálkar (vinstri | haegri) og eftir.
   hluti: ['snid', 'yfirmerking', 'afast', 'blokkir', 'vinstri', 'haegri', 'eftir', 'jafnt', 'midja', 'kort'],
 };
@@ -238,10 +238,13 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
           break;
         case 'motadagatal':
           atr.forEach((a, j) => {
-            if (!/^\d{1,2}\. \S/.test(a?.dags ?? '')) v(bs, `dagur ${j + 1}: dags á að vera t.d. "11. júní" (er ${a?.dags})`);
-            if (!a?.stadur) v(bs, `dagur ${j + 1}: stadur vantar`);
-            if (a?.stada !== undefined && !['haldid', 'fellt', 'auka'].includes(a.stada)) v(bs, `dagur ${j + 1}: stada á að vera haldid, fellt eða auka (er ${a.stada})`);
+            if (!a?.heiti) {
+              if (!/^\d{1,2}\. \S/.test(a?.dags ?? '')) v(bs, `dagur ${j + 1}: dags á að vera t.d. "11. júní" (er ${a?.dags}), eða notaðu heiti`);
+              if (!a?.stadur) v(bs, `dagur ${j + 1}: stadur vantar`);
+            }
+            if (a?.stada !== undefined && !['haldid', 'fellt', 'auka', 'laust'].includes(a.stada)) v(bs, `reitur ${j + 1}: stada á að vera haldid, fellt, auka eða laust (er ${a.stada})`);
           });
+          (b.samantekt ?? []).forEach((s, j) => { if (!s?.texti) v(bs, `samantekt ${j + 1}: texti vantar`); });
           break;
         case 'skref':
           atr.forEach((a, j) => { if (!a?.tala) v(bs, `skref ${j + 1}: tala verður að vera til`); });

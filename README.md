@@ -242,7 +242,7 @@ staðar. `deila: 1000000` (valkvætt) þýðir að gildi í efnisskránni eru í
 | `tolukort` | `atridi: [{ heiti, tala, breyting?, texti? }]` | Lykiltölur í kortum; `breyting` („+11,1%“) græn, neikvæð („−…“) rauð |
 | `skyring` | `atridi: [{ heiti, gerd }]` (gerd: sula, strik, fyrri, aaetlun) | Sameiginleg skýring undir gröfum |
 | `skref` | `atridi: [{ dags, tala, texti, lokid? }]` | Greiðslur/áfangar í tímaröð |
-| `motadagatal` | `titill`, `atridi: [{ dags: "11. júní", stadur, stada?, merki? }]` (stada: `haldid` sjálfgefið, `fellt`, `auka`) | Mótadagatal (`src/components/Motadagatal.astro`): leikdagar sem reitir, fáni á flöt fyrir haldin mót, regnský og yfirstrikuð dagsetning fyrir mót sem féllu niður, gyllt flagg fyrir aukamót; samantekt undir. Góð tilbreyting frá `flogg` í haus síðu |
+| `motadagatal` | `titill`, `atridi: [{ dags: "11. júní", stadur, stada?, merki? }]` eða `atridi: [{ heiti, dags?, stada?, merki? }]` (stada: `haldid` sjálfgefið, `fellt`, `auka`, `laust`), `samantekt: [{ stada, texti }]` (valkvætt, annars reiknuð) | Mótadagatal (`src/components/Motadagatal.astro`): leikdagar eða mót sem reitir. Fáni á flöt = haldið, regnský og yfirstrikuð dagsetning = féll niður, gyllt flagg = aukamót, auð flöt með gylltri holu og brotinni línu = `laust` (t.d. mót sem fellur af mótaskrá). Með `heiti` sýnir reiturinn nafn móts í stað dagsetningar. Góð tilbreyting frá `flogg` í haus síðu |
 | `hluti` | `snid` (hetja, dokkt, kort, fotur), `yfirmerking`, `afast`, `blokkir`, `vinstri`, `haegri`, `eftir`, `jafnt`, `midja`, `kort` | Band í fullri breidd: blokkir, svo tveir dálkar (hlið við hlið frá 900px, hvor undir öðrum á síma), svo `eftir`. `kort: true` setur hægri dálk í spjald |
 
 Blokkir inni í `hluti` fara í gegnum sömu efnisathugun og aðrar blokkir.

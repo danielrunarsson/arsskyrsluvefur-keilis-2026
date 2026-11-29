@@ -19,7 +19,18 @@ const sida = {
         { t: "p", texti: "Árið 2026 léku **1.752 kylfingar** í þeim mótum mótaskrárinnar sem tölur liggja fyrir um, 122 fleiri en áætlað var." },
         { t: "p", texti: "Í mótaskrá ársins 2027 er stigið skref í átt að því að **forgangsraða félagsmönnum**: mótum fækkar úr 15 í 12 og nýjar reglur gilda um hvenær boðsmót fyrirtækja mega hefjast." }],
       haegri: [
-        { t: "flogg", titill: "Mót á mótaskrá Keilis", eining: "mót", aukastafir: 0, atridi: [{ ar: "2026", gildi: "15" }, { ar: "2027", gildi: "12" }] }] },
+        { t: "motadagatal", titill: "Helgarmótin átta á mótaskrá 2026, og hver þeirra halda sér 2027", atridi: [
+          { heiti: "Meistaramótið" },
+          { heiti: "Opna kvennamótið" },
+          { heiti: "Opna Icewear", stada: "laust", merki: "Fellur niður 2027" },
+          { heiti: "Opna NOCCO", stada: "laust", merki: "Fellur niður 2027" },
+          { heiti: "Opna Kristals" },
+          { heiti: "Minningarmót GFS & KP", stada: "laust", merki: "Fellur niður 2027" },
+          { heiti: "Bændaglíman" },
+          { heiti: "Fyrirtækja­keppnin" }],
+          samantekt: [
+            { stada: "haldid", texti: "5 halda sér 2027" },
+            { stada: "laust", texti: "3 helgar losna fyrir félagsmenn" }] }] },
     { t: "mynd", breidd: "full", stada: "center 45%", src: M + "ahorfendur-vid-sjoinn.jpg", alt: "Áhorfendur fylgja kylfingum eftir braut á sjávarbakkanum, séð úr lofti.", texti: "Mót á Hvaleyrarvelli" },
 
     // ───────── Lykiltölur ─────────
