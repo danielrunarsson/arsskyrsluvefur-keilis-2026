@@ -42,6 +42,8 @@ const BLOKKIR = {
   topplisti: ['*atridi', 'titill', 'snid', 'athugasemd'],
   // Mótadagatal (src/components/Motadagatal.astro).
   motadagatal: ['*atridi', 'titill', 'samantekt'],
+  // Hópur (src/components/Hopur.astro): fólk sem golfkúlur, ein á mann.
+  hopur: ['*tala', 'fyrra', 'fyrraAr', 'titill', 'texti', 'eining', 'lysing', 'dalkar', 'synaTala', 'skyringFast', 'skyringMunur'],
   // Band á heilsíðu (snid: "heilsida" á síðu): blokkir, tveir dálkar (vinstri | haegri) og eftir.
   hluti: ['snid', 'yfirmerking', 'afast', 'blokkir', 'vinstri', 'haegri', 'eftir', 'jafnt', 'midja', 'kort'],
 };
@@ -236,6 +238,12 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
             if (b.t === 'skorkort' && !ER_TALA(a?.fyrra ?? '')) v(bs, `atriði ${j + 1}: fyrra á að vera tala (er ${a?.fyrra})`);
           });
           break;
+        case 'hopur': {
+          const n = Number(String(b.tala ?? '').replace(/\./g, ''));
+          if (!Number.isInteger(n) || n < 1 || n > 600) v(bs, `tala á að vera heil tala 1–600 (er ${b.tala})`);
+          if (b.fyrra !== undefined && !Number.isInteger(Number(String(b.fyrra).replace(/\./g, '')))) v(bs, `fyrra á að vera heil tala (er ${b.fyrra})`);
+          break;
+        }
         case 'motadagatal':
           atr.forEach((a, j) => {
             if (!a?.heiti) {

@@ -1,0 +1,49 @@
+---
+// Hópur (blokk `hopur`): fjöldi fólks sýndur sem golfkúlur, ein kúla á mann. Kúlur sem bættust við
+// frá fyrra ári eru gylltar og birtast síðastar; ef fækkaði eru þær sem vantar sýndar daufar (útlínur).
+// Stór tala telur upp (data-telja), kúlurnar birtast hver á eftir annarri (data-vaxa).
+// Án hreyfingar sést allt strax. Sjá README „Hópur“.
+const { b } = Astro.props as { b: any };
+
+const lesa = (g: unknown) => Number(String(g ?? '').replace(/\./g, '').replace(',', '.')) || 0;
+const tala = Math.round(lesa(b.tala));
+const fyrra = b.fyrra !== undefined ? Math.round(lesa(b.fyrra)) : tala;
+const heild = Math.max(tala, fyrra);
+const dalkar = Number(b.dalkar ?? 13);
+const radir = Math.ceil(heild / dalkar);
+const BIL = 20, R = 7.2;
+const kulur = Array.from({ length: heild }, (_, i) => ({
+  x: (i % dalkar) * BIL + BIL / 2,
+  y: Math.floor(i / dalkar) * BIL + BIL / 2,
+  gerd: i < Math.min(tala, fyrra) ? 'fast' : tala > fyrra ? 'nytt' : 'farid',
+  // Nýjar kúlur koma síðast og hægar, svo augað nemi þær
+  bid: i < Math.min(tala, fyrra) ? i * 6 : Math.min(tala, fyrra) * 6 + 250 + (i - Math.min(tala, fyrra)) * 90,
+}));
+const munur = tala - fyrra;
+const auk = `hopur-${tala}-${fyrra}`; // einkvæmt nafn á litstiglum í SVG
+const eining = b.eining ?? '';
+const lysing = b.lysing ?? `${b.titill ?? ''}: ${tala} ${eining}${b.fyrra !== undefined ? `, ${fyrra} árið ${b.fyrraAr ?? 'áður'}` : ''}.`;
+---
+
+<figure class="f-hopur">
+  <div class="f-hopur__haus">
+    <span class="f-hopur__tala" data-telja>{b.synaTala ?? tala}</span>
+    {b.texti && <span class="f-hopur__texti">{b.texti}</span>}
+  </div>
+  <svg class="f-hopur__kulur" viewBox={`0 0 ${dalkar * BIL} ${radir * BIL}`} role="img" aria-label={lysing} data-vaxa>
+    <defs>
+      <radialGradient id={`${auk}-hv`} cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff" /><stop offset="0.6" stop-color="#ece7dc" /><stop offset="1" stop-color="#b9b2a4" /></radialGradient>
+      <radialGradient id={`${auk}-gu`} cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e3cf98" /><stop offset="0.6" stop-color="#ae9453" /><stop offset="1" stop-color="#7d6834" /></radialGradient>
+    </defs>
+    {kulur.map((k) => (
+      <circle cx={k.x} cy={k.y} r={R} class={`f-hopur__kula f-hopur__kula--${k.gerd}`} fill={k.gerd === 'farid' ? undefined : `url(#${auk}-${k.gerd === 'nytt' ? 'gu' : 'hv'})`} style={`--bid:${k.bid}ms`} />
+    ))}
+  </svg>
+  {b.fyrra !== undefined && munur !== 0 && (
+    <p class="f-hopur__skyring" aria-hidden="true">
+      <span><i class="f-hopur__lykill f-hopur__lykill--fast" />{b.skyringFast ?? `${Math.min(tala, fyrra)} ${eining}`.trim()}</span>
+      <span><i class={`f-hopur__lykill f-hopur__lykill--${munur > 0 ? 'nytt' : 'farid'}`} />{b.skyringMunur ?? `${munur > 0 ? '+' : '−'}${Math.abs(munur)} frá ${b.fyrraAr ?? 'fyrra ári'}`}</span>
+    </p>
+  )}
+  {b.titill && <figcaption class="f-hopur__titill">{b.titill}</figcaption>}
+</figure>
