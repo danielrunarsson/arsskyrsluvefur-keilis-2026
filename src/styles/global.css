@@ -3391,3 +3391,25 @@ html.hreyfing [data-vaxa].synilegt .f-dagatal__regn line {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+/* Mótadagatal: merki (styrktaraðila eða Keilis) í stað fánans, dagsetning fyrir ofan nafn */
+.f-dagatal__smadags {
+  margin: 0 0 6px;
+}
+.f-dagatal__logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 56px;
+  width: 100%;
+  margin: 10px 0 2px;
+}
+.f-dagatal__logo picture {
+  display: contents;
+}
+.f-dagatal__logo img {
+  max-height: 100%;
+  max-width: 86%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}

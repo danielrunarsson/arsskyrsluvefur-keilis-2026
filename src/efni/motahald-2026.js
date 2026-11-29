@@ -6,6 +6,7 @@
 
 const M = "myndir/fjarmal-2026/"; // sömu myndir og í fjármálakaflanum
 const I = "myndir/ithrottir-2026/";
+const MK = "myndir/motahald-2026/merki/"; // merki styrktaraðila og Keilis (gyllt) í mótadagatalinu
 
 const sida = {
   slug: "motahald", kafli: "felagsstarf", heiti: "Mótahald og skemmtanir", snid: "heilsida",
@@ -19,18 +20,15 @@ const sida = {
         { t: "p", texti: "Árið 2026 léku **1.752 kylfingar** í þeim mótum mótaskrárinnar sem tölur liggja fyrir um, 122 fleiri en áætlað var." },
         { t: "p", texti: "Í mótaskrá ársins 2027 er stigið skref í átt að því að **forgangsraða félagsmönnum**: mótum fækkar úr 15 í 12 og nýjar reglur gilda um hvenær boðsmót fyrirtækja mega hefjast." }],
       haegri: [
-        { t: "motadagatal", titill: "Helgarmótin átta á mótaskrá 2026, og hver þeirra halda sér 2027", atridi: [
-          { heiti: "Meistaramótið" },
-          { heiti: "Opna kvennamótið" },
-          { heiti: "Opna Icewear", stada: "laust", merki: "Fellur niður 2027" },
-          { heiti: "Opna NOCCO", stada: "laust", merki: "Fellur niður 2027" },
-          { heiti: "Opna Kristals" },
-          { heiti: "Minningarmót GFS & KP", stada: "laust", merki: "Fellur niður 2027" },
-          { heiti: "Bændaglíman" },
-          { heiti: "Fyrirtækja­keppnin" }],
-          samantekt: [
-            { stada: "haldid", texti: "5 halda sér 2027" },
-            { stada: "laust", texti: "3 helgar losna fyrir félagsmenn" }] }] },
+        { t: "motadagatal", titill: "Helgarmótin á mótaskrá Keilis 2026", samantekt: [], atridi: [
+          { dags: "13. júní", heiti: "Opna Kristals", logo: MK + "kristall.png", logoAlt: "Merki Kristals" },
+          { dags: "28. júní", heiti: "Minningarmót GFS & KP", logo: MK + "keilir-gull.png" },
+          { dags: "5.–11. júlí", heiti: "Meistaramótið", logo: MK + "keilir-gull.png" },
+          { dags: "1. ágúst", heiti: "Opna Icewear", logo: MK + "icewear.png", logoAlt: "Merki Icewear" },
+          { dags: "15. ágúst", heiti: "Opna kvennamótið", logo: MK + "keilir-gull.png" },
+          { dags: "5. september", heiti: "Fyrirtækja­keppnin", logo: MK + "bmw.png", logoAlt: "Merki BMW" },
+          { dags: "19. september", heiti: "Opna NOCCO", logo: MK + "nocco.png", logoAlt: "Merki NOCCO" },
+          { dags: "10. október", heiti: "Bændaglíman", logo: MK + "keilir-gull.png" }] }] },
     { t: "mynd", breidd: "full", stada: "center 45%", src: M + "ahorfendur-vid-sjoinn.jpg", alt: "Áhorfendur fylgja kylfingum eftir braut á sjávarbakkanum, séð úr lofti.", texti: "Mót á Hvaleyrarvelli" },
 
     // ───────── Lykiltölur ─────────
