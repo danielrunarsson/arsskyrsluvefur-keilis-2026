@@ -1464,6 +1464,16 @@ html.hreyfing [data-vaxa].synilegt .b-sulur__sula {
   }
 }
 
+/* Glærusýning (`kynning`): forsíða kynningarinnar á röndóttum grunni, miðjuð, ekki skorin. */
+.b-kynning__forskodun {
+  height: auto;
+  min-height: 220px;
+  padding: 24px 20px;
+}
+.b-kynning__sida {
+  width: min(100%, 320px);
+}
+
 /* Fólk og nöfn */
 .b-folk,
 .b-nofn {
@@ -1753,6 +1763,14 @@ html.hreyfing [data-vaxa].synilegt .b-sulur__sula {
   }
   .b-pdf__titill {
     font-size: 26px;
+  }
+  .b-kynning__forskodun {
+    height: auto;
+    min-height: 300px;
+    padding: 32px 28px;
+  }
+  .b-kynning__sida {
+    width: min(100%, 460px);
   }
   .b-folk__listi {
     grid-template-columns: repeat(2, minmax(0, 1fr));

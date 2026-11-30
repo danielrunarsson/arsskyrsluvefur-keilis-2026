@@ -21,6 +21,7 @@ const BLOKKIR = {
   tafla: ['*dalkar', '*radir', 'titill', 'snid'],
   sulur: ['*titill', '*atridi', 'eining', 'hlutfallAf', 'ar', 'fyrraAr'],
   pdf: ['*titill', '*src', 'staerd'],
+  kynning: ['*titill', '*src', '*mynd', 'alt', 'fjoldi'],
   folk: ['*titill', '*atridi'],
   nofn: ['*titill', '*atridi'],
   nefndir: ['*atridi'],
@@ -296,6 +297,16 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
             if (!til(a?.slug)) v(bs, `tengill „${a?.heiti}“ vísar á síðu sem er ekki til: „${a?.slug}“${uppastunga(String(a?.slug), [...slugs.keys()])}`);
           });
           break;
+        case 'kynning': {
+          // Glærusýning í public/ (t.d. /kynningar/heiti/), opnast í nýjum flipa; mynd = forsíða hennar.
+          athugaMynd(bs, b.mynd);
+          const s = String(b.src ?? '');
+          if (/^https?:\/\//.test(s)) { w(bs, `ytri glærusýning (${s}) – betra að hýsa sjálf í public/kynningar/`); break; }
+          if (!s.startsWith('/')) { v(bs, `slóð glærusýningar á að byrja á / (t.d. /kynningar/heiti/): ${s}`); break; }
+          const skra = path.join(rot, 'public', s.split(/[?#]/)[0], s.endsWith('/') ? 'index.html' : '');
+          if (!existsSync(skra)) v(bs, `glærusýning fannst ekki: ${path.relative(rot, skra)}`);
+          break;
+        }
         case 'pdf':
           athugaSkjal(bs, b.src);
           if (b.staerd && skjalSkra(b.src, rot)) w(bs, '„staerd“ er hunsuð fyrir skjöl á vefnum – stærðin er reiknuð úr skránni');

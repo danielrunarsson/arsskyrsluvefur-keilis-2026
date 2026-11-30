@@ -5,7 +5,6 @@
 // Heilsíða (snid: "heilsida") í böndum (`hluti`), sama uppbygging og veitingasalan og ársreikningurinn.
 
 const M = "myndir/fjarmal-2026/"; // sömu myndir og í fjármálakaflanum
-const S = "/skjol/"; // PDF-skjöl í public/skjol/
 
 const sida = {
   slug: "vidhorfskannanir", kafli: "stjorn", heiti: "Viðhorfskönnun", snid: "heilsida",
@@ -143,8 +142,9 @@ const sida = {
     // ───────── Öll könnunin ─────────
     { t: "hluti", blokkir: [
       { t: "h2", texti: "Skoðaðu alla könnunina" },
-      { t: "p", texti: "Hér má skoða kynninguna á viðhorfskönnun Keilis 2026 frá aðalfundi: allar helstu niðurstöður, samanburð við fyrri ár og hulduheimsóknir Better Business." },
-      { t: "pdf", titill: "Viðhorfskönnun Keilis 2026", src: S + "vidhorfskonnun_2026.pdf" }] },
+      { t: "p", texti: "Kynningin á viðhorfskönnun Keilis 2026 frá aðalfundi: allar helstu niðurstöður, samanburður við fyrri ár og hulduheimsóknir Better Business. Hún opnast sem glærusýning í nýjum flipa." },
+      { t: "kynning", titill: "Viðhorfskönnun Keilis 2026", src: "/kynningar/vidhorfskonnun-2026/", fjoldi: 26,
+        mynd: "myndir/vidhorfskonnun-2026/kynning-forsida.jpg", alt: "Forsíða kynningarinnar: „Hvað segja félagsmenn?“ yfir mynd af áhorfendum við flöt á Hvaleyrarvelli." }] },
     { t: "mynd", breidd: "full", stada: "center 40%", src: M + "hvaleyri-sjovarnargardur.jpg", alt: "Hvaleyrarvöllur úr lofti: brautir og flatir á sjávarbakkanum, grjótgarður meðfram sjónum og áhorfendur á vellinum." },
 
     { t: "hluti", snid: "fotur", blokkir: [

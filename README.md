@@ -270,8 +270,19 @@ Veitingagröfin eru í `src/components/Veitingagraf.astro`:
 
 Síðan „Viðhorfskönnun“ í Skýrslu stjórnar (slóðin `/vidhorfskannanir/` er óbreytt) er heilsíða í sérskrá
 (`vidhorfskonnun2026` í `efni-2025.js`, í stað fyrri síðu), byggð á skjalinu „Viðhorfskönnun Keilis 2026 – frétt fyrir
-ársskýrslu“. Hún notar fjármála- og veitingagröfin og sömu myndir og fjármálakaflinn. Neðst er `pdf`-blokk með
-allri könnuninni: `public/skjol/vidhorfskonnun_2026.pdf`.
+ársskýrslu“. Hún notar fjármála- og veitingagröfin og sömu myndir og fjármálakaflinn. Neðst er `kynning`-blokk sem opnar
+alla könnunina (glærurnar frá aðalfundi) sem glærusýningu í nýjum flipa: `/kynningar/vidhorfskonnun-2026/`.
+
+**Glærusýning** (`kynning`-blokk): `titill`, `src` (slóð í `public/`, t.d. `/kynningar/heiti/`), `mynd` (forsíða, í
+`src/assets/myndir/`), `alt`, `fjoldi` (fjöldi glæra). Sýningin sjálf er ein sjálfstæð HTML-síða í `public/kynningar/<heiti>/`,
+búin til úr glærum sem sóttar eru úr Claude Slides (`project/deck.json`, `project/slides/*.html` og myndirnar í `blob/`):
+
+```sh
+node scripts/glaerusyning.mjs <glærumappa> public/kynningar/<heiti> --til=/<slóð síðunnar>/
+```
+
+Hún sýnir eina glæru í einu, kvarðaða að glugganum; flett er með örvum, bilslá, strokum eða hnöppum, `#3` vísar á glæru 3.
+Letrið (Newsreader og Nunito Sans, OFL) er hýst í `letur/` í sömu möppu. Ef glærurnar breytast: sækja þær aftur og keyra skriftuna.
 
 ## 65+ starfið 2026 (`src/efni/eldri-2026.js`)
 
