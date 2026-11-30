@@ -1,0 +1,81 @@
+---
+// Árshjól (blokk `arshjol`): árið sem hringur með mánuðunum tólf. Stakir viðburðir eru tölusettir gylltir
+// punktar á sínum stað í hringnum; viðburðir sem standa yfir tímabil (`til`) eru bogar innan í hringnum.
+// Listi undir hjólinu segir það sama í texta; skjálesarar lesa listann og sleppa hjólinu (aria-hidden).
+// Punktar birtast hver á eftir öðrum og bogar teiknast (data-vaxa). Sjá README „Árshjól“.
+const { b } = Astro.props as { b: any };
+
+const S = 340, C = S / 2;
+const R_MAN = 158, R_HRINGUR = 134, R_INNRI = 110, R_BOGAR = [84, 70, 56];
+const MAN = ['jan', 'feb', 'mar', 'apr', 'maí', 'jún', 'júl', 'ágú', 'sep', 'okt', 'nóv', 'des'];
+
+/** "2026-05-14" → horn í gráðum (0 = efst, réttsælis). */
+const horn = (d: string) => {
+  const t = new Date(d + 'T12:00:00Z');
+  const upphaf = Date.UTC(t.getUTCFullYear(), 0, 1);
+  const dagur = (t.getTime() - upphaf) / 864e5;
+  return (dagur / 365) * 360;
+};
+const punktur = (g: number, r: number) => {
+  const rad = ((g - 90) * Math.PI) / 180;
+  return { x: C + r * Math.cos(rad), y: C + r * Math.sin(rad) };
+};
+const bogi = (g1: number, g2: number, r: number) => {
+  const a = punktur(g1, r), z = punktur(g2, r);
+  return `M${a.x.toFixed(1)} ${a.y.toFixed(1)} A${r} ${r} 0 ${g2 - g1 > 180 ? 1 : 0} 1 ${z.x.toFixed(1)} ${z.y.toFixed(1)}`;
+};
+
+let nr = 0, bogaNr = 0, sidastaHorn = -99, sidastaBraut = 1;
+const atridi = b.atridi.map((a: any, i: number) => {
+  if (a.til) {
+    const k = bogaNr++;
+    return { ...a, gerd: 'bogi', k, d: bogi(horn(a.fra), horn(a.til), R_BOGAR[k % R_BOGAR.length]), i };
+  }
+  const g = horn(a.midja ?? a.fra);
+  // Ef stutt er í síðasta punkt fer þessi á hina brautina svo punktarnir skarist ekki
+  const braut = g - sidastaHorn < 9 ? 1 - sidastaBraut : 0;
+  sidastaHorn = g; sidastaBraut = braut;
+  const p = punktur(g, braut ? R_INNRI : R_HRINGUR);
+  return { ...a, gerd: 'punktur', nr: ++nr, x: p.x, y: p.y, i };
+});
+const manudir = MAN.map((m, i) => {
+  const g = (i + 0.5) * 30, p = punktur(g, R_MAN);
+  const s0 = punktur(i * 30, R_HRINGUR - 10), s1 = punktur(i * 30, R_HRINGUR + 10);
+  return { m, x: p.x, y: p.y, s0, s1 };
+});
+---
+
+<figure class="f-arshjol">
+  {b.titill && <figcaption class="f-arshjol__titill">{b.titill}</figcaption>}
+  <svg class="f-arshjol__hjol" viewBox={`0 0 ${S} ${S}`} aria-hidden="true" data-vaxa>
+    <circle cx={C} cy={C} r={R_HRINGUR} class="f-arshjol__hringur" />
+    {manudir.map((m) => (
+      <>
+        <line x1={m.s0.x} y1={m.s0.y} x2={m.s1.x} y2={m.s1.y} class="f-arshjol__strik" />
+        <text x={m.x} y={m.y} dy="0.35em" text-anchor="middle" class="f-arshjol__man">{m.m}</text>
+      </>
+    ))}
+    {atridi.filter((a: any) => a.gerd === 'bogi').map((a: any) => (
+      <path d={a.d} pathLength="1" class={`f-arshjol__bogi f-arshjol__bogi--${a.k}`} style={`--i:${a.i}`} />
+    ))}
+    <text x={C} y={C - 4} text-anchor="middle" class="f-arshjol__ar">{b.ar ?? '2026'}</text>
+    {b.midjutexti && <text x={C} y={C + 18} text-anchor="middle" class="f-arshjol__midja">{b.midjutexti}</text>}
+    {atridi.filter((a: any) => a.gerd === 'punktur').map((a: any) => (
+      <g class="f-arshjol__punktur" style={`--i:${a.i}`}>
+        <circle cx={a.x} cy={a.y} r="10" />
+        <text x={a.x} y={a.y} dy="0.36em" text-anchor="middle">{a.nr}</text>
+      </g>
+    ))}
+  </svg>
+  <ol class="f-arshjol__listi" aria-label={b.titill ?? 'Viðburðir ársins'}>
+    {atridi.map((a: any) => (
+      <li class="f-arshjol__lidur">
+        {a.gerd === 'bogi'
+          ? <span class={`f-arshjol__merki f-arshjol__merki--bogi f-arshjol__merki--${a.k}`} aria-hidden="true" />
+          : <span class="f-arshjol__merki" aria-hidden="true">{a.nr}</span>}
+        <span class="f-arshjol__dags">{a.dags}</span>
+        <span class="f-arshjol__heiti">{a.heiti}{a.texti && <span class="f-arshjol__texti"> · {a.texti}</span>}</span>
+      </li>
+    ))}
+  </ol>
+</figure>

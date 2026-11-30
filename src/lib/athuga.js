@@ -43,6 +43,8 @@ const BLOKKIR = {
   // Mótadagatal (src/components/Motadagatal.astro).
   motadagatal: ['*atridi', 'titill', 'samantekt'],
   // Hópur (src/components/Hopur.astro): fólk sem golfkúlur, ein á mann.
+  // Árshjól (src/components/Arshjol.astro): árið sem hringur, viðburðir sem punktar og tímabil sem bogar.
+  arshjol: ['*atridi', 'titill', 'ar', 'midjutexti'],
   hopur: ['*tala', 'fyrra', 'fyrraAr', 'titill', 'texti', 'eining', 'lysing', 'dalkar', 'synaTala', 'skyringFast', 'skyringMunur'],
   // Band á heilsíðu (snid: "heilsida" á síðu): blokkir, tveir dálkar (vinstri | haegri) og eftir.
   hluti: ['snid', 'yfirmerking', 'afast', 'blokkir', 'vinstri', 'haegri', 'eftir', 'jafnt', 'midja', 'kort'],
@@ -236,6 +238,13 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
             if (!(a?.heiti ?? a?.ar)) v(bs, `atriði ${j + 1}: heiti (eða ar) vantar`);
             if (!ER_TALA(String(a?.gildi ?? '').replace(/^\+/, ''))) v(bs, `atriði ${j + 1}: gildi á að vera tala, t.d. "63,1" (er ${a?.gildi})`);
             if (b.t === 'skorkort' && !ER_TALA(a?.fyrra ?? '')) v(bs, `atriði ${j + 1}: fyrra á að vera tala (er ${a?.fyrra})`);
+          });
+          break;
+        case 'arshjol':
+          atr.forEach((a, j) => {
+            if (!a?.heiti || !a?.dags) v(bs, `viðburður ${j + 1}: heiti og dags verða að vera til`);
+            for (const s of ['fra', 'til', 'midja']) if (a?.[s] !== undefined && !/^2\d{3}-\d{2}-\d{2}$/.test(a[s])) v(bs, `viðburður ${j + 1}: ${s} á að vera dagsetning á forminu 2026-05-14 (er ${a[s]})`);
+            if (!a?.fra) v(bs, `viðburður ${j + 1}: fra vantar (dagsetning, t.d. 2026-05-14)`);
           });
           break;
         case 'hopur': {

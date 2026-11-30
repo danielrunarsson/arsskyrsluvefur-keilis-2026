@@ -9,6 +9,7 @@ import vidhorfskonnun2026 from "./vidhorfskonnun-2026.js";
 import eldri2026 from "./eldri-2026.js";
 import kvennastarf2026 from "./kvennastarf-2026.js";
 import motahald2026 from "./motahald-2026.js";
+import felagsstarf2026 from "./felagsstarf-2026.js";
 
 const U = "https://2025.keilir.is/wp-content/uploads/";
 const K = "https://www.keilir.is/wp-content/uploads/";
@@ -263,19 +264,8 @@ export default {
     ...ithrottastarf2026,
 
     // ───────── FÉLAGSSTARF ─────────
-    {
-      slug: "felagsstarf", kafli: "felagsstarf", heiti: "Félagsstarf Keilis",
-      fyrirsogn: "Félagsstarf Keilis", kicker: "Félagsstarf",
-      heimild: "https://2025.keilir.is/felagsstarf/",
-      blokkir: [
-        { t: "inngangur", texti: "Golf er í eðli sínu einstaklingsíþrótt, en styrkur Keilis felst í samfélaginu sem myndast í kringum klúbbinn. Í Keili hefur félagsstarf gegnt lykilhlutverki í að skapa umhverfi þar sem allir geta fundið sér stað – hvort sem þeir eru byrjendur, keppnismenn eða félagsmenn sem sækja í félagsskap og útivist." },
-        { t: "p", texti: "Félagsstarf er brúin milli einstaklinga og klúbbsins. Með skipulögðum viðburðum, mótum og samverustundum eykst samkennd og tengsl milli félagsmanna. Þetta styrkir ekki aðeins félagslega hlið golfíþróttarinnar, heldur eykur ánægju og tryggð við klúbbinn." },
-        { t: "h3", texti: "Dæmi um viðburði á árinu" },
-        { t: "listi", atridi: ["**Hreinsunardagurinn** – stórviðburður vorsins", "Bikarkeppni Keilis", "Mótaröð Keiliskvenna", "Mótaröð 65+", "Íslandsmótið í golfi", "Jónsmessumót Keilis", "Meistaramót Keilis", "**Bændaglíma Keilis** – stórviðburður haustsins", "**Skötuveisla Keilis** – vetrarviðburður", "**Jólahlaðborð Keilis** – vetrarviðburður"] },
-        { t: "p", texti: "Þetta eru allt mikilvægir viðburðir í að halda á lofti félagsstarfi innan Keilis og tökum við ávallt vel í allar ábendingar um það sem betur má fara eða bæta í því starfi." },
-        { t: "undirsidur", atridi: [{ heiti: "Mótahald og skemmtanir", slug: "motahald" }, { heiti: "65+ starfið", slug: "eldri" }, { heiti: "Kvennastarfið", slug: "kvennastarf" }] }
-      ]
-    },
+    // Félagsstarf Keilis (2026, sjá felagsstarf-2026.js)
+    felagsstarf2026,
     // Mótahald og skemmtanir (2026, sjá motahald-2026.js)
     motahald2026,
     // 65+ starfið (2026, sjá eldri-2026.js)
