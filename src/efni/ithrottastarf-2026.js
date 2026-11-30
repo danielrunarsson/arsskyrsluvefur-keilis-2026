@@ -454,7 +454,7 @@ const sidur = [
           { flokkur: "Eldri kylfingar", keppni: "Konur 65+", stadur: "Húsatóftavöllur", dags: "10.–11. ágúst", sveitir: [
             { heiti: "Kvennasveit 65+", saeti: 2, texti: "Tapaði fyrir GR í úrslitum.", leikmenn: "Þorbjörg Albertsdóttir (fyrirliði), Erla Pétursdóttir, Helga Gunnarsdóttir, Kristjana Aradóttir, Margrét Berg Theodórsdóttir og Þorbjörg Jónína Harðardóttir." }] },
           { flokkur: "Eldri kylfingar", keppni: "Karlar 65+ (holukeppni LEK)", stadur: "Öndverðarnesvöllur", dags: "10.–11. ágúst", sveitir: [
-            { heiti: "Karlasveit 65+", saeti: 2, texti: "Páll kom inn fyrir Guðlaug Georgsson, sem dró sig út vegna meiðsla.", leikmenn: "Tryggvi Þór Tryggvason (liðsstjóri), Jakob Már Böðvarsson, Kristinn Þórir Kristjánsson, Kristján V. Kristjánsson, Magnús Birgisson, Páll Ingólfsson, Sigurður Aðalsteinsson og Sturla Skagfjörð." }] },
+            { heiti: "Karlasveit 65+", saeti: 2, leikmenn: "Tryggvi Þór Tryggvason (liðsstjóri), Jakob Már Böðvarsson, Kristinn Þórir Kristjánsson, Kristján V. Kristjánsson, Magnús Birgisson, Páll Ingólfsson, Sigurður Aðalsteinsson og Sturla Skagfjörð. Páll kom inn fyrir Guðlaug Georgsson, sem dró sig út vegna meiðsla." }] },
           { flokkur: "Eldri kylfingar", keppni: "Karlar 75+", stadur: "Þorláksvöllur", dags: "10.–11. ágúst", sveitir: [
             { heiti: "Karlasveit 75+", saeti: 3, af: 10, texti: "2. í B-riðli á eftir GR, tapaði fyrir GS í undanúrslitum og vann GF um bronsið.", leikmenn: "Guðmundur Ágúst Guðmundsson (liðsstjóri), Arnór K. Guðmundsson, Jóhannes Jón Gunnarsson, Jónas Ágústsson, Magnús Hjörleifsson og Sigurgeir Marteinsson." }] }] }] },
 
