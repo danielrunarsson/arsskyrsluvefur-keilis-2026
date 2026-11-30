@@ -250,6 +250,28 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 }
 
 {
+  b.t === 'kynning' && (
+    <div class="b-pdf b-kynning">
+      <a class="b-pdf__forskodun b-pdf__forskodun--mynd b-kynning__forskodun rendur" href={b.src} target="_blank" rel="noopener">
+        <Mynd src={b.mynd} alt={b.alt ?? `Forsíða: ${b.titill}`} sizes="(min-width: 900px) 400px, 90vw" widths={[400, 800]} class="b-pdf__sida b-kynning__sida" />
+        <span class="sr-only">(glærusýning, opnast í nýjum flipa)</span>
+      </a>
+      <div class="b-pdf__hlid">
+        <div class="b-pdf__lysing">
+          <span class="merking-gull">Glærusýning{b.fjoldi ? ` · ${b.fjoldi} glærur` : ''}</span>
+          <span class="b-pdf__titill">{b.titill}</span>
+        </div>
+        <div class="b-pdf__hnappar">
+          <a class="hnappur hnappur--breidd" href={b.src} target="_blank" rel="noopener">
+            Opna glærusýninguna ↗<span class="sr-only"> (opnast í nýjum flipa)</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+{
   b.t === 'folk' && (
     <section class="b-folk">
       <H class="b-folk__titill">{b.titill}</H>
