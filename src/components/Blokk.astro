@@ -5,6 +5,7 @@ import Sulurit from './Sulurit.astro';
 import Fjarmalagraf from './Fjarmalagraf.astro';
 import Veitingagraf from './Veitingagraf.astro';
 import Motadagatal from './Motadagatal.astro';
+import Hopur from './Hopur.astro';
 import Texti from './Texti.astro';
 import { slod } from '../lib/skyrsla.js';
 import { skjalStaerd } from '../lib/skjol.js';
@@ -190,6 +191,7 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 
 {['kvittun', 'topplisti'].includes(b.t) && <Veitingagraf b={b} />}
 {b.t === 'motadagatal' && <Motadagatal b={b} />}
+{b.t === 'hopur' && <Hopur b={b} />}
 
 {
   /* Band (`hluti`) á heilsíðu: full breidd, efni í miðjuðum ramma. Röð: yfirmerking, blokkir, dálkar

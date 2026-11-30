@@ -18,7 +18,9 @@ const sida = {
         { t: "p", texti: "Í september fóru **95 Keiliskonur** í hina árlegu haustferð á Hótel Hamar í Borgarnesi, þar sem keppt var í nýjum liðslitum: vínrauðu og ólífugrænu." },
         { t: "p", texti: "Sumrinu lauk með uppskeruhófi í golfskálanum, og púttið tekur við í janúar." }],
       haegri: [
-        { t: "flogg", titill: "Konur í mótaröðinni (u.þ.b.)", eining: "konur", aukastafir: 0, atridi: [{ ar: "2025", gildi: "120" }, { ar: "2026", gildi: "130" }] }] },
+        { t: "hopur", tala: "130", fyrra: "120", fyrraAr: "2025", eining: "konur", texti: "konur í miðvikudagsmótaröðinni, ein golfkúla á hverja",
+          skyringFast: "um 120 árið 2025", skyringMunur: "um 10 fleiri í ár",
+          lysing: "Um 130 konur tóku þátt í miðvikudagsmótaröðinni 2026, um 10 fleiri en árið 2025 (yfir 120). Hver kona er sýnd sem golfkúla." }] },
     { t: "mynd", breidd: "full", stada: "center 55%", src: M + "uppskeruhof-salurinn.jpg", alt: "Fullur salur af konum við hringborð í golfskála Keilis; út um gluggana sést yfir völlinn.", texti: "Uppskeruhóf miðvikudagsmótaraðarinnar 24. september" },
 
     // ───────── Lykiltölur ─────────
