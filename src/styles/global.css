@@ -3691,10 +3691,6 @@ html.hreyfing [data-vaxa].synilegt .f-arshjol__bogi {
   font: 400 28px / 1 var(--serif);
   color: var(--blek);
 }
-.f-sveitir__alls {
-  padding-left: 24px;
-  border-left: 1px solid var(--lina);
-}
 .f-sveitir__hopur + .f-sveitir__hopur {
   margin-top: 36px;
 }
@@ -3809,6 +3805,10 @@ html.hreyfing [data-vaxa].synilegt .f-arshjol__bogi {
   margin: 6px 0 0;
 }
 @media (min-width: 900px) {
+  .f-sveitir__alls {
+    padding-left: 24px;
+    border-left: 1px solid var(--lina);
+  }
   .f-sveitir__grind {
     display: block;
     columns: 2;
