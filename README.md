@@ -211,6 +211,8 @@ dálka sem er og tölur telja ekki upp. Efnisathugunin varar ekki við dálkafj�
 Íþróttakaflinn 2026 (11 síður, efni frá íþróttastjóra) býr í sérskrá sem er flutt inn í síðulistann í
 `efni-2025.js` (`...ithrottastarf2026`), svo hann rekist ekki á aðrar breytingar í efnisskránni. Myndirnar eru í
 `src/assets/myndir/ithrottir-2026/`. Þegar skipt er yfir í `efni-2026.js` fylgir innflutningurinn með.
+Allar síðurnar eru heilsíður (`snid: "heilsida"`) í böndum, eins og félagsstarfið, og hver fær sína mynd eða sitt
+graf í haus (`hopur`, `arasulur`, `motadagatal` eða ljósmynd). Efnið fylgir uppfærðu skjali íþróttastjóra (30. nóv. 2026).
 
 ## Ársreikningur 2026 (`src/efni/fjarmal-2026.js`)
 
