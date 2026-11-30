@@ -3663,3 +3663,162 @@ html.hreyfing [data-vaxa].synilegt .f-arshjol__bogi {
     padding: 28px 24px;
   }
 }
+
+/* Sveitir (blokk `sveitir`, src/components/Sveitir.astro): ein keppni á spjald, sætið í hring. */
+.f-sveitir {
+  --sv-gull: #ae9453;
+  --sv-silfur: #c4c6c8;
+  --sv-brons: #c3956a;
+  margin: 8px 0 0;
+}
+.f-sveitir__samantekt {
+  list-style: none;
+  margin: 0 0 28px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  align-items: center;
+  font: 400 15px / 1.3 var(--sans);
+  color: var(--aukatexti);
+}
+.f-sveitir__samantekt li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.f-sveitir__samantekt strong {
+  font: 400 28px / 1 var(--serif);
+  color: var(--blek);
+}
+.f-sveitir__alls {
+  padding-left: 24px;
+  border-left: 1px solid var(--lina);
+}
+.f-sveitir__hopur + .f-sveitir__hopur {
+  margin-top: 36px;
+}
+.f-sveitir__flokkur {
+  font: 600 12px / 1.3 var(--sans);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gull-dokkt);
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--lina);
+}
+.f-sveitir__grind {
+  display: grid;
+  gap: 12px;
+}
+.f-sveitir__spjald {
+  background: var(--gull-folt);
+  border: 1px solid var(--lina-fin);
+  border-radius: 6px;
+  padding: 18px 16px 6px;
+  break-inside: avoid;
+}
+.f-sveitir__stadur {
+  font: 500 12px / 1.4 var(--sans);
+  color: var(--daufur);
+  margin: 0 0 4px;
+}
+.f-sveitir__keppni {
+  font: 400 24px / 1.15 var(--serif);
+  color: var(--blek);
+  margin: 0 0 6px;
+}
+.f-sveitir__lysing {
+  font: 400 14px / 1.45 var(--sans);
+  color: var(--aukatexti);
+  margin: 0 0 4px;
+}
+.f-sveitir__listi {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+}
+.f-sveitir__sveit {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--lina-fin);
+}
+.f-sveitir__peningur {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font: 400 17px / 1 var(--serif);
+  color: var(--blek);
+  flex: none;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+}
+.f-sveitir__samantekt .f-sveitir__peningur {
+  width: 26px;
+  height: 26px;
+  font-size: 13px;
+}
+.f-sveitir__peningur--1 {
+  background: var(--sv-gull);
+}
+.f-sveitir__peningur--2 {
+  background: var(--sv-silfur);
+}
+.f-sveitir__peningur--3 {
+  background: var(--sv-brons);
+}
+.f-sveitir__peningur--annad {
+  background: #fff;
+  color: var(--aukatexti);
+  box-shadow: inset 0 0 0 1.5px var(--lina);
+}
+.f-sveitir__peningur--autt {
+  box-shadow: none;
+  border: 1.5px dashed var(--lina);
+  background: none;
+}
+.f-sveitir__efni {
+  min-width: 0;
+}
+.f-sveitir__heiti {
+  font: 600 15px / 1.35 var(--sans);
+  color: var(--meginmal);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 10px;
+  padding-top: 2px;
+  margin: 0;
+}
+.f-sveitir__saeti {
+  font: 500 13px / 1.35 var(--sans);
+  color: var(--gull-dokkt);
+}
+.f-sveitir__texti {
+  font: 400 14px / 1.45 var(--sans);
+  color: var(--aukatexti);
+  margin: 3px 0 0;
+}
+.f-sveitir__leikmenn {
+  font: 400 13.5px / 1.5 var(--sans);
+  color: var(--daufur);
+  margin: 6px 0 0;
+}
+@media (min-width: 900px) {
+  .f-sveitir__grind {
+    display: block;
+    columns: 2;
+    column-gap: 16px;
+  }
+  .f-sveitir__spjald {
+    margin-bottom: 16px;
+    padding: 22px 22px 8px;
+  }
+  .f-sveitir__keppni {
+    font-size: 26px;
+  }
+}
