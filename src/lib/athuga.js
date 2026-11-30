@@ -47,6 +47,8 @@ const BLOKKIR = {
   // Árshjól (src/components/Arshjol.astro): árið sem hringur, viðburðir sem punktar og tímabil sem bogar.
   arshjol: ['*atridi', 'titill', 'ar', 'midjutexti'],
   hopur: ['*tala', 'fyrra', 'fyrraAr', 'titill', 'texti', 'eining', 'lysing', 'dalkar', 'synaTala', 'skyringFast', 'skyringMunur'],
+  // Sveitir (src/components/Sveitir.astro): sveitakeppnir sem spjöld með sæti og leikmönnum.
+  sveitir: ['*atridi', 'samantekt'],
   // Band á heilsíðu (snid: "heilsida" á síðu): blokkir, tveir dálkar (vinstri | haegri) og eftir.
   hluti: ['snid', 'yfirmerking', 'afast', 'blokkir', 'vinstri', 'haegri', 'eftir', 'jafnt', 'midja', 'kort'],
 };
@@ -264,6 +266,21 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
           });
           (b.samantekt ?? []).forEach((s, j) => { if (!s?.texti) v(bs, `samantekt ${j + 1}: texti vantar`); });
           break;
+        case 'sveitir': {
+          const KEPPNI = ['keppni', 'flokkur', 'stadur', 'dags', 'texti', 'sveitir'];
+          const SVEIT = ['heiti', 'saeti', 'af', 'texti', 'leikmenn'];
+          atr.forEach((k, j) => {
+            if (!k?.keppni) v(bs, `keppni ${j + 1}: keppni (heiti) vantar`);
+            Object.keys(LIKLEG(k)).filter((s) => !KEPPNI.includes(s)).forEach((s) => v(bs, `keppni ${j + 1}: óþekkt svið „${s}“${uppastunga(s, KEPPNI)}`));
+            if (!Array.isArray(k?.sveitir) || !k.sveitir.length) { v(bs, `keppni ${j + 1}: sveitir vantar (listi)`); return; }
+            k.sveitir.forEach((s, i) => {
+              if (!s?.heiti) v(bs, `keppni ${j + 1}, sveit ${i + 1}: heiti vantar`);
+              if (s?.saeti !== undefined && !/^[0-9]{1,2}$/.test(String(s.saeti))) v(bs, `keppni ${j + 1}, sveit ${i + 1}: saeti á að vera heil tala (er ${s.saeti})`);
+              Object.keys(LIKLEG(s)).filter((x) => !SVEIT.includes(x)).forEach((x) => v(bs, `keppni ${j + 1}, sveit ${i + 1}: óþekkt svið „${x}“${uppastunga(x, SVEIT)}`));
+            });
+          });
+          break;
+        }
         case 'skref':
           atr.forEach((a, j) => { if (!a?.tala) v(bs, `skref ${j + 1}: tala verður að vera til`); });
           break;

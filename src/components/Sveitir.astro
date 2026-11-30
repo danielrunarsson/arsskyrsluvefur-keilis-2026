@@ -1,0 +1,80 @@
+---
+// Sveitir (blokk `sveitir`): sveitakeppnir sem spjöld, eitt á hverja keppni. Hver sveit fær hring með
+// sætinu (gull, silfur og brons fyrir 1.–3. sæti), stutta lýsingu og leikmenn. Efst er samantekt
+// verðlauna (tölurnar telja upp). Keppnir með sama `flokkur` raðast undir sameiginlega fyrirsögn.
+// Sjá README „Sveitir“.
+const { b, stig = 3 } = Astro.props as { b: any; stig?: 2 | 3 };
+
+const keppnir = b.atridi as any[];
+const hopar: { flokkur?: string; keppnir: any[] }[] = [];
+for (const k of keppnir) {
+  const sidasti = hopar[hopar.length - 1];
+  if (sidasti && sidasti.flokkur === k.flokkur) sidasti.keppnir.push(k);
+  else hopar.push({ flokkur: k.flokkur, keppnir: [k] });
+}
+const medFlokkum = hopar.some((h) => h.flokkur);
+const Hflokkur = stig === 2 ? 'h2' : 'h3';
+const Hkeppni = medFlokkum ? (stig === 2 ? 'h3' : 'h4') : stig === 2 ? 'h2' : 'h3';
+
+const sveitir = keppnir.flatMap((k) => k.sveitir);
+const fjoldi = (s: number) => sveitir.filter((x: any) => Number(x.saeti) === s).length;
+const verdlaun = [
+  { saeti: 1, heiti: 'gull', fjoldi: fjoldi(1) },
+  { saeti: 2, heiti: 'silfur', fjoldi: fjoldi(2) },
+  { saeti: 3, heiti: 'brons', fjoldi: fjoldi(3) },
+].filter((v) => v.fjoldi > 0);
+const SAETI_ORD: Record<number, string> = { 1: '1. sæti', 2: '2. sæti', 3: '3. sæti' };
+---
+
+<div class="f-sveitir">
+  {b.samantekt !== false && verdlaun.length > 0 && (
+    <ul class="f-sveitir__samantekt" aria-label="Verðlaun sveita">
+      {verdlaun.map((v) => (
+        <li>
+          <span class:list={['f-sveitir__peningur', `f-sveitir__peningur--${v.saeti}`]} aria-hidden="true">{v.saeti}</span>
+          <span><strong data-telja>{v.fjoldi}</strong> {v.heiti}</span>
+        </li>
+      ))}
+      <li class="f-sveitir__alls"><strong data-telja>{sveitir.length}</strong> sveitir alls</li>
+    </ul>
+  )}
+  {hopar.map((h) => (
+    <section class="f-sveitir__hopur">
+      {h.flokkur && <Hflokkur class="f-sveitir__flokkur">{h.flokkur}</Hflokkur>}
+      <div class="f-sveitir__grind">
+        {h.keppnir.map((k: any) => (
+          <article class="f-sveitir__spjald">
+            {(k.stadur || k.dags) && <p class="f-sveitir__stadur">{[k.stadur, k.dags].filter(Boolean).join(' · ')}</p>}
+            <Hkeppni class="f-sveitir__keppni">{k.keppni}</Hkeppni>
+            {k.texti && <p class="f-sveitir__lysing">{k.texti}</p>}
+            <ul class="f-sveitir__listi">
+              {k.sveitir.map((s: any) => {
+                const n = Number(s.saeti);
+                return (
+                  <li class="f-sveitir__sveit">
+                    <span
+                      class:list={['f-sveitir__peningur', n >= 1 && n <= 3 ? `f-sveitir__peningur--${n}` : 'f-sveitir__peningur--annad', { 'f-sveitir__peningur--autt': !s.saeti }]}
+                      aria-hidden="true"
+                    >{s.saeti ? `${s.saeti}.` : ''}</span>
+                    <div class="f-sveitir__efni">
+                      <p class="f-sveitir__heiti">
+                        {s.heiti}
+                        {s.saeti && (
+                          <span class="f-sveitir__saeti">
+                            <span class="sr-only">: </span>{SAETI_ORD[n] ?? `${s.saeti}. sæti`}{s.af ? ` af ${s.af}` : ''}
+                          </span>
+                        )}
+                      </p>
+                      {s.texti && <p class="f-sveitir__texti">{s.texti}</p>}
+                      {s.leikmenn && <p class="f-sveitir__leikmenn">{s.leikmenn}</p>}
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+</div>
