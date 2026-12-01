@@ -11,6 +11,7 @@ import kvennastarf2026 from "./kvennastarf-2026.js";
 import motahald2026 from "./motahald-2026.js";
 import felagsstarf2026 from "./felagsstarf-2026.js";
 import avarp2026 from "./avarp-2026.js";
+import samfelagsmidlar2026 from "./samfelagsmidlar-2026.js";
 
 const U = "https://2025.keilir.is/wp-content/uploads/";
 const K = "https://www.keilir.is/wp-content/uploads/";
@@ -116,21 +117,8 @@ export default {
         { t: "sulur", titill: "Leiknir hringir eftir völlum", eining: "hringir", hlutfallAf: "hringjum 2025", atridi: [{ heiti: "Hvaleyrarvöllur 2025", gildi: "35.575", pct: 100 }, { heiti: "Sveinskotsvöllur 2025", gildi: "15.620", pct: 44 }, { heiti: "Sveinskotsvöllur 2024", gildi: "12.279", pct: 34.5, daufur: true }] }
       ]
     },
-    {
-      slug: "samfelagsmidlar", kafli: "stjorn", heiti: "Samfélagsmiðlar",
-      fyrirsogn: "Samfélagsmiðlar", kicker: "Skýrsla stjórnar",
-      heimild: "https://2025.keilir.is/samfelagsmidlar/",
-      blokkir: [
-        { t: "myndband", src: "/myndbond/samfelagsmidlar-samantekt.mp4", poster: "/myndbond/samfelagsmidlar-samantekt.webp", texti: "Samantekt ársins á samfélagsmiðlum" },
-        { t: "inngangur", texti: "Undanfarin 2 ár hefur stjórnin aukið áherslu á upplýsingagjöf til félagsmanna. Stjórnin hefur sett saman birtingaráætlun þar sem skipulagt er hvenær stjórnarmenn og lykilstarfsmenn komi með stutt innlegg um málefni líðandi stundar eða sem liggur þeim á hjarta. Þetta hefur gengið vel en birtar voru á árinu 17 greinar með því markmiði að efla upplýsingagjöf til félagsmanna." },
-        { t: "tolur", atridi: [{ tala: "17", texti: "greinar birtar á árinu" }, { tala: "+17%", texti: "fjölgun fylgjenda" }, { tala: "~5.000", texti: "fylgjendur á Instagram og Facebook" }] },
-        { t: "p", texti: "Samfélagsmiðlar eru ekki aðeins kynningarverkfæri – þeir eru hluti af þjónustu og upplifun Keilis. Með öflugri nærveru á netinu tryggjum við að klúbburinn sé aðgengilegur, nútímalegur og lifandi. Samfélagsmiðlar eru öflugur vettvangur til að kynna klúbbinn fyrir gömlum og nýjum kylfingum og styrkja tengsl við samstarfsaðila. Sterk og fagleg nærvera eykur traust og sýnileika." },
-        { t: "p", texti: "Myndir, myndbönd og sögur frá mótum og viðburðum skapa tilfinningu fyrir þátttöku og samstöðu. Þetta eykur ánægju og hvetur fleiri til að taka þátt í félagsstarfi Keilis og einnig veitir okkur tækifæri á að veita innsýn á bakvið tjöldin í starfseminni okkar." },
-        { t: "p", texti: "Nú á síðasta ári þá var farin sú leið að reyna að styrkja samfélagsmiðla okkar enn meira. Ráðinn var í verkið yfir sumartímann ungur og lifandi samfélagsmiðlasnillingur að nafni Ísak Traustason. Virknin hjá okkur jókst til muna og fylgjendum fjölgaði mjög á árinu. Aukningin nam 17% og eru fylgjendur á Insta og FB nú um 5000 manns." },
-        { t: "p", texti: "Það er von okkar að þessi tilraun hafi mælst vel fyrir og verður til þess að styrkja ásjónu Keilis á miðlum sínum. Stefnt er að halda áfram á þessari vegferð." },
-        { t: "myndband", src: "/myndbond/samfelagsmidlar-lodrett.mp4", poster: "/myndbond/samfelagsmidlar-lodrett.webp", texti: "Lóðrétt myndband fyrir samfélagsmiðla", lodrett: true }
-      ]
-    },
+    // Samfélagsmiðlar (2026, sjá samfelagsmidlar-2026.js)
+    samfelagsmidlar2026,
     // Veitingasala (2026, sjá veitingasala-2026.js)
     veitingasala2026,
     {

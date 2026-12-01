@@ -49,6 +49,8 @@ const BLOKKIR = {
   hopur: ['*tala', 'fyrra', 'fyrraAr', 'titill', 'texti', 'eining', 'lysing', 'dalkar', 'synaTala', 'skyringFast', 'skyringMunur'],
   // Sveitir (src/components/Sveitir.astro): sveitakeppnir sem spjöld með sæti og leikmönnum.
   sveitir: ['*atridi', 'samantekt'],
+  // Prófíll (src/components/Profill.astro): samfélagsmiðlaprófíll í síma með tölum og vinsælasta efninu.
+  profill: ['*nafn', '*tolur', '*atridi', 'notandi', 'titill', 'reitirTitill'],
   // Band á heilsíðu (snid: "heilsida" á síðu): blokkir, tveir dálkar (vinstri | haegri) og eftir.
   hluti: ['snid', 'yfirmerking', 'afast', 'blokkir', 'vinstri', 'haegri', 'eftir', 'jafnt', 'midja', 'kort'],
 };
