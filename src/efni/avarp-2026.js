@@ -21,7 +21,7 @@ const sida = {
         { t: "p", texti: "Í fyrra sagði ég að klúbburinn hefði stækkað um nokkur númer með Íslandsmótinu á Hvaleyrarvelli. Í ár sáum við hvað sá vöxtur getur gefið af sér. Félögum heldur áfram að fjölga á Sveinskotsvelli og Hvaleyrarvöllur er fullur enn eitt árið. Ánægja félagsmanna hefur aldrei mælst meiri, og framkvæmdir við stækkun golfskálans eru hafnar." },
         { t: "p", texti: "Ég ætla að fara yfir það helsta, en líka nefna það sem við þurfum að gera betur." }],
       haegri: [
-        { t: "mynd", stada: "center 12%", src: "myndir/u/2025/12/gummi_stjorn_24-scaled.jpg", alt: "Guðmundur Örn Óskarsson, formaður Keilis, brosandi í dökkum jakka og hvítri skyrtu.", texti: "Guðmundur Örn Óskarsson, formaður Keilis" }] },
+        { t: "mynd", breidd: "mjo", stada: "center 20%", src: "myndir/u/2025/12/gummi_stjorn_24-scaled.jpg", alt: "Guðmundur Örn Óskarsson, formaður Keilis, brosandi í dökkum jakka og hvítri skyrtu.", texti: "Guðmundur Örn Óskarsson, formaður Keilis" }] },
 
     // ───────── Lykiltölur ─────────
     { t: "hluti", blokkir: [

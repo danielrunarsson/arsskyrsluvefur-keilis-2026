@@ -226,7 +226,7 @@ með litum og letri vefsins, og notar fjármálagröfin hér að neðan.
 
 **Heilsíða** (`snid: "heilsida"` á síðu): engin hliðarvalmynd; kaflaflakkið sést efst á öllum skjástærðum og síðan
 er byggð úr böndum í fullri breidd. Ef fyrsta blokkin er `hluti` með `snid: "hetja"` verður hún dökkur haus síðunnar
-(yfirmerking, fyrirsögn og Deila efst í vinstri dálki). Á heilsíðu má líka nota `mynd` með `breidd: "full"` (og
+(yfirmerking, fyrirsögn og Deila efst í vinstri dálki). Á heilsíðu má líka nota `mynd` með `breidd: "mjo"` (mjó mynd upp á rönd, 4:5, mest 320px, t.d. andlitsmynd í haus), `mynd` með `breidd: "full"` (og
 `stada`, t.d. `"center 60%"`, fyrir myndfókus), `myndir` með `snid: "threnna"` (þrjár myndir hlið við hlið) og
 `tolur` með `snid: "stadreyndir"` (tala og texti með gylltri línu).
 

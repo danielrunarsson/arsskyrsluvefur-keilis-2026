@@ -2396,6 +2396,14 @@ html.hreyfing [data-vaxa].synilegt .b-sulur__sula {
   height: auto;
   aspect-ratio: 3 / 2;
 }
+/* Mjó mynd upp á rönd (breidd: "mjo"), t.d. andlitsmynd í haus */
+.hluti .b-mynd--mjo {
+  width: min(100%, 320px);
+  margin-inline: auto;
+}
+.hluti .b-mynd--mjo .b-mynd__img {
+  aspect-ratio: 4 / 5;
+}
 .b-mynd--full {
   height: clamp(220px, 38vw, 520px);
   overflow: hidden;
