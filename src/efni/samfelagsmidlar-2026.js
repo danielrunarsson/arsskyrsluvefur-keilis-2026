@@ -58,6 +58,16 @@ const sida = {
           { heiti: "Sóli og Halli flottir", gildi: "34.366" },
           { heiti: "Sóli og Halli: kylfuförin", gildi: "34.306" }] }] },
 
+    // ───────── Ekki vera þessi týpa ─────────
+    { t: "hluti", afast: true, jafnt: true,
+      vinstri: [
+        { t: "h2", texti: "„Ekki vera þessi týpa“" },
+        { t: "p", texti: "Í sumar gerðu grínistarnir **Sóli Hólm og Halli Mello** sex stutt myndbönd fyrir Keili um umgengni á vellinum: glompur, kylfuför, boltaför, lummur, rusl og að slá í átt að starfsfólki." },
+        { t: "p", texti: "Í hverju myndbandi er einhver sem gerir það sem á ekki að gera, og alltaf kemur sama niðurstaðan: **„Ekki vera þessi týpa.“** Setningin varð að slagorði sumarsins og minnir á að við göngum vel um golfvellina okkar." },
+        { t: "p", texti: "Hér er samantekt úr öllum sex myndböndunum." }],
+      haegri: [
+        { t: "myndband", src: "/myndbond/samfelagsmidlar-samantekt-2026.mp4", poster: "/myndbond/samfelagsmidlar-samantekt-2026.webp", texti: "Samantekt: „Ekki vera þessi týpa“ með Sóla Hólm og Halla Mello", lodrett: true }] },
+
     // ───────── Instagram ─────────
     { t: "hluti", afast: true, jafnt: true,
       blokkir: [
