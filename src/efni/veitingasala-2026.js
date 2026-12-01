@@ -1,11 +1,13 @@
 // Veitingasalan 2026 – efni úr skjalinu „Veitingasalan 2026“ (kassakerfi veitingasölunnar nóv. 2025 – okt. 2026,
-// Viðhorfskönnun Keilis 2026 og Better Business, Mystery Golfers 2026).
+// Viðhorfskönnun Keilis 2026 og Better Business, Mystery Golfers 2026). Uppfært 1. desember 2026 eftir nýrri útgáfu
+// skjalsins: áfengi tekið út, nýir kaflar um jólahlaðborð, veislur og skötuveisluna á Þorláksmessu.
 // Sér skrá svo kaflinn rekist ekki á aðrar breytingar í efnisskránni; hún er flutt inn í síðulistann í efni-2025.js
 // (í stað síðunnar „veitingasala“ í Skýrslu stjórnar). Slóðin helst óbreytt.
 // Heilsíða (snid: "heilsida") í böndum (`hluti`), sama uppbygging og skjalið, með litum og letri vefsins.
 // Kvittunin og topplistarnir eru í src/components/Veitingagraf.astro.
 
-const M = "myndir/fjarmal-2026/"; // sömu myndir og í skjalinu (golfskálinn og Hvaleyrin)
+const M = "myndir/veitingasala-2026/";
+const F = "myndir/fjarmal-2026/"; // Hvaleyrin úr lofti, sama mynd og í fjármálakaflanum
 
 const sida = {
   slug: "veitingasala", kafli: "stjorn", heiti: "Veitingasala", snid: "heilsida",
@@ -20,20 +22,17 @@ const sida = {
         { t: "p", texti: "Hér er árið gert upp eins og kvittun úr kassanum: hvað seldist mest og hvað félagsmönnum og gestum fannst." }],
       haegri: [
         { t: "kvittun", titill: "19. HOLAN", undirtitill: "Golfskáli Keilis · Hvaleyri|nóv. 2025 – okt. 2026",
-          lysing: "Kvittun ársins: 8.795 kaffibollar, 5.472 rúnstykki, 4.550 Powerade, 4.400 lítrar af kranabjór, 4.140 hamborgarar og 1.349 áfengislausir bjórar. Vinsælastir voru borgari með osti og Egils Light.",
+          lysing: "Kvittun ársins: 8.795 kaffibollar, 5.472 rúnstykki, 4.550 Powerade og 4.140 hamborgarar. Vinsælasti borgarinn var með osti.",
           atridi: [
             { heiti: "Kaffibollar", gildi: "8.795" },
             { heiti: "Rúnstykki", gildi: "5.472" },
             { heiti: "Powerade", gildi: "4.550" },
-            { heiti: "Kranabjór, lítrar", gildi: "4.400" },
-            { heiti: "Hamborgarar", gildi: "4.140" },
-            { heiti: "Áfengislaus bjór", gildi: "1.349" }],
+            { heiti: "Hamborgarar", gildi: "4.140" }],
           vinsaelast: [
-            { heiti: "Vinsælasti borgarinn", gildi: "Með osti" },
-            { heiti: "Vinsælasti bjórinn", gildi: "Egils Light" }],
+            { heiti: "Vinsælasti borgarinn", gildi: "Með osti" }],
           athugasemd: "Algengasta breytingin:|„mínus tómatar“ – 24 sinnum",
           kvedja: "Takk fyrir komuna!" }] },
-    { t: "mynd", breidd: "full", stada: "center 55%", src: M + "golfskalinn.jpg", alt: "Golfskáli Keilis á Hvaleyri; áhorfendur og sjónvarpsmyndavél á palli við flötina fyrir framan skálann.", texti: "Golfskálinn á Hvaleyri, heimili veitingasölunnar" },
+    { t: "mynd", breidd: "full", stada: "center 60%", src: M + "jolahladbord-pate.jpg", alt: "Paté í smjördeigi með berjum og sultu á jólahlaðborði.", texti: "Af jólahlaðborðinu í golfskálanum" },
 
     // ───────── Lykiltölur ─────────
     { t: "hluti", blokkir: [
@@ -44,36 +43,29 @@ const sida = {
         { heiti: "Viðmót starfsfólks", tala: "4,7", breyting: "var 4,4", texti: "árið 2025" }] },
       { t: "p", texti: "Tímabilið 1. nóvember 2025 – 31. október 2026. Einkunnir félagsmanna eru á kvarðanum 1–5." }] },
 
-    // ───────── Borgarar og bjór ─────────
-    { t: "hluti", afast: true, jafnt: true,
-      blokkir: [
-        { t: "h2", texti: "Borgarakeppnin og bjórslagurinn" },
-        { t: "p", texti: "Á árinu seldust 4.140 hamborgarar. Klassíski borgarinn með osti hélt toppsætinu, en Lúxusborgarinn og Keilisborgarinn háðu harða baráttu um annað sætið og munaði aðeins 20 borgurum. Í bjórnum tók Egils Light fram úr Peroni, sem hafði verið vinsælasti bjórinn tvö ár í röð." }],
+    // ───────── Borgarakeppnin ─────────
+    { t: "hluti", afast: true, midja: true,
       vinstri: [
-        { t: "topplisti", titill: "Hamborgarar, seldir", athugasemd: "Veganborgarinn seldist fjórum sinnum.", atridi: [
+        { t: "h2", texti: "Borgarakeppnin" },
+        { t: "p", texti: "Á árinu seldust 4.140 hamborgarar. Klassíski borgarinn með osti hélt toppsætinu, en Lúxusborgarinn og Keilisborgarinn háðu harða baráttu um annað sætið og munaði aðeins 20 borgurum." },
+        { t: "p", texti: "Meistaraborgarinn náði fjórða sætinu og kjúklingaborgarinn því fimmta. Veganborgarinn seldist fjórum sinnum." }],
+      haegri: [
+        { t: "topplisti", titill: "Hamborgarar, seldir", atridi: [
           { heiti: "Með osti", gildi: "1.195" },
           { heiti: "Lúxusborgari", gildi: "958" },
           { heiti: "Keilisborgari", gildi: "938" },
-          { heiti: "Hauka meistara", gildi: "581" },
-          { heiti: "Kjúklingaborgari", gildi: "393" }] }],
-      haegri: [
-        { t: "topplisti", titill: "Bjór, seld glös og dósir", athugasemd: "Áfengislaus bjór seldist 1.349 sinnum.", atridi: [
-          { heiti: "Egils Light", gildi: "4.097" },
-          { heiti: "Peroni", gildi: "3.789" },
-          { heiti: "Boli", gildi: "3.115" },
-          { heiti: "Dósabjór 0,3 l", gildi: "2.515" },
-          { heiti: "Guinness", gildi: "1.657" }] }] },
+          { heiti: "Meistaraborgarinn", gildi: "581" },
+          { heiti: "Kjúklingaborgari", gildi: "393" }] }] },
 
     // ───────── Hvað seldist? ─────────
     { t: "hluti", snid: "kort",
       vinstri: [
         { t: "h2", texti: "Hvað seldist?" },
-        { t: "p", texti: "Bjórinn er stærsti söluflokkurinn, um fimmtungur sölunnar. Þar á eftir koma réttir dagsins, hamborgarar og hópar og veislur." },
+        { t: "p", texti: "Réttir dagsins og aðalréttir eru stærsti matarflokkurinn, þar á eftir koma hamborgarar og hópar og veislur. Samlokur, vefjur og smáréttir fylgja fast á eftir." },
         { t: "p", texti: "Salan jókst lítillega frá fyrra ári, eftir mikið stökk árið 2025. Vöxturinn kom úr hópum og veislum, þar sem salan tvöfaldaðist milli ára og er nú um 12% af allri sölu." },
         { t: "p", texti: "Powerade hefur sótt hratt á: 4.550 flöskur seldust, 55% fleiri en fyrir tveimur árum. Kaffið stendur alltaf fyrir sínu." }],
       haegri: [
-        { t: "topplisti", snid: "hlutfall", athugasemd: "Tíu stærstu vöruflokkarnir sem hlutfall af allri sölu í kassakerfinu.", atridi: [
-          { heiti: "Bjór", gildi: "22,3", birta: "22%" },
+        { t: "topplisti", snid: "hlutfall", athugasemd: "Stærstu flokkar í mat, kaffi og gosi, sem hlutfall af allri sölu í kassakerfinu.", atridi: [
           { heiti: "Réttir dagsins og aðalréttir", gildi: "13,2", birta: "13%" },
           { heiti: "Hamborgarar", gildi: "12,0", birta: "12%" },
           { heiti: "Hópar og veislur", gildi: "11,6", birta: "12%" },
@@ -81,23 +73,70 @@ const sida = {
           { heiti: "Bakkelsi", gildi: "7,0", birta: "7%" },
           { heiti: "Gos og orkudrykkir", gildi: "6,8", birta: "7%" },
           { heiti: "Kaffi og heitir drykkir", gildi: "3,9", birta: "4%" },
-          { heiti: "Vín og sterkt", gildi: "3,5", birta: "3%" },
           { heiti: "Salöt", gildi: "3,2", birta: "3%" }] }] },
+
+    // ───────── Jólahlaðborðin ─────────
+    { t: "hluti", jafnt: true,
+      vinstri: [
+        { t: "h2", texti: "Jólahlaðborðin eru komin til að vera" },
+        { t: "p", texti: "Jólahlaðborðin í golfskálanum hafa heppnast vel og eru orðin fastur liður á aðventunni hjá Keili. Eldhúsið leggur metnað í borðið: paté, grafinn lax, andabringur, kjötplattar og meðlæti, borið fram við kertaljós í skálanum við sjóinn." },
+        { t: "p", texti: "Hópar og veislur voru sá hluti sölunnar sem óx mest á árinu, og jólahlaðborðin eiga sinn þátt í því." }],
+      haegri: [
+        { t: "nefndir", atridi: [
+          { heiti: "Fyrir spilahópa", texti: "Hópar sem spila saman yfir sumarið geta lokað tímabilinu saman yfir góðum mat, á sama stað og þeir hittast hvort sem er." },
+          { heiti: "Fyrir fyrirtækjahópa", texti: "Golfskálinn tekur vel á móti vinnustöðum sem vilja halda jólaboð í hlýlegu og fallegu umhverfi." }] }],
+      eftir: [
+        { t: "myndir", snid: "safn", atridi: [
+          { src: M + "jolahladbord-bord.jpg", alt: "Jólahlaðborð í golfskálanum með kertum, salötum og kjötréttum.", texti: "Jólahlaðborð í golfskálanum", stada: "center 45%" },
+          { src: M + "grafinn-lax.jpg", alt: "Grafinn lax á silfurbakka með rifsberjum og dilli.", texti: "Grafinn lax" },
+          { src: M + "andabringur.jpg", alt: "Sneiddar andabringur á viðarbretti.", texti: "Andabringur" },
+          { src: M + "kjotbretti.jpg", alt: "Þunnt skorið kjöt á viðarbretti með rifsberjum og timjan." },
+          { src: M + "kjotbakki.jpg", alt: "Kjötbakki með rifsberjum og rósmarín og berjasósa í skál." }] }] },
+
+    // ───────── Veislur ─────────
+    { t: "hluti", snid: "kort", jafnt: true,
+      vinstri: [
+        { t: "h2", texti: "Veislur með útsýni yfir völlinn" },
+        { t: "p", texti: "Utan aðventunnar er golfskálinn vinsæll fyrir fjölskylduveislur, móttökur og hópa af ýmsu tagi. Smáréttahlaðborðin eru í sérstöku uppáhaldi: litlir borgarar, vefjur, rækjur, spjót, snittur, ostabakkar og sætir bitar." }],
+      haegri: [
+        { t: "p", texti: "Salurinn horfir yfir Hvaleyrarvöll og útsýnið fylgir með í kaupbæti. Hópar og veislur tvöfölduðust milli ára og eru nú um 12% af allri sölu veitingasölunnar." }],
+      eftir: [
+        { t: "myndir", snid: "safn", atridi: [
+          { src: M + "smarettahladbord-gluggi.jpg", alt: "Smáréttahlaðborð við glugga með útsýni yfir Hvaleyrarvöll.", texti: "Smáréttahlaðborð við gluggann út á völlinn" },
+          { src: M + "vefjur-snittur.jpg", alt: "Litlar vefjur á viðarbretti og snittur á bökkum.", texti: "Vefjur og snittur" },
+          { src: M + "raekjur-spjot-borgarar.jpg", alt: "Rækjur, spjót og litlir borgarar á veisluborði.", texti: "Rækjur, spjót og borgarar", stada: "center 70%" },
+          { src: M + "ostabakki.jpg", alt: "Ostabakki með vínberjum og jarðarberjum og bakki með sætum bitum.", texti: "Ostabakki og sætir bitar" },
+          { src: M + "snittur.jpg", alt: "Bakkar með snittum á veisluborði." }] },
+        { t: "p", texti: "Spilahópar, vinnustaðir og aðrir sem vilja panta jólahlaðborð eða halda veislu í golfskálanum eru hvattir til að hafa samband við veitingasöluna." }] },
+
+    // ───────── Skötuveislan á Þorláksmessu ─────────
+    { t: "hluti", snid: "dokkt", jafnt: true, yfirmerking: "Hefð á Þorláksmessu",
+      vinstri: [
+        { t: "h2", texti: "Skötuveislan sem enginn vill missa af" },
+        { t: "p", texti: "Skötuveislan í golfskálanum á Þorláksmessu er orðin ein vinsælasta samkoma ársins hjá Keili. Á hverju ári koma um 200 manns til okkar í kæsta skötu, saltfisk og grjónagraut, og ilmurinn segir til sín langt út á bílastæði." },
+        { t: "p", texti: "Eins og síðustu ár sér Láki hjá Salthúsinu í Grindavík um herlegheitin. Allur ágóði rennur til barna- og unglingastarfs Keilis, svo hver diskur styður unga kylfinga klúbbsins." }],
+      haegri: [
+        { t: "tolur", snid: "stadreyndir", atridi: [
+          { tala: "~200", texti: "gestir á hverju ári" },
+          { tala: "23. des.", texti: "húsið opnar kl. 11:15" },
+          { tala: "6.500 kr.", texti: "á mann" }] }],
+      eftir: [
+        { t: "mynd", snid: "auglysing", src: M + "skotuveisla-breid.jpg", farsimi: M + "skotuveisla-farsimi.jpg",
+          alt: "Auglýsing: Skötuveisla í golfskála Keilis á Þorláksmessu. Húsið opnar kl. 11:15, 6.500 kr. á mann. Kæst skata fyrir byrjendur og lengra komna, saltfiskur, grjónagrautur og heimagert rúgbrauð. Frítt kaffi. Láki hjá Salthúsinu í Grindavík sér um matinn. Allur ágóði rennur til barna- og unglingastarfs Keilis. Bókið sæti á vikar@keilir.is." },
+        { t: "p", texti: "Skata fyrir byrjendur og lengra komna, svo allir finna eitthvað við sitt hæfi. Við hvetjum félagsmenn, vini og vinnufélaga til að tryggja sér sæti sem fyrst." },
+        { t: "hnappur", texti: "Bókið sæti: vikar@keilir.is", href: "mailto:vikar@keilir.is?subject=Sk%C3%B6tuveisla%20%C3%A1%20%C3%9Eorl%C3%A1ksmessu" }] },
 
     // ───────── Þrjú ár í tölum ─────────
     { t: "hluti", kort: true,
       vinstri: [
         { t: "h2", texti: "Þrjú ár í tölum" },
-        { t: "p", texti: "Kaffibollunum fjölgar ár frá ári og hamborgarasalan er enn langt yfir því sem var 2024. Kranabjórinn náði hámarki 2025." },
+        { t: "p", texti: "Kaffibollunum fjölgar ár frá ári, Powerade-flöskunum líka, og hamborgarasalan er enn langt yfir því sem var 2024." },
         { t: "p", texti: "Beiðnum um „mínus tómata“ hefur fækkað úr 115 í 24. Hvort það er vegna betri tómata eða færri tómata á diskunum skal ósagt látið." }],
       haegri: [
         { t: "tafla", titill: "Þrjú ár í tölum: sala 2024–2026", dalkar: ["", "2024", "2025", "2026"], radir: [
           ["Kaffibollar", "7.680", "8.729", "**8.795**"],
-          ["Kranabjór, lítrar", "4.479", "**5.222**", "4.400"],
           ["Hamborgarar", "3.800", "**4.936**", "4.140"],
           ["Powerade-flöskur", "2.943", "4.318", "**4.550**"],
-          ["Egils Light, glös", "3.191", "**4.444**", "4.097"],
-          ["Peroni, glös", "**5.103**", "5.035", "3.789"],
           ["„Mínus tómatar“", "**115**", "98", "24"]] },
         { t: "p", texti: "Feitletrað: hæsta gildið á tímabilinu." }] },
 
@@ -122,17 +161,16 @@ const sida = {
           { tala: "88,7%", texti: "heildareinkunn Keilis hjá huldugestum, sú hæsta frá 2018" },
           { tala: "2", texti: "félagsmenn bentu á glútenlaus hamborgarabrauð, og sama birgja" }] }] },
 
-    // ───────── Framundan ─────────
-    { t: "hluti", snid: "dokkt", yfirmerking: "Framundan",
+    // ───────── Að lokum ─────────
+    { t: "hluti", snid: "dokkt", yfirmerking: "Að lokum",
       blokkir: [
-        { t: "h2", texti: "Golfskálinn fyrir hópa og veislur" },
-        { t: "p", texti: "Hópar og veislur voru sá hluti sölunnar sem óx mest á árinu. Golfskálinn hentar vel fyrir afmæli, fundi, hópferðir og aðrar samkomur, líka yfir veturinn þegar völlurinn er í hvíld." },
+        { t: "h2", texti: "Takk fyrir árið" },
+        { t: "p", texti: "Einkunnir félagsmanna hækkuðu í öllum liðum veitingasölunnar og huldugestir gáfu golfskálanum hæstu einkunn sem mælingin gefur nokkrum þætti hjá Keili. Það er fyrst og fremst fólkinu á 19. holunni að þakka." },
         { t: "skref", atridi: [
           { tala: "4,7", texti: "einkunn félagsmanna fyrir viðmót starfsfólks, var 4,4 í fyrra" },
           { tala: "98%", texti: "einkunn huldugesta fyrir golfskálann, hæsta einkunnin í mælingunni" },
-          { tala: "2×", texti: "sala í hópum og veislum tvöfaldaðist milli ára" }] },
-        { t: "p", texti: "Félagsmenn sem vilja halda viðburð í golfskálanum eru hvattir til að hafa samband við veitingasöluna. Ábendingar eru líka alltaf vel þegnar, til dæmis um glútenlaust hamborgarabrauð." }] },
-    { t: "mynd", breidd: "full", stada: "center 40%", src: M + "hvaleyri-sjovarnargardur.jpg", alt: "Hvaleyrarvöllur úr lofti: brautir og flatir á sjávarbakkanum, grjótgarður meðfram sjónum og áhorfendur á vellinum." },
+          { tala: "2×", texti: "sala í hópum og veislum tvöfaldaðist milli ára" }] }] },
+    { t: "mynd", breidd: "full", stada: "center 40%", src: F + "hvaleyri-sjovarnargardur.jpg", alt: "Hvaleyrarvöllur úr lofti: brautir og flatir á sjávarbakkanum, grjótgarður meðfram sjónum og áhorfendur á vellinum." },
 
     { t: "hluti", snid: "fotur", blokkir: [
       { t: "p", texti: "Heimildir: Kassakerfi veitingasölunnar nóv. 2025 – okt. 2026; Viðhorfskönnun Keilis 2026 og Better Business, Mystery Golfers 2026. Vöruflokkar eru flokkaðir eftir heiti vöru." }] },

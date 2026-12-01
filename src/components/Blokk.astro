@@ -99,7 +99,18 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 }
 
 {
-  b.t === 'mynd' && (
+  b.t === 'mynd' && b.snid === 'auglysing' && (
+    /* Auglýsing: öll myndin sést (ekki skorin); farsimi = önnur útgáfa (t.d. upprétt) fyrir mjóa skjái. */
+    <figure class:list={['b-mynd', 'b-mynd--auglysing', { 'b-mynd--tvaer': b.farsimi }]}>
+      <Mynd src={b.src} alt={b.alt || b.texti} class="b-mynd__img b-mynd__img--breid" sizes="(min-width: 900px) 1240px, calc(100vw - 40px)" widths={[640, 1000, 1400, 2000]} />
+      {b.farsimi && <Mynd src={b.farsimi} alt={b.alt || b.texti} class="b-mynd__img b-mynd__img--farsimi" sizes="calc(100vw - 40px)" widths={[480, 800, 1000]} />}
+      {b.texti && <figcaption class="myndatexti">{b.texti}</figcaption>}
+    </figure>
+  )
+}
+
+{
+  b.t === 'mynd' && b.snid !== 'auglysing' && (
     <figure class:list={['b-mynd', { 'b-mynd--full': b.breidd === 'full', 'b-mynd--mjo': b.breidd === 'mjo' }]} style={b.stada ? `--stada:${b.stada}` : undefined}>
       <Mynd src={b.src} alt={b.alt || b.texti} class="b-mynd__img" sizes={b.breidd === 'full' ? '100vw' : b.breidd === 'mjo' ? '(min-width: 900px) 360px, 320px' : '(min-width: 900px) 992px, calc(100vw - 40px)'} widths={[480, 640, 800, 1000, 1400, 2000]} />
       {b.texti && <figcaption class="myndatexti">{b.texti}</figcaption>}
@@ -108,7 +119,21 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 }
 
 {
-  b.t === 'myndir' && (
+  b.t === 'myndir' && b.snid === 'safn' && (
+    /* Myndasafn: fyrsta myndin stór (2×2), hinar litlar, myndatexti ofan á myndinni. */
+    <div class="b-myndir b-myndir--safn">
+      {b.atridi.map((a: any, i: number) => (
+        <figure class:list={['b-safn__mynd', { 'b-safn__mynd--stor': i === 0 }]} style={a.stada ? `--stada:${a.stada}` : undefined}>
+          <Mynd src={a.src} alt={a.alt} class="b-myndir__img" sizes={i === 0 ? '(min-width: 900px) 620px, 100vw' : '(min-width: 900px) 310px, 50vw'} widths={i === 0 ? [480, 800, 1200] : [320, 480, 640]} />
+          {a.texti && <figcaption class="myndatexti">{a.texti}</figcaption>}
+        </figure>
+      ))}
+    </div>
+  )
+}
+
+{
+  b.t === 'myndir' && b.snid !== 'safn' && (
     <div class:list={['b-myndir', b.snid && `b-myndir--${b.snid}`]}>
       {b.atridi.map((a: string | { src: string; alt?: string }) => (
         <Mynd
@@ -119,6 +144,14 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
         />
       ))}
     </div>
+  )
+}
+
+{
+  b.t === 'hnappur' && (
+    <p class="b-hnappur">
+      <a class="hnappur" href={b.href}>{b.texti}</a>
+    </p>
   )
 }
 
