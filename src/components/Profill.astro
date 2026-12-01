@@ -1,0 +1,36 @@
+---
+// Prófíll (blokk `profill`): samfélagsmiðlaprófíll Keilis eins og hann birtist í síma – nafn, þrjár tölur
+// sem telja upp (data-telja) og reitir með vinsælasta efni ársins (áhorf). Reitirnir eru venjulegur
+// listi svo skjálesarar lesa þá í röð; síminn sjálfur er bara skraut. Sjá README „Prófíll“.
+const { b } = Astro.props as { b: any };
+---
+
+<figure class="s-profill">
+  {b.titill && <figcaption class="s-profill__titill">{b.titill}</figcaption>}
+  <div class="s-profill__simi">
+    <div class="s-profill__haus">
+      <span class="s-profill__mynd" aria-hidden="true">K</span>
+      <span class="s-profill__nafn">
+        <b>{b.nafn}</b>
+        {b.notandi && <span>@{b.notandi}</span>}
+      </span>
+    </div>
+    <dl class="s-profill__tolur">
+      {b.tolur.map((a: any) => (
+        <div>
+          <dt>{a.texti}</dt>
+          <dd data-telja>{a.tala}</dd>
+        </div>
+      ))}
+    </dl>
+    <ol class="s-profill__reitir" aria-label={b.reitirTitill ?? 'Vinsælasta efni ársins'} data-vaxa>
+      {b.atridi.map((a: any, i: number) => (
+        <li class:list={['s-profill__reitur', `s-profill__reitur--${i % 3}`]} style={`--i:${i}`}>
+          {a.merki && <span class="s-profill__merki">{a.merki}</span>}
+          <span class="s-profill__heiti">{a.heiti}</span>
+          <span class="s-profill__ahorf">{a.gildi}<span class="sr-only"> áhorf</span></span>
+        </li>
+      ))}
+    </ol>
+  </div>
+</figure>

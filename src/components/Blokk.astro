@@ -7,6 +7,7 @@ import Veitingagraf from './Veitingagraf.astro';
 import Motadagatal from './Motadagatal.astro';
 import Hopur from './Hopur.astro';
 import Arshjol from './Arshjol.astro';
+import Profill from './Profill.astro';
 import Sveitir from './Sveitir.astro';
 import Texti from './Texti.astro';
 import { slod } from '../lib/skyrsla.js';
@@ -195,6 +196,7 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 {b.t === 'motadagatal' && <Motadagatal b={b} />}
 {b.t === 'hopur' && <Hopur b={b} />}
 {b.t === 'arshjol' && <Arshjol b={b} />}
+{b.t === 'profill' && <Profill b={b} />}
 {b.t === 'sveitir' && <Sveitir b={b} stig={stig} />}
 
 {
