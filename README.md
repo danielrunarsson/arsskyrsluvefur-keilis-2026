@@ -260,7 +260,13 @@ Töflur mega hafa 3–6 dálka.
 ## Veitingasalan 2026 (`src/efni/veitingasala-2026.js`)
 
 Síðan „Veitingasala“ í Skýrslu stjórnar er heilsíða sem fylgir skjalinu „Veitingasalan 2026“ band fyrir band, í sérskrá
-(`veitingasala2026` í `efni-2025.js`, í stað fyrri síðu; slóðin er óbreytt). Hún notar sömu myndir og fjármálakaflinn.
+(`veitingasala2026` í `efni-2025.js`, í stað fyrri síðu; slóðin er óbreytt). Myndirnar eru í `src/assets/myndir/veitingasala-2026/`.
+Síðan notar líka þrjár almennar blokkir sem má nota annars staðar:
+
+- `myndir` með `snid: "safn"`: myndasafn, fyrsta myndin stór (2×2) og hinar litlar (fjórar fylla röðina á tölvuskjá). `atridi: [{ src, alt, texti?, stada? }]`; `texti` birtist ofan á myndinni.
+- `mynd` með `snid: "auglysing"`: öll myndin sést (ekki skorin), með skugga. `farsimi` (valkvætt) = önnur útgáfa myndarinnar, t.d. upprétt, sem sést á skjám undir 700px.
+- `hnappur`: `{ texti, href }` – tengill sem hnappur (t.d. `mailto:` til að bóka sæti). Ljósgylltur í dökku bandi.
+
 Veitingagröfin eru í `src/components/Veitingagraf.astro`:
 
 | Gerð | Svið | Hvað |

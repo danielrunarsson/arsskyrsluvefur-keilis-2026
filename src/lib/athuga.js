@@ -15,7 +15,8 @@ const BLOKKIR = {
   listi: ['*atridi'],
   tolur: ['*atridi', 'snid'],
   tilvitnun: ['*texti'],
-  mynd: ['*src', 'alt', 'texti', 'breidd', 'stada'],
+  mynd: ['*src', 'alt', 'texti', 'breidd', 'stada', 'snid', 'farsimi'],
+  hnappur: ['*texti', '*href'],
   myndir: ['*atridi', 'snid'],
   myndband: ['*src', 'texti', 'lodrett', 'poster'],
   tafla: ['*dalkar', '*radir', 'titill', 'snid'],
@@ -194,6 +195,8 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
           break;
         case 'mynd':
           athugaMynd(bs, b.src);
+          if (b.farsimi) athugaMynd(`${bs} › farsímaútgáfa`, b.farsimi);
+          if (b.snid !== undefined && b.snid !== 'auglysing') w(bs, `óþekkt snið „${b.snid}“ – leyft er aðeins „auglysing“`);
           break;
         case 'myndir':
           atr.forEach((a, j) => athugaMynd(`${bs} › mynd ${j + 1}`, typeof a === 'string' ? a : a?.src));
