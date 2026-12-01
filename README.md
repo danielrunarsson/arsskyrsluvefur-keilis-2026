@@ -303,6 +303,12 @@ Síðan „Mótahald og skemmtanir“ í Félagsstarfi (slóðin `/motahald/` er
 `efni-2025.js`), byggð á skjalinu „Mótamál 2026 og mótaskrá 2027“ og tölum úr mótakerfi Keilis. Hún notar myndir úr
 fjármála- og íþróttakaflanum.
 
+## Ávarp formanns 2026 (`src/efni/avarp-2026.js`)
+
+Síðan „Ávarp formanns“ í Skýrslu stjórnar (slóðin `/avarp/` er óbreytt) er heilsíða í sérskrá (`avarp2026` í
+`efni-2025.js`, í stað fyrri langlestrarsíðu), byggð á skjalinu „Ávarp formanns 2026“ (Guðmundur Örn Óskarsson).
+Kaflinn „Athugasemdir (eyða fyrir birtingu)“ í skjalinu er ekki birtur. Gröf og myndir eru úr íþrótta- og fjármálaköflunum.
+
 ## Töflur á farsíma
 
 Fyrsti dálkur (heiti) er fastur, dálkar til hægri skrunast. Dofnun til hægri og „Strjúktu til hliðar →“ sýna að meira er til hliðar; vísbendingin hverfur eftir fyrsta skrun.
