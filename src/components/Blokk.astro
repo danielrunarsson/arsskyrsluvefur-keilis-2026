@@ -100,8 +100,8 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 
 {
   b.t === 'mynd' && (
-    <figure class:list={['b-mynd', { 'b-mynd--full': b.breidd === 'full' }]} style={b.stada ? `--stada:${b.stada}` : undefined}>
-      <Mynd src={b.src} alt={b.alt || b.texti} class="b-mynd__img" sizes={b.breidd === 'full' ? '100vw' : '(min-width: 900px) 992px, calc(100vw - 40px)'} widths={[480, 640, 800, 1000, 1400, 2000]} />
+    <figure class:list={['b-mynd', { 'b-mynd--full': b.breidd === 'full', 'b-mynd--mjo': b.breidd === 'mjo' }]} style={b.stada ? `--stada:${b.stada}` : undefined}>
+      <Mynd src={b.src} alt={b.alt || b.texti} class="b-mynd__img" sizes={b.breidd === 'full' ? '100vw' : b.breidd === 'mjo' ? '(min-width: 900px) 360px, 320px' : '(min-width: 900px) 992px, calc(100vw - 40px)'} widths={[480, 640, 800, 1000, 1400, 2000]} />
       {b.texti && <figcaption class="myndatexti">{b.texti}</figcaption>}
     </figure>
   )

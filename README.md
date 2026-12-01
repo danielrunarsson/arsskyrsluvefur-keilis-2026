@@ -226,7 +226,7 @@ með litum og letri vefsins, og notar fjármálagröfin hér að neðan.
 
 **Heilsíða** (`snid: "heilsida"` á síðu): engin hliðarvalmynd; kaflaflakkið sést efst á öllum skjástærðum og síðan
 er byggð úr böndum í fullri breidd. Ef fyrsta blokkin er `hluti` með `snid: "hetja"` verður hún dökkur haus síðunnar
-(yfirmerking, fyrirsögn og Deila efst í vinstri dálki). Á heilsíðu má líka nota `mynd` með `breidd: "full"` (og
+(yfirmerking, fyrirsögn og Deila efst í vinstri dálki). Á heilsíðu má líka nota `mynd` með `breidd: "mjo"` (mjó mynd upp á rönd, 4:5, mest 320px, t.d. andlitsmynd í haus), `mynd` með `breidd: "full"` (og
 `stada`, t.d. `"center 60%"`, fyrir myndfókus), `myndir` með `snid: "threnna"` (þrjár myndir hlið við hlið) og
 `tolur` með `snid: "stadreyndir"` (tala og texti með gylltri línu).
 
@@ -303,6 +303,12 @@ Myndirnar eru úr sömu fréttum, í `src/assets/myndir/kvennastarf-2026/`.
 Síðan „Mótahald og skemmtanir“ í Félagsstarfi (slóðin `/motahald/` er óbreytt) er heilsíða í sérskrá (`motahald2026` í
 `efni-2025.js`), byggð á skjalinu „Mótamál 2026 og mótaskrá 2027“ og tölum úr mótakerfi Keilis. Hún notar myndir úr
 fjármála- og íþróttakaflanum.
+
+## Ávarp formanns 2026 (`src/efni/avarp-2026.js`)
+
+Síðan „Ávarp formanns“ í Skýrslu stjórnar (slóðin `/avarp/` er óbreytt) er heilsíða í sérskrá (`avarp2026` í
+`efni-2025.js`, í stað fyrri langlestrarsíðu), byggð á skjalinu „Ávarp formanns 2026“ (Guðmundur Örn Óskarsson).
+Kaflinn „Athugasemdir (eyða fyrir birtingu)“ í skjalinu er ekki birtur. Gröf og myndir eru úr íþrótta- og fjármálaköflunum.
 
 ## Töflur á farsíma
 
