@@ -21,7 +21,7 @@ const sida = {
         { t: "p", texti: "Í fyrra sagði ég að klúbburinn hefði stækkað um nokkur númer með Íslandsmótinu á Hvaleyrarvelli. Í ár sáum við hvað sá vöxtur getur gefið af sér. Félögum heldur áfram að fjölga á Sveinskotsvelli og Hvaleyrarvöllur er fullur enn eitt árið. Ánægja félagsmanna hefur aldrei mælst meiri, og framkvæmdir við stækkun golfskálans eru hafnar." },
         { t: "p", texti: "Ég ætla að fara yfir það helsta, en líka nefna það sem við þurfum að gera betur." }],
       haegri: [
-        { t: "mynd", src: "myndir/u/2025/12/gummi_stjorn_24-scaled.jpg", alt: "Guðmundur Örn Óskarsson, formaður Keilis, brosandi í dökkum jakka og hvítri skyrtu.", texti: "Guðmundur Örn Óskarsson, formaður Keilis" }] },
+        { t: "mynd", stada: "center 12%", src: "myndir/u/2025/12/gummi_stjorn_24-scaled.jpg", alt: "Guðmundur Örn Óskarsson, formaður Keilis, brosandi í dökkum jakka og hvítri skyrtu.", texti: "Guðmundur Örn Óskarsson, formaður Keilis" }] },
 
     // ───────── Lykiltölur ─────────
     { t: "hluti", blokkir: [
@@ -32,13 +32,13 @@ const sida = {
         { heiti: "Einkunn Hvaleyrarvallar", tala: "4,3", texti: "af 5, sú hæsta frá upphafi" }] }] },
 
     // ───────── Keppnisárið ─────────
-    { t: "mynd", breidd: "full", stada: "center 40%", src: I + "oliver-eli-bikar.jpg", alt: "Óliver Elí Björnsson í rauðri pólóskyrtu krýpur á golfvelli við hlið stórs silfurbikars.", texti: "Óliver Elí Björnsson með bikarinn eftir sigurinn á R&A Boys' Amateur Championship á Gailes Links. Mynd: The R&A" },
+    { t: "mynd", breidd: "full", stada: "center 8%", src: I + "oliver-eli-bikar.jpg", alt: "Óliver Elí Björnsson í rauðri pólóskyrtu krýpur á golfvelli við hlið stórs silfurbikars.", texti: "Óliver Elí Björnsson með bikarinn eftir sigurinn á R&A Boys' Amateur Championship á Gailes Links. Mynd: The R&A" },
     { t: "hluti", afast: true, jafnt: true,
       vinstri: [
         { t: "h2", texti: "Keppnisár sem seint gleymist" },
         { t: "p", texti: "Einn af hápunktum ársins var sannarlega sigur **Ólivers Elís Björnssonar** á R&A Boys' Amateur Championship á Gailes Links. Hann varð fyrstur Íslendinga til að vinna mótið, sem hefur verið haldið frá 1921." },
         { t: "p", texti: "Viku síðar lék hann fyrir lið meginlands Evrópu í Jacques Léglise Trophy, og næsta sumar keppir hann á The Amateur Championship og í lokaúrtökumóti fyrir The Open. Það var gaman að sjá golfskálann fullan af félögum og fólki úr hreyfingunni þegar við tókum á móti honum 18. ágúst." },
-        { t: "mynd", src: I + "mottaka-oliver-eli.jpg", alt: "Maður í jakkafötum afhendir Óliver Elí blómvönd í golfskálanum; á skjá í bakgrunni er mynd af golfvelli.", texti: "Móttaka fyrir Óliver Elí í golfskála Keilis 18. ágúst. Mynd: keilir.is" }],
+        { t: "mynd", stada: "center 25%", src: I + "mottaka-oliver-eli.jpg", alt: "Maður í jakkafötum afhendir Óliver Elí blómvönd í golfskálanum; á skjá í bakgrunni er mynd af golfvelli.", texti: "Móttaka fyrir Óliver Elí í golfskála Keilis 18. ágúst. Mynd: keilir.is" }],
       haegri: [
         { t: "h3", texti: "Sex Íslandsmeistaratitlar í einstaklingskeppni" },
         { t: "listi", atridi: [
