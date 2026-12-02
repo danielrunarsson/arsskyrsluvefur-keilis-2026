@@ -41,7 +41,7 @@ const BLOKKIR = {
   skref: ['*atridi'],
   // Veitingagröf (src/components/Veitingagraf.astro).
   kvittun: ['*titill', '*atridi', '*lysing', 'undirtitill', 'vinsaelast', 'athugasemd', 'kvedja'],
-  topplisti: ['*atridi', 'titill', 'snid', 'athugasemd'],
+  topplisti: ['*atridi', 'titill', 'snid', 'athugasemd', 'fra'],
   // Mótadagatal (src/components/Motadagatal.astro).
   motadagatal: ['*atridi', 'titill', 'samantekt'],
   // Hópur (src/components/Hopur.astro): fólk sem golfkúlur, ein á mann.
@@ -298,6 +298,7 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
           break;
         case 'topplisti':
           if (b.snid !== undefined && b.snid !== 'hlutfall') w(bs, `óþekkt snið „${b.snid}“ – leyft er aðeins „hlutfall“`);
+          if (b.fra !== undefined && !ER_TALA(b.fra)) v(bs, `fra á að vera tala (er ${b.fra})`);
           atr.forEach((a, j) => {
             if (!a?.heiti) v(bs, `atriði ${j + 1}: heiti vantar`);
             if (!ER_TALA(a?.gildi ?? '')) v(bs, `atriði ${j + 1}: gildi á að vera tala, t.d. "1.195" (er ${a?.gildi})`);

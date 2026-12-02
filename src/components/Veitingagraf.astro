@@ -17,7 +17,9 @@ let topp: any = null;
 if (b.t === 'topplisti') {
   const radir = b.atridi.map((a: any) => ({ heiti: a.heiti, v: lesa(a.gildi), birta: a.birta ?? String(a.gildi) }));
   const mx = Math.max(...radir.map((r: any) => r.v)) || 1;
-  topp = radir.map((r: any) => ({ ...r, pct: (r.v / mx) * 100 }));
+  // `fra` (valkvætt): súlurnar byrja við þetta gildi svo lítill munur sjáist (t.d. hringtímar í mínútum)
+  const fra = b.fra !== undefined ? lesa(b.fra) : 0;
+  topp = radir.map((r: any) => ({ ...r, pct: Math.max(2, ((r.v - fra) / (mx - fra || 1)) * 100) }));
 }
 const hlutfall = b.snid === 'hlutfall';
 ---
