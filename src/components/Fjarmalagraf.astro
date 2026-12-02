@@ -195,13 +195,13 @@ if (b.t === 'flogg') {
       <div class="f-skipting__stika" aria-hidden="true" data-vaxa>
         {skipting.map((r: any) => (
           <span class:list={['f-skipting__hluti', `f-skipting__hluti--${r.i}`]} style={`flex:${r.v}`}>
-            {r.pct >= (b.merkiFra ?? 12) && <span class="f-skipting__merki">{r.heiti} {snida(r.v, b.aukastafir ?? 0)}</span>}
+            {r.pct >= (b.merkiFra ?? 12) && <span class="f-skipting__merki">{r.heiti} {snida(r.v, b.aukastafir ?? 0)}{b.eining === '%' && '%'}</span>}
           </span>
         ))}
       </div>
       {b.titill && <figcaption class="f-skipting__titill">{b.titill}</figcaption>}
       {b.lina !== false && (
-        <p class="f-skipting__lina">{skipting.map((r: any) => `${r.heiti} ${snida(r.v, b.aukastafir ?? 1)}`).join(' · ')}</p>
+        <p class="f-skipting__lina">{skipting.map((r: any) => `${r.heiti} ${snida(r.v, b.aukastafir ?? 1)}${b.eining === '%' ? '%' : ''}`).join(' · ')}</p>
       )}
     </figure>
   )

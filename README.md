@@ -279,21 +279,35 @@ Veitingagröfin eru í `src/components/Veitingagraf.astro`:
 Síðan „Leikhraði“ í Skýrslu stjórnar (slóðin `/tagmarshal/` er óbreytt) er heilsíða í sérskrá (`leikhradi2026` í
 `efni-2025.js`, í stað fyrri TagMarshal-síðu). Tölurnar koma úr TagMarshal (dagleg meðaltöl, eftir rástíma og holum) tengdum
 við rástímabókanir úr Golfbox. Mótsdagar eru dagar með skráðu móti eða átta eða fleiri samfelldum lokuðum rástímum milli
-06:30 og 14:45 (mót bókuð sem lokun); styttri lokanir eru gestahópar og viðhaldslokanir mán/mið/fös 06:30–07:33 eru ekki taldar.
+06:30 og 14:45 (mót bókuð sem lokun); dagar með styttri lokunum eru „dagar með gestahópum“ og viðhaldslokanir
+mán/mið/fös 06:30–07:33 eru ekki taldar. Aðrir dagar með a.m.k. 10 bókuðum ráshópum eru venjulegir dagar.
 Síðan er skrifuð fyrir almenning: orðið „lokun“ er ekki notað. Meðaltöl eru vegin með ráshópum, eins og TagMarshal
-reiknar (venjulegir dagar 4:17, mótsdagar 4:40, allt saman 4:23); rástíma- og vikudagatölurnar voru sóttar dag fyrir dag
-úr TagMarshal og eru vistaðar í `gogn/leikhradi-dagtegund-2026.json` (ekki í git).
+reiknar (venjulegir dagar 4:16, dagar með gestahópum 4:21, mótsdagar 4:40, allt saman 4:23); rástíma- og vikudagatölurnar
+voru sóttar dag fyrir dag úr TagMarshal og eru vistaðar í `gogn/leikhradi-dagtegund-2026.json` (ekki í git).
+Í vikudagagrafinu eru gildi aðeins sýnd þar sem flokkurinn átti a.m.k. þrjá daga.
 
-**Tímasúlur** (`timasulur`, `src/components/Timasulur.astro`): tveir eða fleiri flokkar bornir saman í hverri röð, t.d.
-venjulegir dagar (gyllt) og mótsdagar (dökkt) eftir rástíma eða vikudegi.
+**Tímasúlur** (`timasulur`, `src/components/Timasulur.astro`): tveir eða þrír flokkar bornir saman í hverri röð, t.d.
+venjulegir dagar (gyllt), dagar með gestahópum (grátt) og mótsdagar (dökkt) eftir rástíma eða vikudegi.
 
 ```js
-{ t: "timasulur", titill: "Meðalhringur eftir vikudögum 2026", flokkar: ["Venjulegir dagar", "Mótsdagar"], fra: "3:50",
-  athugasemd: "Súlurnar byrja við 3:50.", atridi: [{ heiti: "Mánudagur", gildi: ["4:14", "4:47"] }, …] }
+{ t: "timasulur", titill: "Meðalhringur eftir vikudögum 2026", flokkar: ["Venjulegir dagar", "Með gestahópum", "Mótsdagar"],
+  fra: "3:50", athugasemd: "Súlurnar byrja við 3:50.", atridi: [{ heiti: "Þriðjudagur", gildi: ["4:13", null, "4:35"] }, …] }
 ```
 
 Gildi eru tímar „k:mm“ (eða `null` ef gögn vantar), eitt á flokk; `fra` er tíminn sem súlurnar byrja við. Tímarnir telja
 upp sem klukkustundir og mínútur. Efnisathugunin stöðvar build ef gildi er ekki á forminu „k:mm“ eða fjöldi gilda passar ekki.
+
+**Handlóð** (`handlod`, `src/components/Handlod.astro`): tvö gildi í hverri röð, t.d. 2025 (hringur) og 2026 (fylltur
+punktur), á sameiginlegum ási með línu á milli, svo breytingin sést í hverri röð.
+
+```js
+{ t: "handlod", titill: "Meðalhringur eftir rástíma", flokkar: ["2025", "2026"], fra: "4:00", til: "4:40",
+  athugasemd: "…", atridi: [{ heiti: "kl. 7–8", gildi: ["4:31", "4:13"] }, …] }
+```
+
+Nákvæmlega tveir flokkar og tvö gildi „k:mm“ í hverri röð; `fra`/`til` ráða ásnum (sjálfgefið lægsta og hæsta gildi).
+
+**Skipting í %**: `skipting` með `eining: "%"` bætir „%“ aftan við tölurnar (í stikunni og línunni undir).
 
 ## Viðhorfskönnun 2026 (`src/efni/vidhorfskonnun-2026.js`)
 
