@@ -42,6 +42,8 @@ const BLOKKIR = {
   // Veitingagröf (src/components/Veitingagraf.astro).
   kvittun: ['*titill', '*atridi', '*lysing', 'undirtitill', 'vinsaelast', 'athugasemd', 'kvedja'],
   topplisti: ['*atridi', 'titill', 'snid', 'athugasemd', 'fra'],
+  // Tímasúlur (src/components/Timasulur.astro): tveir flokkar bornir saman í hverri röð, tímar „k:mm“.
+  timasulur: ['*flokkar', '*atridi', 'titill', 'fra', 'athugasemd'],
   // Mótadagatal (src/components/Motadagatal.astro).
   motadagatal: ['*atridi', 'titill', 'samantekt'],
   // Hópur (src/components/Hopur.astro): fólk sem golfkúlur, ein á mann.
@@ -304,6 +306,17 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
             if (!ER_TALA(a?.gildi ?? '')) v(bs, `atriði ${j + 1}: gildi á að vera tala, t.d. "1.195" (er ${a?.gildi})`);
           });
           break;
+        case 'timasulur': {
+          const TIMI = /^\d{1,2}:\d{2}$/;
+          if (!Array.isArray(b.flokkar) || b.flokkar.length < 2 || b.flokkar.some((f) => typeof f !== 'string')) v(bs, 'flokkar á að vera listi með a.m.k. tveimur heitum');
+          if (b.fra !== undefined && !TIMI.test(String(b.fra))) v(bs, `fra á að vera tími „k:mm“ (er ${b.fra})`);
+          atr.forEach((a, j) => {
+            if (!a?.heiti) v(bs, `röð ${j + 1}: heiti vantar`);
+            if (!Array.isArray(a?.gildi) || a.gildi.length !== (b.flokkar?.length ?? 0)) { v(bs, `röð ${j + 1}: gildi á að vera listi, eitt gildi á flokk`); return; }
+            a.gildi.forEach((g, i) => { if (g !== null && !TIMI.test(String(g))) v(bs, `röð ${j + 1}, gildi ${i + 1}: á að vera tími „k:mm“ eða null (er ${g})`); });
+          });
+          break;
+        }
         case 'tolukort':
           atr.forEach((a, j) => { if (!a?.heiti || !a?.tala) v(bs, `kort ${j + 1}: heiti og tala verða að vera til`); });
           break;

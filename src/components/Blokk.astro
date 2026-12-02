@@ -9,6 +9,7 @@ import Hopur from './Hopur.astro';
 import Arshjol from './Arshjol.astro';
 import Profill from './Profill.astro';
 import Sveitir from './Sveitir.astro';
+import Timasulur from './Timasulur.astro';
 import Texti from './Texti.astro';
 import { slod } from '../lib/skyrsla.js';
 import { skjalStaerd } from '../lib/skjol.js';
@@ -231,6 +232,7 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 {b.t === 'arshjol' && <Arshjol b={b} />}
 {b.t === 'profill' && <Profill b={b} />}
 {b.t === 'sveitir' && <Sveitir b={b} stig={stig} />}
+{b.t === 'timasulur' && <Timasulur b={b} />}
 
 {
   /* Band (`hluti`) á heilsíðu: full breidd, efni í miðjuðum ramma. Röð: yfirmerking, blokkir, dálkar
