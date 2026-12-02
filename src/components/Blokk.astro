@@ -330,7 +330,12 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
         {b.atridi.map((a: any) => (
           <div>
             <dt>
-              {b.snid === 'spjold' && <span class="b-folk__stafir" aria-hidden="true">{upphafsstafir(a.nafn)}</span>}
+              {b.snid === 'spjold' &&
+                (a.mynd ? (
+                  <span class="b-folk__mynd"><Mynd src={a.mynd} skraut widths={[120, 240]} sizes="64px" /></span>
+                ) : (
+                  <span class="b-folk__stafir" aria-hidden="true">{upphafsstafir(a.nafn)}</span>
+                ))}
               {a.nafn}
             </dt>
             <dd>

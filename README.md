@@ -263,9 +263,9 @@ Síðan „Fólkið“ í Skýrslu stjórnar er heilsíða í sérskrá (`folkid
 
 | Gerð | Svið | Hvað |
 |---|---|---|
-| `stigatafla` | `titill` (birtist undir töflunni), `atridi: [{ heiti, tala, breyting? }]`, `yfirskrift` (skilti efst, sjálfgefið „Keilir“), `dalkar` (þrjár dálkafyrirsagnir), `athugasemd` | Stigatafla (`src/components/Stigatafla.astro`): lykiltölur eins og gamaldags stigatafla á golfmóti. Heiti stafað í hvítum reitum (mest 12 stafir svo það passi í síma), tölur telja upp og `breyting` er rauð eins og skor undir pari. Hönnuð fyrir dökkt band (`hetja`). Venjuleg tafla fyrir skjálesara |
+| `stigatafla` | `titill` (birtist undir töflunni), `atridi: [{ heiti, tala, breyting? }]`, `yfirskrift` (skilti efst, sjálfgefið „Keilir“), `dalkar` (þrjár dálkafyrirsagnir), `athugasemd` | Stigatafla (`src/components/Stigatafla.astro`): lykiltölur eins og gamaldags stigatafla á golfmóti. Heiti stafað í hvítum reitum (mest 10 stafir í hverjum hluta; `|` skiptir löngu heiti í tvær línur í síma, t.d. `"Vallar|starfsmenn"`), tölur telja upp og `breyting` er rauð eins og skor undir pari. Hönnuð fyrir dökkt band (`hetja`). Venjuleg tafla fyrir skjálesara |
 | `staflar` | `flokkar` (t.d. tveir vellir), `atridi: [{ heiti, gildi: [..], breyting? }]`, `titill`, `athugasemd` | Staflar (`src/components/Staflar.astro`): staflaðar láréttar súlur, ein röð á flokk, með samtölu (telur upp) og breytingu (`+…` gyllt). Fyrri flokkur svartur, seinni gylltur |
-| `folk` með `snid: "spjold"` | `atridi: [{ nafn, hlutverk, merki? }]` | Fólk sem nafnspjöld með upphafsstöfum í hring; `merki` (t.d. „Nýr“) birtist sem lítill miði. Notið í fullri breidd (`blokkir`/`eftir`), ekki í hálfum dálki |
+| `folk` með `snid: "spjold"` | `atridi: [{ nafn, hlutverk, merki?, mynd? }]` | Fólk sem nafnspjöld með mynd (`mynd`, t.d. `myndir/folk-2026/...`, ferningur) eða upphafsstöfum í hring; `merki` (t.d. „Nýr“) birtist sem lítill miði. Notið í fullri breidd (`blokkir`/`eftir`), ekki í hálfum dálki |
 
 ## Veitingasalan 2026 (`src/efni/veitingasala-2026.js`)
 

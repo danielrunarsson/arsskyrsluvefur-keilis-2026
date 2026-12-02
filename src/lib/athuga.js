@@ -340,7 +340,7 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
         case 'stigatafla':
           atr.forEach((a, j) => {
             if (!a?.heiti || !a?.tala) v(bs, `röð ${j + 1}: heiti og tala verða að vera til`);
-            else if (String(a.heiti).length > 12) v(bs, `röð ${j + 1}: heiti má mest vera 12 stafir svo það passi í síma (er ${String(a.heiti).length})`);
+            else if (String(a.heiti).split('|').some((h) => h.length > 10)) v(bs, `röð ${j + 1}: hver hluti heitis má mest vera 10 stafir svo hann passi í síma; skiptu löngu heiti með | (t.d. "Vallar|starfsmenn")`);
           });
           break;
         case 'staflar':

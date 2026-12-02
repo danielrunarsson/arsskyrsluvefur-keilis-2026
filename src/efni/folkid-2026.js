@@ -6,6 +6,8 @@
 // Heilsíða (snid: "heilsida") í böndum (`hluti`). Haus: `stigatafla`; félagar: `staflar`; fólk sem nafnspjöld
 // (`folk` með snid "spjold").
 
+const M = "myndir/folk-2026/";
+
 const sida = {
   slug: "folkid", kafli: "stjorn", heiti: "Fólkið", snid: "heilsida",
   fyrirsogn: "Fólkið á bak við ", fyrirsognSkaletrun: "Keili", kicker: "Ársskýrsla Keilis 2026 · Fólkið",
@@ -17,13 +19,13 @@ const sida = {
         { t: "p", texti: "Golfklúbburinn Keilir er fyrst og fremst fólkið sem í honum starfar: stjórn, starfsfólk, þjálfarar, nefndarfólk og sjálfboðaliðar. Hér er sagt frá því hverjir héldu starfinu gangandi á starfsárinu 2026." },
         { t: "p", texti: "Félögum fjölgaði um **148** á árinu og voru **2.340** í lok starfsársins. Nær öll fjölgunin var á Sveinskotsvelli. Fyrir framlag allra sem lögðu hönd á plóg er klúbburinn þakklátur." }],
       haegri: [
-        { t: "stigatafla", yfirskrift: "Keilir 2026", titill: "Fólkið í tölum, starfsárið 2026. Breyting frá fyrra ári er rauð, eins og skor undir pari.",
+        { t: "stigatafla", yfirskrift: "Keilir 2026", titill: "Fólkið í tölum, starfsárið 2026. Rauðu tölurnar sýna fjölgun á árinu, eins og skor undir pari; 415 bættust við á biðlistann.",
           dalkar: ["", "Fjöldi", "Breyting"], atridi: [
             { heiti: "Félagar", tala: "2.340", breyting: "+148" },
             { heiti: "Sveinskot", tala: "917", breyting: "+143" },
             { heiti: "Hvaleyri", tala: "1.423", breyting: "+5" },
-            { heiti: "Biðlisti", tala: "806" },
-            { heiti: "Vallarfólk", tala: "20", breyting: "+1" },
+            { heiti: "Biðlisti", tala: "806", breyting: "+415" },
+            { heiti: "Vallar|starfsmenn", tala: "20", breyting: "+1" },
             { heiti: "Þjálfarar", tala: "12" },
             { heiti: "Stjórn", tala: "7" }] }] },
 
@@ -51,13 +53,13 @@ const sida = {
         { t: "p", texti: "Á starfsárinu voru haldnir **14 formlegir stjórnarfundir**, auk fjölmargra nefndafunda og annarra vinnufunda." }],
       eftir: [
         { t: "folk", snid: "spjold", titill: "Stjórn starfsárið 2026", atridi: [
-          { nafn: "Guðmundur Örn Óskarsson", hlutverk: "Formaður" },
-          { nafn: "Guðríður Hjördís Baldursdóttir", hlutverk: "Varaformaður" },
-          { nafn: "Bjarni Þór Gunnlaugsson", hlutverk: "Gjaldkeri" },
-          { nafn: "Már Sveinbjörnsson", hlutverk: "Ritari" },
-          { nafn: "Sveinn Sigurbergsson", hlutverk: "Meðstjórnandi" },
-          { nafn: "Ólafur Ingi Tómasson", hlutverk: "Meðstjórnandi" },
-          { nafn: "Lilja Guðríður Karlsdóttir", hlutverk: "Meðstjórnandi", merki: "Ný" }] },
+          { nafn: "Guðmundur Örn Óskarsson", hlutverk: "Formaður", mynd: M + "gudmundur-orn-oskarsson.jpg" },
+          { nafn: "Guðríður Hjördís Baldursdóttir", hlutverk: "Varaformaður", mynd: M + "gudridur-hjordis-baldursdottir.jpg" },
+          { nafn: "Bjarni Þór Gunnlaugsson", hlutverk: "Gjaldkeri", mynd: M + "bjarni-thor-gunnlaugsson.jpg" },
+          { nafn: "Már Sveinbjörnsson", hlutverk: "Ritari", mynd: M + "mar-sveinbjornsson.jpg" },
+          { nafn: "Sveinn Sigurbergsson", hlutverk: "Meðstjórnandi", mynd: M + "sveinn-sigurbergsson.jpg" },
+          { nafn: "Ólafur Ingi Tómasson", hlutverk: "Meðstjórnandi", mynd: M + "olafur-ingi-tomasson.jpg" },
+          { nafn: "Lilja Guðríður Karlsdóttir", hlutverk: "Meðstjórnandi", merki: "Ný", mynd: M + "lilja-gudridur-karlsdottir.jpg" }] },
         { t: "folk", titill: "Skoðunarmenn ársreiknings", atridi: [
           { nafn: "Jón Hákon Hjaltalín", hlutverk: "Skoðunarmaður" },
           { nafn: "Sigurður Tryggvi Sigurðsson", hlutverk: "Skoðunarmaður" }] }] },
@@ -69,17 +71,17 @@ const sida = {
         { t: "p", texti: "Fastráðið starfsfólk Keilis sér um rekstur klúbbsins, vallanna, veitingasölunnar, Hraunkots og íþróttastarfsins allt árið. **Bjarki Freyr Ragnarsson** bættist í hópinn á vellinum, en hann hafði áður starfað hjá okkur tímabundið, meðal annars við uppbyggingu nýrrar starfsmannaaðstöðu í áhaldahúsinu. **Jón Árni Kárason** kom nýr til starfa í Hraunkoti." }],
       eftir: [
         { t: "folk", snid: "spjold", titill: "Heilsársstarfsfólk 2026", atridi: [
-          { nafn: "Ólafur Þór Ágústsson", hlutverk: "Framkvæmdastjóri" },
-          { nafn: "Hrefna Helgadóttir", hlutverk: "Veitingasala" },
-          { nafn: "Haukur Jónsson", hlutverk: "Yfirvallarstjóri" },
-          { nafn: "Rúnar Geir Gunnarsson", hlutverk: "Aðstoðarvallarstjóri" },
-          { nafn: "Ingibergur Alex Elvarsson", hlutverk: "Aðstoðarvallarstjóri" },
+          { nafn: "Ólafur Þór Ágústsson", hlutverk: "Framkvæmdastjóri", mynd: M + "olafur-thor-agustsson.jpg" },
+          { nafn: "Hrefna Helgadóttir", hlutverk: "Veitingasala", mynd: M + "hrefna-helgadottir.jpg" },
+          { nafn: "Haukur Jónsson", hlutverk: "Yfirvallarstjóri", mynd: M + "haukur-jonsson.jpg" },
+          { nafn: "Rúnar Geir Gunnarsson", hlutverk: "Aðstoðarvallarstjóri", mynd: M + "runar-geir-gunnarsson.jpg" },
+          { nafn: "Ingibergur Alex Elvarsson", hlutverk: "Aðstoðarvallarstjóri", mynd: M + "ingibergur-alex-elvarsson.jpg" },
           { nafn: "Sveinn Ingi Nilsen", hlutverk: "Vélvirki, verkstæði" },
           { nafn: "Bjarki Freyr Ragnarsson", hlutverk: "Vallarstarfsmaður", merki: "Nýr" },
-          { nafn: "Davíð Kristján Hreiðarsson", hlutverk: "Skrifstofa" },
-          { nafn: "Vikar Jónasson", hlutverk: "Þjónustustjóri" },
-          { nafn: "Birgir Björn Magnússon", hlutverk: "Íþróttastjóri" },
-          { nafn: "Axel Bóasson", hlutverk: "Afreks- og yfirþjálfari" },
+          { nafn: "Davíð Kristján Hreiðarsson", hlutverk: "Skrifstofa", mynd: M + "david-kristjan-hreidarsson.jpg" },
+          { nafn: "Vikar Jónasson", hlutverk: "Þjónustustjóri", mynd: M + "vikar-jonasson.jpg" },
+          { nafn: "Birgir Björn Magnússon", hlutverk: "Íþróttastjóri", mynd: M + "birgir-bjorn-magnusson.jpg" },
+          { nafn: "Axel Bóasson", hlutverk: "Afreks- og yfirþjálfari", mynd: M + "axel-boasson.jpg" },
           { nafn: "Nökkvi Andrésson", hlutverk: "Hraunkot" },
           { nafn: "Jón Árni Kárason", hlutverk: "Hraunkot", merki: "Nýr" }] }] },
 
@@ -102,7 +104,7 @@ const sida = {
         { t: "p", texti: "**Benedikt Jónasson** og **Sveinn Sigurbergsson** hlupu í öll verk á vellinum og veittu ómetanlega hjálp á árinu. Við þökkum þeim kærlega fyrir." }],
       haegri: [
         { t: "h3", texti: "Kvödd með þökkum" },
-        { t: "p", texti: "**Tinna Jóhannsdóttir** gekk úr stjórn á aðalfundinum. Við þökkum henni kærlega fyrir störf sín í þágu klúbbsins, meðal annars sem formaður íþróttanefndar og markaðsnefndar." },
+        { t: "p", texti: "**Tinna Jóhannsdóttir** gekk úr stjórn á síðasta aðalfundi. Við þökkum henni kærlega fyrir störf sín í þágu klúbbsins, meðal annars sem formaður íþróttanefndar og markaðsnefndar." },
         { t: "p", texti: "**Christopher Elrick** (Chris) lét af störfum í febrúar 2026. Hann kom aftur til okkar árið 2025 eftir uppbyggingu nýju holanna í Brautarholti og nýttist vel í framkvæmdum á vellinum. Við þökkum honum fyrir vel unnin störf og óskum honum velfarnaðar." }] },
 
     // ───────── Eftirlit, verslun og veitingar ─────────
@@ -123,8 +125,8 @@ const sida = {
         { t: "p", texti: "Tólf manns skipuðu þjálfarateymi Keilis árið 2026, og tíu þeirra eru með PGA- eða ÍSÍ-menntun. Nánar er sagt frá þjálfurunum og menntun þeirra í kaflanum um íþróttastarfið." }],
       eftir: [
         { t: "folk", snid: "spjold", titill: "Þjálfarateymi Keilis 2026", atridi: [
-          { nafn: "Birgir Björn Magnússon", hlutverk: "Íþróttastjóri" },
-          { nafn: "Axel Bóasson", hlutverk: "Afreks- og yfirþjálfari" },
+          { nafn: "Birgir Björn Magnússon", hlutverk: "Íþróttastjóri", mynd: M + "birgir-bjorn-magnusson.jpg" },
+          { nafn: "Axel Bóasson", hlutverk: "Afreks- og yfirþjálfari", mynd: M + "axel-boasson.jpg" },
           { nafn: "Karen Sævarsdóttir", hlutverk: "Golfkennari" },
           { nafn: "Gunnar Geir Gústafsson", hlutverk: "Golfkennari" },
           { nafn: "Ísak Jasonarson", hlutverk: "Golfkennari" },

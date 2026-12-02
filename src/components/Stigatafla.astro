@@ -1,6 +1,7 @@
 ---
 // Stigatafla (blokk `stigatafla`): lykiltölur settar upp eins og gamaldags stigatafla á golfmóti –
 // græn tafla, heiti stafað í hvítum reitum og tölur í reitum sem telja upp (data-telja).
+// `|` í heiti merkir hvar má skipta því í tvær línur í síma (t.d. "Vallar|starfsmenn").
 // Er venjuleg tafla fyrir skjálesara (stafareitirnir eru faldir og heitið lesið í heild). Sjá README „Stigatafla“.
 const { b } = Astro.props as { b: any };
 const dalkar: string[] = b.dalkar ?? ['', 'Fjöldi', 'Breyting'];
@@ -24,11 +25,15 @@ const breytingar = b.atridi.some((a: any) => a.breyting);
           <tr>
             <th scope="row">
               <span class="stigatafla__stafir" aria-hidden="true">
-                {[...String(a.heiti).toLocaleUpperCase('is')].map((s) => (
-                  <span class={`stigatafla__stafur${s === ' ' ? ' stigatafla__stafur--bil' : ''}`}>{s}</span>
+                {String(a.heiti).split('|').map((hluti) => (
+                  <span class="stigatafla__ordhluti">
+                    {[...hluti.toLocaleUpperCase('is')].map((s) => (
+                      <span class={`stigatafla__stafur${s === ' ' ? ' stigatafla__stafur--bil' : ''}`}>{s}</span>
+                    ))}
+                  </span>
                 ))}
               </span>
-              <span class="sr-only">{a.heiti}</span>
+              <span class="sr-only">{String(a.heiti).replaceAll('|', '')}</span>
             </th>
             <td>
               <span class="stigatafla__tala" data-telja>
