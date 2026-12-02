@@ -13,6 +13,7 @@ import felagsstarf2026 from "./felagsstarf-2026.js";
 import avarp2026 from "./avarp-2026.js";
 import samfelagsmidlar2026 from "./samfelagsmidlar-2026.js";
 import leikhradi2026 from "./leikhradi-2026.js";
+import folkid2026 from "./folkid-2026.js";
 
 const U = "https://2025.keilir.is/wp-content/uploads/";
 const K = "https://www.keilir.is/wp-content/uploads/";
@@ -66,42 +67,8 @@ export default {
     // ───────── SKÝRSLA STJÓRNAR ─────────
     // Ávarp formanns (2026, sjá avarp-2026.js)
     avarp2026,
-    {
-      slug: "folkid", kafli: "stjorn", heiti: "Fólkið",
-      fyrirsogn: "Fólkið á Hvaleyri", kicker: "Skýrsla stjórnar",
-      heimild: "https://2025.keilir.is/skyrsla-stjornar-folkid/",
-      blokkir: [
-        { t: "inngangur", texti: "Á aðalfundi Keilis sem haldinn var í Golfskála Keilis þriðjudaginn 3. desember 2024 var Guðmundur Örn Óskarsson kosinn formaður til eins árs. Kosið var til stjórnar um 3 sæti til tveggja ára og voru Bjarni Þór Gunnlaugsson, Sveinn Sigurbergsson og Guðríður Hjördís Baldursdóttir kjörin. Fyrir í stjórn voru Tinna Jóhannsdóttir, Ólafur Ingi Tómasson og Már Sveinbjörnsson." },
-        { t: "folk", titill: "Stjórn Keilis á starfsárinu", atridi: [
-          { nafn: "Guðmundur Örn Óskarsson", hlutverk: "Formaður" }, { nafn: "Guðríður Hjördís Baldursdóttir", hlutverk: "Varaformaður" }, { nafn: "Már Sveinbjörnsson", hlutverk: "Ritari" }, { nafn: "Bjarni Þór Gunnlaugsson", hlutverk: "Gjaldkeri" }, { nafn: "Tinna Jóhannsdóttir", hlutverk: "Meðstjórnandi" }, { nafn: "Ólafur Ingi Tómasson", hlutverk: "Meðstjórnandi" }, { nafn: "Sveinn Sigurbergsson", hlutverk: "Meðstjórnandi" }] },
-        { t: "folk", titill: "Skoðunarmenn ársreiknings", atridi: [{ nafn: "Jón Hákon Hjaltalín", hlutverk: "Skoðunarmaður" }, { nafn: "Sigurður Tryggvi Sigurðsson", hlutverk: "Skoðunarmaður" }] },
-        { t: "tolur", atridi: [{ tala: "12", texti: "formlegir stjórnarfundir" }, { tala: "1.898", texti: "félagar í upphafi árs" }, { tala: "2.192", texti: "félagar í lok árs" }, { tala: "774", texti: "skráðir á Sveinskotsvöll" }] },
-        { t: "p", texti: "Í ár fjölgaði félögum um **294**, er sú fjölgun nánast alfarið á Sveinskotsvelli. Biðlisti er fyrir árið 2025." },
-        { t: "folk", titill: "Heilsárstarfsmenn", atridi: [
-          { nafn: "Ólafur Þór Ágústsson", hlutverk: "Framkvæmdastjóri" }, { nafn: "Hrefna Helgadóttir", hlutverk: "Veitingasala" }, { nafn: "Haukur Jónsson", hlutverk: "Yfirvallarstjóri" }, { nafn: "Rúnar Gunnarsson", hlutverk: "Aðstoðarvallarstjóri" }, { nafn: "Ingibergur Alex Rúnarsson", hlutverk: "Aðstoðarvallarstjóri" }, { nafn: "Chris Elrick", hlutverk: "Framkvæmdir" }, { nafn: "Davíð Kristján Hreiðarsson", hlutverk: "Innheimta / bókhald" }, { nafn: "Vikar Jónasson", hlutverk: "Þjónustustjóri" }, { nafn: "Birgir Björn Magnússon", hlutverk: "Íþróttastjóri" }, { nafn: "Axel Bóasson", hlutverk: "Afreksþjálfari" }, { nafn: "Sveinn Ingi Nilsen", hlutverk: "Verkstæði" }, { nafn: "Nökkvi Andrésson", hlutverk: "Hraunkot" }] },
-        { t: "h2", texti: "Aðrir vallarstarfsmenn" },
-        { t: "p", texti: "Guðbjartur Ísak hætti störfum í byrjun árs eftir að hafa helgað allan sinn starfsferil golfvellinum. Við þökkum honum kærlega fyrir frábært starf og ómetanlegt framlag í gegnum árin og óskum honum velfarnaðar í framtíðinni." },
-        { t: "p", texti: "**Nýr vélvirki:** Sveinn Ingi Nilsen var ráðinn sem vélvirki. Sveinn hefur verið með smurolíu og glussa undir nöglunum í 40 ár og er afar reynslumikill á sviði vélaviðgerða." },
-        { t: "p", texti: "Einnig endurheimtum við Christopher Elrick (Chris) aftur, en hann hefur síðustu ár unnið að uppbyggingu á nýju holunum í Brautarholti. Hann er virkilega fær gröfumaður sem mun nýtast okkur einstaklega vel í komandi framkvæmdum." },
-        { t: "p", texti: "Auk fastamanna voru það svo þeir Bjarki Freyr Ragnarsson og Helgi Snær sem í vetur voru við uppbyggingu á nýrri starfsmannaaðstöðu. Alls voru **19 starfsmenn** á vellinum í sumar, þar af 14 með tímabundna ráðningu." },
-        { t: "nofn", titill: "Starfsmenn með tímabundna ráðningu 2025", atridi: ["Arnór Egill Einarsson", "Bjarki Freyr Ragnarsson", "Hannes Ívar Ingólfsson", "Haraldur Breki Davíðsson", "Heiðar Bjarki Davíðsson", "Helgi Marinó Kristófersson", "Helgi Snær Björgvinsson", "Helgi Valur Ingólfsson", "Jón Örn Ingólfsson", "Kristján Ólafsson", "Magnús Ingi Halldórsson", "Markús Breki Steinsson", "Tristan Snær Daníelsson", "Þorsteinn Ómar Ágústsson"] },
-        { t: "nofn", titill: "Eftirlitsmenn og ræsar", atridi: ["Erlingur Atli Atlason", "Birkir Óli Júlíusson", "Garðar Ingi Sindrason", "Brynjar Logi Bjarnþórsson", "Ágúst Húbertsson", "Hallgrímur Hallgrímsson", "Guðbjartur Þormóðsson"] },
-        { t: "nofn", titill: "Starfsfólk í golfvöruverslun", atridi: ["Breki Víðisson", "Arna Diljá Guðmundsdóttir", "Birnir Hergilsson", "Karítas Ósk Tynes Jónsdóttir"] },
-        { t: "folk", titill: "Annað", atridi: [{ nafn: "Ísak Traustason", hlutverk: "Samfélagsmiðlar" }, { nafn: "Sólar ehf.", hlutverk: "Þjónustusamningur · ræstingar" }] },
-        { t: "h2", texti: "Nefndir (sbr. skilgreind svið)" },
-        { t: "nefndir", atridi: [
-          { heiti: "Íþróttanefnd (Forgjafarnefnd, Nýliðanefnd)", texti: "Birgir Björn Magnússon íþróttastjóri, Axel Bóasson afreksþjálfari, Ólafur Þór Ágústsson framkvæmdastjóri, Sveinn Sigurbergsson, Karolína Helga Símonardóttir og Tinna Jóhannsdóttir formaður." },
-          { heiti: "Rekstrarnefnd (Kappleikjanefnd)", texti: "Guðmundur Óskarsson, Már Sveinbjörnsson, Bjarni Þór Gunnlaugsson og Ólafur Þór Ágústsson." },
-          { heiti: "Mannvirkjanefnd (Vallarnefnd)", texti: "Ólafur Ingi Tómasson formaður, Sveinn Sigurbergsson, Ólafur Þór Ágústsson, Bjarni Þór Gunnlaugsson, Guðríður Hjördís Baldursdóttir, Haukur Jónsson, Ingibergur Elvarsson og Rúnar Geir Gunnarsson." },
-          { heiti: "Markaðsnefnd (Skemmtinefnd)", texti: "Tinna Jóhannsdóttir formaður, Guðríður Hjördís Baldursdóttir, Vikar Jónasson og Ólafur Þór Ágústsson." },
-          { heiti: "Öldunganefnd 65+", texti: "Már Sveinbjörnsson formaður, Lucinda Grímsdóttir, Björk Ingvarsdóttir, Erna Jónsdóttir, Gunnar Hjaltalín og Þórir Gíslason." },
-          { heiti: "Kvennanefnd", texti: "Rósa Lyng Svavarsdóttir formaður, Kristín Geirsdóttir, Nína Edvardsdóttir, Rut Sigurvinsdóttir, Sigrún Einarsdóttir og Sigurlaug Jóhannsdóttir." },
-          { heiti: "Foreldraráð", texti: "Ingibjörg Sveinsdóttir, Rannveig Aðalheiður Oddgeirsdóttir, Sandra Halldórsdóttir, Eydís Eyland, Gunnar Þór Sigurjónsson, Guðvarður Ólafsson, Karen Ósk Lárusdóttir, Karolína Helga Símonardóttir og Birgir Björn Magnússon íþróttastjóri." },
-          { heiti: "Aganefnd", texti: "Hálfdan Þór Karlsson." },
-          { heiti: "Orðunefnd", texti: "Ágúst Húbertsson." },
-          { heiti: "Laganefnd", texti: "Karl Ó. Karlsson." }] }
-      ]
-    },
+    // Fólkið (2026, sjá folkid-2026.js)
+    folkid2026,
     {
       slug: "hringir", kafli: "stjorn", heiti: "Leiknir hringir",
       fyrirsogn: "Leiknir hringir", kicker: "Skýrsla stjórnar",
