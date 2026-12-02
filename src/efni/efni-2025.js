@@ -12,6 +12,7 @@ import motahald2026 from "./motahald-2026.js";
 import felagsstarf2026 from "./felagsstarf-2026.js";
 import avarp2026 from "./avarp-2026.js";
 import samfelagsmidlar2026 from "./samfelagsmidlar-2026.js";
+import leikhradi2026 from "./leikhradi-2026.js";
 
 const U = "https://2025.keilir.is/wp-content/uploads/";
 const K = "https://www.keilir.is/wp-content/uploads/";
@@ -121,21 +122,8 @@ export default {
     samfelagsmidlar2026,
     // Veitingasala (2026, sjá veitingasala-2026.js)
     veitingasala2026,
-    {
-      slug: "tagmarshal", kafli: "stjorn", heiti: "TagMarshal",
-      fyrirsogn: "TagMarshal", kicker: "Skýrsla stjórnar · Leikhraði",
-      heimild: "https://2025.keilir.is/tagmarshal/",
-      blokkir: [
-        { t: "inngangur", texti: "Á síðasta sumri var tekin upp tæknilausnin Tagmarshal til að fylgjast með leikhraða á golfvellinum okkar. Áætlanir okkar gerðu ráð fyrir að afhending tækjanna yrði fyrir sumarið en tafir á afhendingu gerðu það að verkum að á miðju sumri kom hluti af græjunum til landsins. Það var ekki svo fyrr en eftir lokun golfvallanna að restin var afhent." },
-        { t: "p", texti: "Þetta hafði þau áhrif að það gekk illa að stilla kerfið af og láta það virka eins og best verður á kosið, einnig var þjálfun starfsfólks ábótavant. Þrátt fyrir þessa byrjunarerfiðleika verður að viðurkennast að mikil reynsla og lærdómur fékkst af þessum tíma sem mun nýtast okkur betur á næsta ári." },
-        { t: "myndband", src: "/myndbond/tagmarshal.mp4", poster: "/myndbond/tagmarshal.webp", texti: "TagMarshal á Hvaleyrarvelli" },
-        { t: "tolur", atridi: [{ tala: "4:30", texti: "hámarkstími á hring 2025" }, { tala: "4:15", texti: "markmið fyrir 2026" }] },
-        { t: "p", texti: "Í grunnstillingunum þá var gefinn upp hámarkstími á golfhringinn hjá hverjum ráshóp, 4 klukkustundir og 30 mínútur, það er aftur á móti markmið okkar að stytta þennan tíma á næsta ári. Því með betur uppsettu kerfi þá mun það virka betur og verður auðveldara og réttara að grípa inn í þegar kerfið er ekki að gefa upp vitlausar tafir vegna vanstillinga á kerfinu. Það má því segja að þetta sumar hafi nýst í það að fínstilla kerfið til að fá rétta virkni á það." },
-        { t: "p", texti: "Mikilvæg reynsla fékkst á árinu, við sjáum samt mun betur hvar og hvenær við erum að upplifa tafir á golfvellinum og vegna hvers. Í stuttu máli þá eru vandamálin bundin við komu gesta á völlinn okkar, og má bæta því við að þegar félagsmenn eru einungis að leika þá gengur golfið alla jafna mun betur og hraðar." },
-        { t: "h3", texti: "Áherslan á næsta sumri" },
-        { t: "listi", atridi: ["Þjálfun starfsfólks", "Stytting á hámarkstíma í 4:15", "Viðbragðsáætlun við hægum leik"] }
-      ]
-    },
+    // Leikhraði (2026, sjá leikhradi-2026.js)
+    leikhradi2026,
     // Viðhorfskönnun (2026, sjá vidhorfskonnun-2026.js)
     vidhorfskonnun2026,
     {

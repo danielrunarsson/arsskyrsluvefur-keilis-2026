@@ -272,7 +272,15 @@ Veitingagröfin eru í `src/components/Veitingagraf.astro`:
 | Gerð | Svið | Hvað |
 |---|---|---|
 | `kvittun` | `titill`, `lysing` (fyrir skjálesara), `undirtitill`, `atridi: [{ heiti, gildi }]`, `vinsaelast: [{ heiti, gildi }]`, `athugasemd`, `kvedja` | Kassakvittun með rifnum brúnum og strikamerki; `|` í texta = ný lína |
-| `topplisti` | `titill`, `atridi: [{ heiti, gildi, birta? }]`, `athugasemd`, `snid: "hlutfall"` | Raðaðar láréttar súlur í spjaldi (efsta súlan gyllt); `hlutfall` = án sætisnúmera og spjalds, `birta` = texti sem sýndur er í stað gildis (t.d. „22%“) |
+| `topplisti` | `titill`, `atridi: [{ heiti, gildi, birta? }]`, `athugasemd`, `snid: "hlutfall"` | Raðaðar láréttar súlur í spjaldi (efsta súlan gyllt); `hlutfall` = án sætisnúmera og spjalds, `birta` = texti sem sýndur er í stað gildis (t.d. „22%“), `fra` = gildið sem súlurnar byrja við (sjálfgefið 0; t.d. `"230"` svo munur á hringtímum sjáist – segið frá því í `athugasemd`) |
+
+## Leikhraði 2026 (`src/efni/leikhradi-2026.js`)
+
+Síðan „Leikhraði“ í Skýrslu stjórnar (slóðin `/tagmarshal/` er óbreytt) er heilsíða í sérskrá (`leikhradi2026` í
+`efni-2025.js`, í stað fyrri TagMarshal-síðu). Tölurnar koma úr TagMarshal (dagleg meðaltöl, eftir rástíma og holum) tengdum
+við rástímabókanir úr Golfbox. Mótsdagar eru dagar með skráðu móti eða átta eða fleiri samfelldum lokuðum rástímum milli
+06:30 og 14:45 (mót bókuð sem lokun); styttri lokanir eru gestahópar og viðhaldslokanir mán/mið/fös 06:30–07:33 eru ekki taldar.
+Síðan er skrifuð fyrir almenning: orðið „lokun“ er ekki notað.
 
 ## Viðhorfskönnun 2026 (`src/efni/vidhorfskonnun-2026.js`)
 
