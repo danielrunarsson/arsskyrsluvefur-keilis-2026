@@ -48,6 +48,8 @@ const BLOKKIR = {
   stigatafla: ['*titill', '*atridi', 'yfirskrift', 'dalkar', 'athugasemd'],
   // Staflar (src/components/Staflar.astro): staflaðar láréttar súlur, t.d. félagar eftir aldri og völlum.
   staflar: ['*flokkar', '*atridi', 'titill', 'athugasemd'],
+  // Tímabil (src/components/Timabil.astro): opnunartími vallar borinn saman milli ára á mánaðaás.
+  timabil: ['*atridi', 'titill', 'fraManudur', 'tilManudur', 'athugasemd'],
   handlod: ['*flokkar', '*atridi', 'titill', 'fra', 'til', 'athugasemd'],
   // Mótadagatal (src/components/Motadagatal.astro).
   motadagatal: ['*atridi', 'titill', 'samantekt'],
@@ -349,6 +351,19 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
             else if (a.gildi.length !== (b.flokkar ?? []).length) v(bs, `röð ${j + 1}: jafnmörg gildi og flokkar`);
           });
           break;
+        case 'timabil': {
+          const DAGS = /^\d{4}-\d{2}-\d{2}$/;
+          const fraM = b.fraManudur ?? 5, tilM = b.tilManudur ?? 11;
+          if (!(fraM >= 1 && tilM <= 12 && fraM <= tilM)) v(bs, `fraManudur og tilManudur eiga að vera 1–12, fraManudur ≤ tilManudur (er ${fraM}–${tilM})`);
+          atr.forEach((a, j) => {
+            if (!a?.heiti) v(bs, `röð ${j + 1}: heiti vantar`);
+            if (!DAGS.test(String(a?.fra)) || !DAGS.test(String(a?.til))) { v(bs, `röð ${j + 1}: fra og til eiga að vera dagsetningar „ÁÁÁÁ-MM-DD“`); return; }
+            const fm = Number(a.fra.slice(5, 7)), tm = Number(a.til.slice(5, 7));
+            if (fm < fraM || tm > tilM) v(bs, `röð ${j + 1}: tímabilið ${a.fra} – ${a.til} fer út fyrir ásinn (mánuðir ${fraM}–${tilM})`);
+            if (a.til < a.fra) v(bs, `röð ${j + 1}: til er á undan fra`);
+          });
+          break;
+        }
         case 'folk':
           if (b.snid !== undefined && b.snid !== 'spjold') v(bs, `snid á að vera "spjold" (er ${b.snid})`);
           atr.forEach((a, j) => { if (!a?.nafn) v(bs, `manneskja ${j + 1}: nafn vantar`); });
