@@ -11,6 +11,8 @@ import Profill from './Profill.astro';
 import Sveitir from './Sveitir.astro';
 import Timasulur from './Timasulur.astro';
 import Handlod from './Handlod.astro';
+import Stigatafla from './Stigatafla.astro';
+import Staflar from './Staflar.astro';
 import Texti from './Texti.astro';
 import { slod } from '../lib/skyrsla.js';
 import { skjalStaerd } from '../lib/skjol.js';
@@ -19,6 +21,12 @@ import { skjalStaerd } from '../lib/skjol.js';
 // samhengi: síðasta h2 á undan – gefur töflum nafn fyrir skjálesara.
 const { b, stig = 3, samhengi } = Astro.props as { b: any; stig?: 2 | 3; samhengi?: string };
 const H = stig === 2 ? 'h2' : 'h3';
+
+/** Upphafsstafir fyrsta og síðasta nafns (t.d. „Guðmundur Örn Óskarsson“ → „GÓ“), fyrir `folk` með snid "spjold". */
+const upphafsstafir = (nafn: string) => {
+  const o = String(nafn).split(/\s+/).filter((x) => /^\p{Lu}/u.test(x));
+  return o.length > 1 ? o[0][0] + o[o.length - 1][0] : (o[0]?.[0] ?? '');
+};
 
 // Forskoðun PDF-skjals (fyrsta síða, búin til með `npm run pdf-forskodun`), fundin eftir
 // skráarheiti svo hún virki hvort sem src er ytri slóð eða staðbundin (/skjol/…).
@@ -235,6 +243,8 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 {b.t === 'sveitir' && <Sveitir b={b} stig={stig} />}
 {b.t === 'timasulur' && <Timasulur b={b} />}
 {b.t === 'handlod' && <Handlod b={b} />}
+{b.t === 'stigatafla' && <Stigatafla b={b} />}
+{b.t === 'staflar' && <Staflar b={b} />}
 
 {
   /* Band (`hluti`) á heilsíðu: full breidd, efni í miðjuðum ramma. Röð: yfirmerking, blokkir, dálkar
@@ -314,13 +324,19 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 
 {
   b.t === 'folk' && (
-    <section class="b-folk">
+    <section class={`b-folk${b.snid === 'spjold' ? ' b-folk--spjold' : ''}`}>
       <H class="b-folk__titill">{b.titill}</H>
       <dl class="b-folk__listi">
         {b.atridi.map((a: any) => (
           <div>
-            <dt>{a.nafn}</dt>
-            <dd>{a.hlutverk}</dd>
+            <dt>
+              {b.snid === 'spjold' && <span class="b-folk__stafir" aria-hidden="true">{upphafsstafir(a.nafn)}</span>}
+              {a.nafn}
+            </dt>
+            <dd>
+              {a.hlutverk}
+              {a.merki && <span class="b-folk__merki">{a.merki}</span>}
+            </dd>
           </div>
         ))}
       </dl>

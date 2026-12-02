@@ -1,0 +1,58 @@
+---
+// Stigatafla (blokk `stigatafla`): lykiltölur settar upp eins og gamaldags stigatafla á golfmóti –
+// græn tafla, heiti stafað í hvítum reitum og tölur í reitum sem telja upp (data-telja).
+// Er venjuleg tafla fyrir skjálesara (stafareitirnir eru faldir og heitið lesið í heild). Sjá README „Stigatafla“.
+const { b } = Astro.props as { b: any };
+const dalkar: string[] = b.dalkar ?? ['', 'Fjöldi', 'Breyting'];
+const breytingar = b.atridi.some((a: any) => a.breyting);
+---
+
+<figure class="stigatafla">
+  <div class="stigatafla__skilti" aria-hidden="true">{b.yfirskrift ?? 'Keilir'}</div>
+  <table class="stigatafla__tafla">
+    <caption class="stigatafla__titill">{b.titill}</caption>
+    <thead>
+      <tr>
+        <th scope="col">{dalkar[0] || <span class="sr-only">Liður</span>}</th>
+        <th scope="col">{dalkar[1]}</th>
+        {breytingar && <th scope="col">{dalkar[2]}</th>}
+      </tr>
+    </thead>
+    <tbody>
+      {
+        b.atridi.map((a: any) => (
+          <tr>
+            <th scope="row">
+              <span class="stigatafla__stafir" aria-hidden="true">
+                {[...String(a.heiti).toLocaleUpperCase('is')].map((s) => (
+                  <span class={`stigatafla__stafur${s === ' ' ? ' stigatafla__stafur--bil' : ''}`}>{s}</span>
+                ))}
+              </span>
+              <span class="sr-only">{a.heiti}</span>
+            </th>
+            <td>
+              <span class="stigatafla__tala" data-telja>
+                {a.tala}
+              </span>
+            </td>
+            {breytingar && (
+              <td>
+                {a.breyting ? (
+                  <span class="stigatafla__breyting" data-telja>
+                    {a.breyting}
+                  </span>
+                ) : (
+                  <span class="stigatafla__tomt">
+                    <span aria-hidden="true">–</span>
+                    <span class="sr-only">á ekki við</span>
+                  </span>
+                )}
+              </td>
+            )}
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+  {b.athugasemd && <figcaption class="stigatafla__athugasemd">{b.athugasemd}</figcaption>}
+</figure>

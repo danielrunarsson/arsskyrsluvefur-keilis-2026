@@ -3,9 +3,8 @@
 // og upplýsingar frá skrifstofu. Öldunganefndin var gulmerkt í skjalinu (óbreytt frá 2025, nema Þórir Gíslason).
 // Sér skrá svo kaflinn rekist ekki á aðrar breytingar í efnisskránni; hún er flutt inn í síðulistann í efni-2025.js
 // (í stað síðunnar „folkid“ í Skýrslu stjórnar). Slóðin helst óbreytt.
-// Heilsíða (snid: "heilsida") í böndum (`hluti`), sama uppbygging og aðrar 2026-síður.
-
-const F = "myndir/fjarmal-2026/";
+// Heilsíða (snid: "heilsida") í böndum (`hluti`). Haus: `stigatafla`; félagar: `staflar`; fólk sem nafnspjöld
+// (`folk` með snid "spjold").
 
 const sida = {
   slug: "folkid", kafli: "stjorn", heiti: "Fólkið", snid: "heilsida",
@@ -18,44 +17,47 @@ const sida = {
         { t: "p", texti: "Golfklúbburinn Keilir er fyrst og fremst fólkið sem í honum starfar: stjórn, starfsfólk, þjálfarar, nefndarfólk og sjálfboðaliðar. Hér er sagt frá því hverjir héldu starfinu gangandi á starfsárinu 2026." },
         { t: "p", texti: "Félögum fjölgaði um **148** á árinu og voru **2.340** í lok starfsársins. Nær öll fjölgunin var á Sveinskotsvelli. Fyrir framlag allra sem lögðu hönd á plóg er klúbburinn þakklátur." }],
       haegri: [
-        { t: "hopur", tala: "20", fyrra: "19", fyrraAr: "2025", eining: "manns", dalkar: 10, texti: "störfuðu á völlunum í sumar, ein golfkúla á hvern",
-          skyringFast: "19 árið 2025", skyringMunur: "einum fleiri í ár",
-          lysing: "Tuttugu manns störfuðu á völlum Keilis sumarið 2026, fimm fastráðnir og 15 með tímabundna ráðningu, einum fleiri en árið 2025. Hver starfsmaður er sýndur sem golfkúla." }] },
+        { t: "stigatafla", yfirskrift: "Keilir 2026", titill: "Fólkið í tölum, starfsárið 2026. Breyting frá fyrra ári er rauð, eins og skor undir pari.",
+          dalkar: ["", "Fjöldi", "Breyting"], atridi: [
+            { heiti: "Félagar", tala: "2.340", breyting: "+148" },
+            { heiti: "Sveinskot", tala: "917", breyting: "+143" },
+            { heiti: "Hvaleyri", tala: "1.423", breyting: "+5" },
+            { heiti: "Biðlisti", tala: "806" },
+            { heiti: "Vallarfólk", tala: "20", breyting: "+1" },
+            { heiti: "Þjálfarar", tala: "12" },
+            { heiti: "Stjórn", tala: "7" }] }] },
 
     // ───────── Félagar ─────────
-    { t: "hluti", blokkir: [
-      { t: "tolukort", atridi: [
-        { heiti: "Félagar í lok starfsárs", tala: "2.340", breyting: "+148", texti: "2.192 árið 2025" },
-        { heiti: "Félagar á Sveinskotsvelli", tala: "917", breyting: "+143", texti: "nær öll fjölgunin" },
-        { heiti: "Félagar á Hvaleyrarvelli", tala: "1.423", breyting: "+5", texti: "völlurinn er fullur" },
-        { heiti: "Á biðlista fyrir 2027", tala: "806", texti: "bíða eftir aðild" }] },
-      { t: "tafla", titill: "Félagar eftir aldri og völlum í lok starfsárs 2026", dalkar: ["Aldursflokkur", "Hvaleyri", "Sveinskot", "Samtals", "Breyting"], radir: [
-        ["0–16 ára", "139", "188", "327", "−9"],
-        ["17–18 ára", "0", "0", "0", "0"],
-        ["19–26 ára", "92", "120", "212", "−11"],
-        ["27–70 ára", "973", "541", "1.514", "+135"],
-        ["71–74 ára", "72", "32", "104", "+5"],
-        ["75 ára og eldri", "147", "36", "183", "+28"],
-        ["**Samtals**", "**1.423**", "**917**", "**2.340**", "**+148**"]] },
-      { t: "p", texti: "Breyting er fjölgun eða fækkun frá lokum starfsárs 2025. Á Hvaleyrarvelli fjölgaði um 5 og á Sveinskotsvelli um 143." }] },
+    { t: "hluti", jafnt: true,
+      vinstri: [
+        { t: "h2", texti: "Fjölgunin er á Sveinskotsvelli" },
+        { t: "p", texti: "Félögum fjölgaði um 148 á starfsárinu, úr 2.192 í **2.340**. Nær öll fjölgunin, 143 félagar, var á Sveinskotsvelli, enda er Hvaleyrarvöllur fullur og þar fjölgaði aðeins um fimm." },
+        { t: "p", texti: "Mest fjölgaði í aldurshópnum 27–70 ára (+135) og meðal 75 ára og eldri (+28), en yngri félögum fækkaði lítillega." },
+        { t: "p", texti: "Á biðlista fyrir árið 2027 eru **806**." }],
+      haegri: [
+        { t: "staflar", titill: "Félagar eftir aldri og völlum", flokkar: ["Hvaleyrarvöllur", "Sveinskotsvöllur"], atridi: [
+          { heiti: "0–16 ára", gildi: ["139", "188"], breyting: "−9" },
+          { heiti: "19–26 ára", gildi: ["92", "120"], breyting: "−11" },
+          { heiti: "27–70 ára", gildi: ["973", "541"], breyting: "+135" },
+          { heiti: "71–74 ára", gildi: ["72", "32"], breyting: "+5" },
+          { heiti: "75 ára og eldri", gildi: ["147", "36"], breyting: "+28" }],
+          athugasemd: "Félagar í lok starfsárs 2026 og breyting frá fyrra ári. Samtals 1.423 á Hvaleyrarvelli og 917 á Sveinskotsvelli. Enginn félagi er skráður í aldursflokkinn 17–18 ára." }] },
 
     // ───────── Stjórn ─────────
     { t: "hluti", snid: "kort",
       blokkir: [
         { t: "h2", texti: "Stjórn Keilis" },
-        { t: "p", texti: "Á aðalfundi Keilis, sem haldinn var þriðjudaginn 9. desember 2025, var Guðmundur Örn Óskarsson endurkjörinn formaður til eins árs." },
-        { t: "p", texti: "Kosið var um þrjú sæti í stjórn til tveggja ára og voru Már Sveinbjörnsson, Ólafur Ingi Tómasson og Lilja Guðríður Karlsdóttir kjörin. Fyrir í stjórn voru Bjarni Þór Gunnlaugsson, Guðríður Hjördís Baldursdóttir og Sveinn Sigurbergsson." },
-        { t: "p", texti: "Tinna Jóhannsdóttir gekk úr stjórn á aðalfundinum. Við þökkum henni kærlega fyrir störf sín í þágu klúbbsins, meðal annars sem formaður íþróttanefndar og markaðsnefndar." },
+        { t: "p", texti: "Á aðalfundi Keilis, sem haldinn var þriðjudaginn 9. desember 2025, var Guðmundur Örn Óskarsson endurkjörinn formaður til eins árs. Kosið var um þrjú sæti í stjórn til tveggja ára og voru Már Sveinbjörnsson, Ólafur Ingi Tómasson og Lilja Guðríður Karlsdóttir kjörin. Fyrir í stjórn voru Bjarni Þór Gunnlaugsson, Guðríður Hjördís Baldursdóttir og Sveinn Sigurbergsson." },
         { t: "p", texti: "Á starfsárinu voru haldnir **14 formlegir stjórnarfundir**, auk fjölmargra nefndafunda og annarra vinnufunda." }],
       eftir: [
-        { t: "folk", titill: "Stjórn starfsárið 2026", atridi: [
+        { t: "folk", snid: "spjold", titill: "Stjórn starfsárið 2026", atridi: [
           { nafn: "Guðmundur Örn Óskarsson", hlutverk: "Formaður" },
           { nafn: "Guðríður Hjördís Baldursdóttir", hlutverk: "Varaformaður" },
           { nafn: "Bjarni Þór Gunnlaugsson", hlutverk: "Gjaldkeri" },
           { nafn: "Már Sveinbjörnsson", hlutverk: "Ritari" },
           { nafn: "Sveinn Sigurbergsson", hlutverk: "Meðstjórnandi" },
           { nafn: "Ólafur Ingi Tómasson", hlutverk: "Meðstjórnandi" },
-          { nafn: "Lilja Guðríður Karlsdóttir", hlutverk: "Meðstjórnandi, ný í stjórn" }] },
+          { nafn: "Lilja Guðríður Karlsdóttir", hlutverk: "Meðstjórnandi", merki: "Ný" }] },
         { t: "folk", titill: "Skoðunarmenn ársreiknings", atridi: [
           { nafn: "Jón Hákon Hjaltalín", hlutverk: "Skoðunarmaður" },
           { nafn: "Sigurður Tryggvi Sigurðsson", hlutverk: "Skoðunarmaður" }] }] },
@@ -64,37 +66,47 @@ const sida = {
     { t: "hluti",
       blokkir: [
         { t: "h2", texti: "Heilsársstarfsfólk" },
-        { t: "p", texti: "Fastráðið starfsfólk Keilis sér um rekstur klúbbsins, vallanna, veitingasölunnar, Hraunkots og íþróttastarfsins allt árið." },
-        { t: "p", texti: "**Bjarki Freyr Ragnarsson** bættist í hóp fastráðinna starfsmanna á vellinum. Hann hafði áður starfað hjá okkur tímabundið, meðal annars við uppbyggingu nýrrar starfsmannaaðstöðu í áhaldahúsinu. **Jón Árni Kárason** kom nýr til starfa í Hraunkoti." },
-        { t: "p", texti: "Christopher Elrick (Chris) lét af störfum hjá Keili í febrúar 2026. Chris kom aftur til okkar árið 2025 eftir uppbyggingu nýju holanna í Brautarholti og nýttist vel í framkvæmdum á vellinum. Við þökkum honum fyrir vel unnin störf og óskum honum velfarnaðar." }],
+        { t: "p", texti: "Fastráðið starfsfólk Keilis sér um rekstur klúbbsins, vallanna, veitingasölunnar, Hraunkots og íþróttastarfsins allt árið. **Bjarki Freyr Ragnarsson** bættist í hópinn á vellinum, en hann hafði áður starfað hjá okkur tímabundið, meðal annars við uppbyggingu nýrrar starfsmannaaðstöðu í áhaldahúsinu. **Jón Árni Kárason** kom nýr til starfa í Hraunkoti." }],
       eftir: [
-        { t: "folk", titill: "Heilsársstarfsfólk 2026", atridi: [
+        { t: "folk", snid: "spjold", titill: "Heilsársstarfsfólk 2026", atridi: [
           { nafn: "Ólafur Þór Ágústsson", hlutverk: "Framkvæmdastjóri" },
           { nafn: "Hrefna Helgadóttir", hlutverk: "Veitingasala" },
           { nafn: "Haukur Jónsson", hlutverk: "Yfirvallarstjóri" },
           { nafn: "Rúnar Geir Gunnarsson", hlutverk: "Aðstoðarvallarstjóri" },
           { nafn: "Ingibergur Alex Elvarsson", hlutverk: "Aðstoðarvallarstjóri" },
           { nafn: "Sveinn Ingi Nilsen", hlutverk: "Vélvirki, verkstæði" },
-          { nafn: "Bjarki Freyr Ragnarsson", hlutverk: "Vallarstarfsmaður, nýr" },
+          { nafn: "Bjarki Freyr Ragnarsson", hlutverk: "Vallarstarfsmaður", merki: "Nýr" },
           { nafn: "Davíð Kristján Hreiðarsson", hlutverk: "Skrifstofa" },
           { nafn: "Vikar Jónasson", hlutverk: "Þjónustustjóri" },
           { nafn: "Birgir Björn Magnússon", hlutverk: "Íþróttastjóri" },
           { nafn: "Axel Bóasson", hlutverk: "Afreks- og yfirþjálfari" },
           { nafn: "Nökkvi Andrésson", hlutverk: "Hraunkot" },
-          { nafn: "Jón Árni Kárason", hlutverk: "Hraunkot, nýr" }] }] },
-
-    { t: "mynd", breidd: "full", stada: "center 50%", src: F + "hvaleyrin-ur-lofti.jpg", alt: "Hvaleyrin úr lofti: völlurinn á nesinu umkringdur sjó og byggð Hafnarfjarðar fyrir ofan." },
+          { nafn: "Jón Árni Kárason", hlutverk: "Hraunkot", merki: "Nýr" }] }] },
 
     // ───────── Á vellinum í sumar ─────────
-    { t: "hluti", snid: "kort",
-      blokkir: [
+    { t: "hluti", afast: true, jafnt: true,
+      vinstri: [
         { t: "h2", texti: "Á vellinum í sumar" },
-        { t: "p", texti: "Alls störfuðu **20** á völlunum í sumar, fimm fastráðnir og 15 með tímabundna ráðningu, samanborið við 19 árið 2025." },
-        { t: "nofn", titill: "Starfsfólk með tímabundna ráðningu 2026", atridi: ["Arnar Ómarsson", "Arnór Egill Einarsson", "Ásgeir Bent Ómarsson", "Björgvin Árni Atlason", "Eiríkur Þróttur Helgason", "Elvar Sigþórsson", "Hannes Ívar Ingólfsson", "Haraldur Breki Davíðsson", "Heiðar Bjarki Davíðsson", "Helgi Valur Ingólfsson", "Jakub Lukas", "Jón Örn Ingólfsson", "Kristján Ólafsson", "Tómas Örn Meyer", "Tristan Snær Daníelsson"] },
-        { t: "h3", texti: "Sjálfboðaliðar á vellinum" },
-        { t: "p", texti: "**Benedikt Jónasson** og **Sveinn Sigurbergsson** hlupu í öll verk á vellinum og veittu ómetanlega hjálp á árinu. Við þökkum þeim kærlega fyrir." }] },
+        { t: "p", texti: "Alls störfuðu **20** á völlunum í sumar, fimm fastráðnir og 15 með tímabundna ráðningu, einum fleiri en árið 2025." }],
+      haegri: [
+        { t: "mynd", src: "myndir/u/2025/12/IMG-20251204-WA0014-600x450.jpg", alt: "Vallarstarfsmaður á flatarsláttuvél á Hvaleyrarvelli í morgunsól; sólin lágt á lofti yfir byggðinni.", texti: "Morgunsláttur á Hvaleyrarvelli" }],
+      eftir: [
+        { t: "nofn", titill: "Starfsfólk með tímabundna ráðningu 2026", atridi: ["Arnar Ómarsson", "Arnór Egill Einarsson", "Ásgeir Bent Ómarsson", "Björgvin Árni Atlason", "Eiríkur Þróttur Helgason", "Elvar Sigþórsson", "Hannes Ívar Ingólfsson", "Haraldur Breki Davíðsson", "Heiðar Bjarki Davíðsson", "Helgi Valur Ingólfsson", "Jakub Lukas", "Jón Örn Ingólfsson", "Kristján Ólafsson", "Tómas Örn Meyer", "Tristan Snær Daníelsson"] }] },
 
-    { t: "hluti", afast: true,
+    // ───────── Takk ─────────
+    { t: "hluti", snid: "dokkt", jafnt: true,
+      blokkir: [
+        { t: "h2", texti: "Fólk sem munar um" }],
+      vinstri: [
+        { t: "h3", texti: "Sjálfboðaliðar á vellinum" },
+        { t: "p", texti: "**Benedikt Jónasson** og **Sveinn Sigurbergsson** hlupu í öll verk á vellinum og veittu ómetanlega hjálp á árinu. Við þökkum þeim kærlega fyrir." }],
+      haegri: [
+        { t: "h3", texti: "Kvödd með þökkum" },
+        { t: "p", texti: "**Tinna Jóhannsdóttir** gekk úr stjórn á aðalfundinum. Við þökkum henni kærlega fyrir störf sín í þágu klúbbsins, meðal annars sem formaður íþróttanefndar og markaðsnefndar." },
+        { t: "p", texti: "**Christopher Elrick** (Chris) lét af störfum í febrúar 2026. Hann kom aftur til okkar árið 2025 eftir uppbyggingu nýju holanna í Brautarholti og nýttist vel í framkvæmdum á vellinum. Við þökkum honum fyrir vel unnin störf og óskum honum velfarnaðar." }] },
+
+    // ───────── Eftirlit, verslun og veitingar ─────────
+    { t: "hluti",
       blokkir: [
         { t: "h2", texti: "Eftirlit, verslun og veitingar" },
         { t: "nofn", titill: "Eftirlit á völlunum", atridi: ["Birkir Óli Júlíusson", "Brynjar Logi", "Erlingur Ari Atlason"] },
@@ -108,10 +120,9 @@ const sida = {
     { t: "hluti", snid: "kort",
       blokkir: [
         { t: "h2", texti: "Þjálfarateymið" },
-        { t: "p", texti: "Tólf manns skipuðu þjálfarateymi Keilis árið 2026, og tíu þeirra eru með PGA- eða ÍSÍ-menntun." },
-        { t: "p", texti: "Nánar er sagt frá þjálfurunum og menntun þeirra í kaflanum um íþróttastarfið." }],
+        { t: "p", texti: "Tólf manns skipuðu þjálfarateymi Keilis árið 2026, og tíu þeirra eru með PGA- eða ÍSÍ-menntun. Nánar er sagt frá þjálfurunum og menntun þeirra í kaflanum um íþróttastarfið." }],
       eftir: [
-        { t: "folk", titill: "Þjálfarateymi Keilis 2026", atridi: [
+        { t: "folk", snid: "spjold", titill: "Þjálfarateymi Keilis 2026", atridi: [
           { nafn: "Birgir Björn Magnússon", hlutverk: "Íþróttastjóri" },
           { nafn: "Axel Bóasson", hlutverk: "Afreks- og yfirþjálfari" },
           { nafn: "Karen Sævarsdóttir", hlutverk: "Golfkennari" },

@@ -1,0 +1,44 @@
+---
+// Staflar (blokk `staflar`): láréttar staflaðar súlur, ein röð á flokk (t.d. aldursflokk), skipt í hluta
+// (t.d. velli). Samtala og breyting hægra megin. Súlur vaxa og tölur telja upp með sameiginlegu hreyfingunni.
+// Skjálesarar fá hverja röð sem texta. Sjá README „Staflar“.
+const { b } = Astro.props as { b: any };
+const lesa = (g: unknown) => Number(String(g ?? '').replace(/\./g, '').replace(',', '.').replace('−', '-')) || 0;
+const snida = (n: number) => n.toLocaleString('de-DE');
+const flokkar: string[] = b.flokkar;
+const radir = b.atridi.map((a: any) => {
+  const gildi = a.gildi.map(lesa);
+  return { ...a, gildi, samtals: gildi.reduce((x: number, y: number) => x + y, 0) };
+});
+const mx = Math.max(...radir.map((r: any) => r.samtals)) || 1;
+---
+
+<figure class="staflar">
+  {b.titill && <figcaption class="staflar__titill">{b.titill}</figcaption>}
+  <ul class="staflar__skyring" aria-hidden="true">
+    {flokkar.map((f, i) => <li><span class={`staflar__lit staflar__lit--${i}`} />{f}</li>)}
+  </ul>
+  <ol class="staflar__listi" data-vaxa>
+    {
+      radir.map((r: any) => (
+        <li class="staflar__rod">
+          <span class="staflar__heiti">{r.heiti}</span>
+          <span class="sr-only">
+            {flokkar.map((f, i) => `${f}: ${snida(r.gildi[i])}`).join(', ')}. Samtals {snida(r.samtals)}
+            {r.breyting ? `, breyting ${r.breyting}` : ''}.
+          </span>
+          <span class="staflar__braut" aria-hidden="true">
+            {r.gildi.map((g: number, i: number) =>
+              g > 0 ? <span class={`staflar__hluti staflar__lit--${i}`} style={`width:${((g / mx) * 100).toFixed(2)}%`} /> : null,
+            )}
+          </span>
+          <span class="staflar__samtals" aria-hidden="true" data-telja>{snida(r.samtals)}</span>
+          <span class={`staflar__breyting${String(r.breyting ?? '').startsWith('+') ? ' staflar__breyting--upp' : ''}`} aria-hidden="true">
+            {r.breyting ?? ''}
+          </span>
+        </li>
+      ))
+    }
+  </ol>
+  {b.athugasemd && <p class="staflar__athugasemd">{b.athugasemd}</p>}
+</figure>
