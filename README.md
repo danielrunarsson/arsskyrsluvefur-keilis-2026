@@ -280,7 +280,20 @@ Síðan „Leikhraði“ í Skýrslu stjórnar (slóðin `/tagmarshal/` er óbre
 `efni-2025.js`, í stað fyrri TagMarshal-síðu). Tölurnar koma úr TagMarshal (dagleg meðaltöl, eftir rástíma og holum) tengdum
 við rástímabókanir úr Golfbox. Mótsdagar eru dagar með skráðu móti eða átta eða fleiri samfelldum lokuðum rástímum milli
 06:30 og 14:45 (mót bókuð sem lokun); styttri lokanir eru gestahópar og viðhaldslokanir mán/mið/fös 06:30–07:33 eru ekki taldar.
-Síðan er skrifuð fyrir almenning: orðið „lokun“ er ekki notað.
+Síðan er skrifuð fyrir almenning: orðið „lokun“ er ekki notað. Meðaltöl eru vegin með ráshópum, eins og TagMarshal
+reiknar (venjulegir dagar 4:17, mótsdagar 4:40, allt saman 4:23); rástíma- og vikudagatölurnar voru sóttar dag fyrir dag
+úr TagMarshal og eru vistaðar í `gogn/leikhradi-dagtegund-2026.json` (ekki í git).
+
+**Tímasúlur** (`timasulur`, `src/components/Timasulur.astro`): tveir eða fleiri flokkar bornir saman í hverri röð, t.d.
+venjulegir dagar (gyllt) og mótsdagar (dökkt) eftir rástíma eða vikudegi.
+
+```js
+{ t: "timasulur", titill: "Meðalhringur eftir vikudögum 2026", flokkar: ["Venjulegir dagar", "Mótsdagar"], fra: "3:50",
+  athugasemd: "Súlurnar byrja við 3:50.", atridi: [{ heiti: "Mánudagur", gildi: ["4:14", "4:47"] }, …] }
+```
+
+Gildi eru tímar „k:mm“ (eða `null` ef gögn vantar), eitt á flokk; `fra` er tíminn sem súlurnar byrja við. Tímarnir telja
+upp sem klukkustundir og mínútur. Efnisathugunin stöðvar build ef gildi er ekki á forminu „k:mm“ eða fjöldi gilda passar ekki.
 
 ## Viðhorfskönnun 2026 (`src/efni/vidhorfskonnun-2026.js`)
 
