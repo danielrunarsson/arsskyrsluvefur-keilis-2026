@@ -17,7 +17,7 @@ const sida = {
     // ───────── Haus ─────────
     { t: "hluti", snid: "hetja",
       vinstri: [
-        { t: "p", texti: "Annað sumarið í röð fylgdist TagMarshal-kerfið með því hve lengi hver ráshópur var að leika Hvaleyrarvöll. Kerfið gefur hverjum ráshópi viðmiðstíma, að jafnaði um **4 klukkustundir og 30 mínútur** fyrir 18 holur." },
+        { t: "p", texti: "Annað sumarið í röð fylgdist TagMarshal-kerfið með því hve lengi hver ráshópur var að leika Hvaleyrarvöll." },
         { t: "p", texti: "Á venjulegum dögum gekk leikurinn vel. Meðalhringurinn var **4 klst. og 16 mín.** og á nærri níu af hverjum tíu dögum var hann innan viðmiðstímans. Lengst tekur hringurinn á mótsdögum." }],
       haegri: [
         { t: "tolur", snid: "stadreyndir", atridi: [
