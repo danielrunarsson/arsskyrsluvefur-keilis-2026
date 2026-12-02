@@ -8,9 +8,10 @@
 // Án JavaScript, eða með „prefers-reduced-motion“, birtast lokagildin strax.
 
 const TIMI = 1400; // ms
-const TALA = /([−+-]?)(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?/g;
+// Tími (klst.:mín., t.d. 4:11) er talinn sem mínútur svo hann birtist alltaf sem 0:00–4:11.
+const TALA = /(\d{1,2}):(\d{2})(?!\d)|([−+-]?)(\d{1,3}(?:\.\d{3})+|\d+)(?:,(\d+))?/g;
 
-type Tala = { formerki: string; gildi: number; aukastafir: number; punktar: boolean };
+type Tala = { formerki: string; gildi: number; aukastafir: number; punktar: boolean; timi?: boolean };
 type Bútur = string | Tala;
 
 function greina(texti: string): Bútur[] {
@@ -18,7 +19,12 @@ function greina(texti: string): Bútur[] {
   let sidast = 0;
   for (const m of texti.matchAll(TALA)) {
     if (m.index! > sidast) butar.push(texti.slice(sidast, m.index));
-    const [, formerki, heil, auka = ''] = m;
+    if (m[1] !== undefined) {
+      butar.push({ formerki: '', gildi: Number(m[1]) * 60 + Number(m[2]), aukastafir: 0, punktar: false, timi: true });
+      sidast = m.index! + m[0].length;
+      continue;
+    }
+    const [, , , formerki, heil, auka = ''] = m;
     butar.push({
       formerki,
       gildi: Number(heil.replace(/\./g, '') + (auka ? '.' + auka : '')),
@@ -32,6 +38,10 @@ function greina(texti: string): Bútur[] {
 }
 
 function snida(t: Tala, gildi: number): string {
+  if (t.timi) {
+    const m = Math.round(gildi);
+    return Math.floor(m / 60) + ':' + String(m % 60).padStart(2, '0');
+  }
   let [heil, auka] = gildi.toFixed(t.aukastafir).split('.');
   if (t.punktar) heil = heil.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
   return t.formerki + heil + (auka ? ',' + auka : '');

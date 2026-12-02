@@ -3095,6 +3095,210 @@ html.hreyfing [data-vaxa].synilegt .f-ara__sula {
   }
 }
 
+/* Tímasúlur: tvær súlur í hverri röð (t.d. venjulegir dagar og mótsdagar), tímar k:mm */
+.tsul {
+  margin: 0;
+}
+.tsul__titill {
+  font: 400 24px/1.15 var(--serif);
+  color: var(--blek);
+}
+.tsul__skyring {
+  list-style: none;
+  margin: 10px 0 14px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  font: 400 14px/1.3 var(--sans);
+  color: var(--aukatexti);
+}
+.tsul__skyring li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.tsul__lit {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+}
+.tsul__lit--0,
+.tsul__sula--0 {
+  background: var(--gull);
+}
+.tsul__lit--1,
+.tsul__sula--1 {
+  background: var(--daufur);
+}
+.tsul__lit--2,
+.tsul__sula--2 {
+  background: var(--blek);
+}
+.tsul__listi {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.tsul__rod {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 4px;
+  font: 400 15px/1.35 var(--sans);
+}
+.tsul__parid {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.tsul__lina {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 3em;
+  gap: 10px;
+  align-items: center;
+}
+.tsul__braut {
+  height: 12px;
+  background: var(--lina-fin);
+  overflow: hidden;
+}
+.tsul__sula {
+  display: block;
+  height: 100%;
+}
+.tsul__gildi {
+  font: 600 14px/1.2 var(--sans);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  white-space: nowrap;
+}
+.tsul__athugasemd {
+  margin: 10px 0 0;
+  font: 400 13px/1.5 var(--sans);
+  color: var(--aukatexti);
+}
+html.hreyfing [data-vaxa] .tsul__sula {
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 1.4s cubic-bezier(0.33, 1, 0.68, 1);
+}
+html.hreyfing [data-vaxa].synilegt .tsul__sula {
+  transform: scaleX(1);
+}
+@media (min-width: 900px) {
+  .tsul__rod {
+    grid-template-columns: 7.5em minmax(0, 1fr);
+    gap: 12px;
+    align-items: center;
+  }
+}
+
+/* Handlóð: tvö gildi í hverri röð (t.d. 2025 og 2026) sem punktar á sameiginlegum ási */
+.hlod {
+  margin: 0;
+}
+.hlod__titill {
+  font: 400 24px/1.15 var(--serif);
+  color: var(--blek);
+}
+.hlod__skyring {
+  list-style: none;
+  margin: 10px 0 14px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+  font: 400 14px/1.3 var(--sans);
+  color: var(--aukatexti);
+}
+.hlod__skyring li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.hlod__skyring .hlod__punktur {
+  position: static;
+  transform: none;
+}
+.hlod__listi {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.hlod__rod {
+  display: grid;
+  grid-template-columns: 6.2em minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  font: 400 15px/1.35 var(--sans);
+}
+.hlod__braut {
+  position: relative;
+  height: 14px;
+  margin: 0 7px;
+  background: linear-gradient(var(--lina-fin), var(--lina-fin)) center / 100% 2px no-repeat;
+}
+.hlod__tengi {
+  position: absolute;
+  top: 50%;
+  height: 4px;
+  margin-top: -2px;
+  background: var(--gull-dauft);
+}
+.hlod__punktur {
+  position: absolute;
+  top: 50%;
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+}
+.hlod__punktur--0 {
+  background: #fff;
+  border: 2px solid var(--daufur);
+}
+.hlod__punktur--1 {
+  background: var(--blek);
+}
+.hlod__gildi {
+  display: flex;
+  gap: 8px;
+  font: 600 14px/1.2 var(--sans);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.hlod__gildi--0 {
+  font-weight: 400;
+  color: var(--aukatexti);
+}
+.hlod__athugasemd {
+  margin: 10px 0 0;
+  font: 400 13px/1.5 var(--sans);
+  color: var(--aukatexti);
+}
+html.hreyfing [data-vaxa] .hlod__tengi {
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 1.2s cubic-bezier(0.33, 1, 0.68, 1) 0.3s;
+}
+html.hreyfing [data-vaxa] .hlod__punktur {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+html.hreyfing [data-vaxa].synilegt .hlod__tengi {
+  transform: scaleX(1);
+}
+html.hreyfing [data-vaxa].synilegt .hlod__punktur {
+  opacity: 1;
+}
+
 /* Topplisti: raðaðar láréttar súlur (sæti, heiti, gildi, súla undir) */
 .v-topp {
   margin: 0;

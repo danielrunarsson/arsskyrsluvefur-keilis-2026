@@ -1,0 +1,48 @@
+---
+// Handlóð (blokk `handlod`): ber saman tvö gildi (t.d. 2025 og 2026) í hverri röð. Hvort gildi er punktur á
+// sameiginlegum ási og lína tengir þau, svo breytingin sést í hverri röð. Gildin eru tímar „k:mm“.
+// Ásinn nær frá `fra` til `til` (sjálfgefið lægsta og hæsta gildi). Reiknað við build. Sjá README „Handlóð“.
+const { b } = Astro.props as { b: any };
+
+/** „4:17“ → mínútur. */
+const lesa = (t: string) => {
+  const [h, m] = String(t).split(':').map(Number);
+  return h * 60 + m;
+};
+const flokkar: string[] = b.flokkar;
+const oll = b.atridi.flatMap((a: any) => a.gildi.map(lesa));
+const fra = b.fra ? lesa(b.fra) : Math.min(...oll);
+const til = b.til ? lesa(b.til) : Math.max(...oll);
+const pct = (t: string) => Math.min(100, Math.max(0, ((lesa(t) - fra) / (til - fra || 1)) * 100));
+const radir = b.atridi.map((a: any) => {
+  const [x0, x1] = a.gildi.map(pct);
+  return { ...a, x0, x1, vinstri: Math.min(x0, x1), breidd: Math.abs(x1 - x0) };
+});
+---
+
+<figure class="hlod">
+  {b.titill && <figcaption class="hlod__titill">{b.titill}</figcaption>}
+  <ul class="hlod__skyring" aria-hidden="true">
+    {flokkar.map((f, i) => <li><span class={`hlod__punktur hlod__punktur--${i}`} />{f}</li>)}
+  </ul>
+  <ol class="hlod__listi" data-vaxa>
+    {
+      radir.map((r: any) => (
+        <li class="hlod__rod">
+          <span class="hlod__heiti">{r.heiti}</span>
+          <span class="sr-only">{flokkar.map((f, i) => `${f}: ${r.gildi[i]}`).join(', ')}</span>
+          <span class="hlod__braut" aria-hidden="true">
+            <span class="hlod__tengi" style={`left:${r.vinstri.toFixed(1)}%;width:${r.breidd.toFixed(1)}%`} />
+            <span class="hlod__punktur hlod__punktur--0" style={`left:${r.x0.toFixed(1)}%`} />
+            <span class="hlod__punktur hlod__punktur--1" style={`left:${r.x1.toFixed(1)}%`} />
+          </span>
+          <span class="hlod__gildi" aria-hidden="true">
+            <span class="hlod__gildi--0" data-telja>{r.gildi[0]}</span>
+            <span class="hlod__gildi--1" data-telja>{r.gildi[1]}</span>
+          </span>
+        </li>
+      ))
+    }
+  </ol>
+  {b.athugasemd && <p class="hlod__athugasemd">{b.athugasemd}</p>}
+</figure>
