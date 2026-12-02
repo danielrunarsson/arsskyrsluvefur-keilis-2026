@@ -33,6 +33,24 @@ const sida = {
         { heiti: "Ráshópar mældir", tala: "2.925", texti: "2.232 árið 2025" }] },
       { t: "p", texti: "Árið 2026 var mælt frá 17. maí til 11. október, lengur en árið áður. Hringir á vorin og haustin eru styttri, svo hluti af styttingunni skýrist af lengra tímabili. Yfir sömu sumarmánuði var hraðinn svipaður bæði árin." }] },
 
+    // ───────── Hve mikið var mælt ─────────
+    // 2.925 mældir ráshópar af 8.579 bókuðum á mælingardögum (Golfbox, 18. maí – 11. okt.) = 34%.
+    // 3,25 kylfingar í ráshópi að meðaltali → um 9.500 hringir. 7% yfir hálftíma ≈ 205 ráshópar ≈ 670 hringir.
+    { t: "hluti", afast: true,
+      vinstri: [
+        { t: "h2", texti: "Þriðji hver ráshópur mældur" },
+        { t: "p", texti: "TagMarshal mælir ekki alla ráshópa. Árið 2026 voru mældir **2.925 ráshópar**, um þriðjungur allra ráshópa sem áttu bókaðan rástíma á mælingardögunum. Það er stórt úrtak og gefur góða mynd af leikhraðanum." },
+        { t: "p", texti: "Í hverjum ráshópi voru að jafnaði 3,25 kylfingar, svo mælingin nær til um **9.500 hringja**. Aðeins um 670 þeirra, eða um tveir af hverjum hundrað bókuðum hringjum, fóru meira en hálftíma fram yfir viðmiðstímann." }],
+      haegri: [
+        { t: "hopur", tala: "100", fyrra: "66", synaTala: "34", dalkar: 20, texti: "af hverjum 100 bókuðum ráshópum voru mældir",
+          skyringFast: "Ekki mældir", skyringMunur: "Mældir af TagMarshal",
+          lysing: "Af hverjum 100 ráshópum sem áttu bókaðan rástíma á mælingardögunum 2026 voru 34 mældir af TagMarshal. Hver ráshópur er sýndur sem golfkúla og mældu ráshóparnir gylltir." }] },
+    { t: "hluti", afast: true, blokkir: [
+        { t: "tolukort", atridi: [
+          { heiti: "Hringir mældir", tala: "9.500", texti: "um það bil, 2.925 ráshópar" },
+          { heiti: "Bókaðir ráshópar á mælingardögum", tala: "8.579", texti: "18. maí til 11. október" },
+          { heiti: "Hringir meira en hálftíma yfir viðmiði", tala: "670", texti: "um 2% allra bókaðra hringja" }] }] },
+
     // ───────── 2025 og 2026 ─────────
     { t: "hluti", afast: true, jafnt: true,
       blokkir: [
