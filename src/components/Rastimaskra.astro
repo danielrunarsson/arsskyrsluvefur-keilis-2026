@@ -1,0 +1,42 @@
+---
+// Rástímaskrá (blokk `rastimaskra`): vikan sem rástímaskrá – vikudagar í röðum, klukkustundir í dálkum.
+// Hver reitur er ráshópur með fjórum plássum (golfkúlum): fylltar kúlur = kylfingar í bókuðum ráshópi að
+// jafnaði á þeim tíma (námundað), auðar útlínur = laus pláss. Tómur reitur = enginn bókaður ráshópur.
+// Kúlurnar birtast dálk fyrir dálk (data-vaxa); án hreyfingar sést allt strax. Sjá README „Rástímaskrá“.
+const { b } = Astro.props as { b: any };
+
+const fra = Number(b.fra ?? 6); // fyrsta klukkustund
+const radir: { heiti: string; gildi: (number | null)[] }[] = b.radir;
+const dalkar = Math.max(...radir.map((r) => r.gildi.length));
+const klst = Array.from({ length: dalkar }, (_, i) => fra + i);
+const fmt = (v: number) => v.toFixed(1).replace('.', ',');
+---
+
+<figure class="f-rastimar">
+  {b.tala && (
+    <div class="f-rastimar__haus">
+      <span class="f-rastimar__tala" data-telja>{b.tala}</span>
+      {b.texti && <span class="f-rastimar__texti">{b.texti}</span>}
+    </div>
+  )}
+  <div class="f-rastimar__skra" style={`--dalkar:${dalkar}`} role="img" aria-label={b.lysing ?? b.titill} data-vaxa>
+    <span aria-hidden="true" />
+    {klst.map((k) => <span class="f-rastimar__klst" aria-hidden="true">{k % 3 === 0 ? k : ''}</span>)}
+    {radir.map((r) => (
+      <>
+        <span class="f-rastimar__dagur" aria-hidden="true">{r.heiti}</span>
+        {r.gildi.map((v, k) => (
+          <span class:list={['f-rastimar__hopur', { 'f-rastimar__hopur--tomur': v == null }]} style={`--k:${k}`} title={v == null ? undefined : `${r.heiti} kl. ${fra + k}: ${fmt(v)} af 4`} aria-hidden="true">
+            {v != null && [0, 1, 2, 3].map((i) => <i class:list={['f-rastimar__kula', { 'f-rastimar__kula--full': v >= i + 0.5 }]} />)}
+          </span>
+        ))}
+      </>
+    ))}
+  </div>
+  <p class="f-rastimar__skyring" aria-hidden="true">
+    <span><i class="f-rastimar__lykill f-rastimar__lykill--full" />kylfingur</span>
+    <span><i class="f-rastimar__lykill" />laust pláss</span>
+    <span>klukkustund dagsins →</span>
+  </p>
+  {b.titill && <figcaption class="f-rastimar__titill">{b.titill}</figcaption>}
+</figure>

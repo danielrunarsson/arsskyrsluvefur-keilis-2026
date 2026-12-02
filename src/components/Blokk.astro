@@ -9,6 +9,7 @@ import Hopur from './Hopur.astro';
 import Arshjol from './Arshjol.astro';
 import Profill from './Profill.astro';
 import Sveitir from './Sveitir.astro';
+import Rastimaskra from './Rastimaskra.astro';
 import Texti from './Texti.astro';
 import { slod } from '../lib/skyrsla.js';
 import { skjalStaerd } from '../lib/skjol.js';
@@ -230,6 +231,7 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 {b.t === 'hopur' && <Hopur b={b} />}
 {b.t === 'arshjol' && <Arshjol b={b} />}
 {b.t === 'profill' && <Profill b={b} />}
+{b.t === 'rastimaskra' && <Rastimaskra b={b} />}
 {b.t === 'sveitir' && <Sveitir b={b} stig={stig} />}
 
 {

@@ -249,6 +249,7 @@ staðar. `deila: 1000000` (valkvætt) þýðir að gildi í efnisskránni eru í
 | `arshjol` | `titill`, `ar`, `midjutexti`, `atridi: [{ dags, heiti, texti?, fra: "2026-05-14", til?, midja? }]` | Árshjól (`src/components/Arshjol.astro`): árið sem hringur með mánuðunum. Stakir viðburðir eru tölusettir gylltir punktar á sínum stað (`midja` færir punkt fyrir margra daga viðburð), viðburðir með `til` eru litaðir bogar innan í hringnum. Listi undir hjólinu segir það sama í texta (skjálesarar lesa hann). Punktar sem lenda of nálægt fara á innri braut |
 | `sveitir` | `samantekt: false` (valkvætt), `atridi: [{ keppni, flokkur?, stadur?, dags?, texti?, sveitir: [{ heiti, saeti?, af?, texti?, leikmenn? }] }]` | Sveitir (`src/components/Sveitir.astro`): sveitakeppnir sem spjöld, eitt á keppni (tveir dálkar á tölvuskjá). Hver sveit fær hring með sætinu: gull, silfur og brons fyrir 1.–3. sæti, hvítur hringur fyrir önnur sæti og auður hringur ef `saeti` vantar. `af` bætir „af 10“ við sætið. Keppnir með sama `flokkur` fá sameiginlega fyrirsögn. Efst er samantekt verðlauna (telur upp), nema `samantekt: false` |
 | `profill` | `nafn`, `notandi`, `titill`, `reitirTitill`, `tolur: [{ tala, texti }]` (þrjár), `atridi: [{ heiti, gildi, merki? }]` (sex) | Prófíll (`src/components/Profill.astro`): samfélagsmiðlaprófíll í síma – nafn, þrjár tölur sem telja upp og reitir með vinsælasta efninu (`gildi` = áhorf, `merki` t.d. „Reel“). Reitirnir eru listi sem skjálesarar lesa; síminn er skraut og hallar örlítið frá 600px |
+| `rastimaskra` | `radir: [{ heiti: "mán", gildi: [3.4, null, …] }]`, `fra` (fyrsta klukkustund, sjálfgefið 6), `tala`, `texti`, `titill`, `lysing` (skjálesari) | Rástímaskrá (`src/components/Rastimaskra.astro`): vikudagar í röðum og klukkustundir í dálkum. Hver reitur er ráshópur með fjórum golfkúlum; fylltar kúlur = kylfingar í bókuðum ráshópi að jafnaði (gildi 0–4, námundað), útlínur = laus pláss, `null` = enginn reitur (of fáir bókaðir). Kúlurnar birtast dálk fyrir dálk. Allar raðir jafnlangar |
 | `hluti` | `snid` (hetja, dokkt, kort, fotur), `yfirmerking`, `afast`, `blokkir`, `vinstri`, `haegri`, `eftir`, `jafnt`, `midja`, `kort` | Band í fullri breidd: blokkir, svo tveir dálkar (hlið við hlið frá 900px, hvor undir öðrum á síma), svo `eftir`. `kort: true` setur hægri dálk í spjald |
 
 Blokkir inni í `hluti` fara í gegnum sömu efnisathugun og aðrar blokkir.
@@ -273,6 +274,13 @@ Veitingagröfin eru í `src/components/Veitingagraf.astro`:
 |---|---|---|
 | `kvittun` | `titill`, `lysing` (fyrir skjálesara), `undirtitill`, `atridi: [{ heiti, gildi }]`, `vinsaelast: [{ heiti, gildi }]`, `athugasemd`, `kvedja` | Kassakvittun með rifnum brúnum og strikamerki; `|` í texta = ný lína |
 | `topplisti` | `titill`, `atridi: [{ heiti, gildi, birta? }]`, `athugasemd`, `snid: "hlutfall"` | Raðaðar láréttar súlur í spjaldi (efsta súlan gyllt); `hlutfall` = án sætisnúmera og spjalds, `birta` = texti sem sýndur er í stað gildis (t.d. „22%“) |
+
+## Leiknir hringir 2026 (`src/efni/hringir-2026.js`)
+
+Síðan „Leiknir hringir“ í Skýrslu stjórnar er heilsíða úr greiningunni „Keilir í tölum“ (rástímaskrá og Mótaskrá GolfBox
+2024–2026, uppfærð 13. október 2026), í sérskrá (`hringir2026` í `efni-2025.js`, í stað fyrri síðu; slóðin er óbreytt).
+Haus og ráshópakaflinn nota blokkina `rastimaskra` (sjá töfluna að ofan). Vellirnir eru alltaf taldir hvor í sínu lagi
+og samanburður milli ára miðast við 18. maí – 4. október, tímabilið sem vellirnir voru opnir öll þrjú árin.
 
 ## Viðhorfskönnun 2026 (`src/efni/vidhorfskonnun-2026.js`)
 
