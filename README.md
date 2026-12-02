@@ -257,6 +257,16 @@ Blokkir inni í `hluti` fara í gegnum sömu efnisathugun og aðrar blokkir.
 Í töflu (`tafla`) má merkja áherslugildi með `**…**` í reit, t.d. `"**4,7**"` – það birtist feitletrað og grænt (t.d. hæsta gildi raðar).
 Töflur mega hafa 3–6 dálka.
 
+## Fólkið 2026 (`src/efni/folkid-2026.js`)
+
+Síðan „Fólkið“ í Skýrslu stjórnar er heilsíða í sérskrá (`folkid2026` í `efni-2025.js`; slóðin er óbreytt). Hún notar þrjár almennar einingar:
+
+| Gerð | Svið | Hvað |
+|---|---|---|
+| `stigatafla` | `titill` (birtist undir töflunni), `atridi: [{ heiti, tala, breyting? }]`, `yfirskrift` (skilti efst, sjálfgefið „Keilir“), `dalkar` (þrjár dálkafyrirsagnir), `athugasemd` | Stigatafla (`src/components/Stigatafla.astro`): lykiltölur eins og gamaldags stigatafla á golfmóti. Heiti stafað í hvítum reitum (mest 10 stafir í hverjum hluta; `|` skiptir löngu heiti í tvær línur í síma, t.d. `"Vallar|starfsmenn"`), tölur telja upp og `breyting` er rauð eins og skor undir pari. Hönnuð fyrir dökkt band (`hetja`). Venjuleg tafla fyrir skjálesara |
+| `staflar` | `flokkar` (t.d. tveir vellir), `atridi: [{ heiti, gildi: [..], breyting? }]`, `titill`, `athugasemd` | Staflar (`src/components/Staflar.astro`): staflaðar láréttar súlur, ein röð á flokk, með samtölu (telur upp) og breytingu (`+…` gyllt). Fyrri flokkur svartur, seinni gylltur |
+| `folk` með `snid: "spjold"` | `atridi: [{ nafn, hlutverk, merki?, mynd? }]` | Fólk sem nafnspjöld með mynd (`mynd`, t.d. `myndir/folk-2026/...`, ferningur) eða upphafsstöfum í hring; `merki` (t.d. „Nýr“) birtist sem lítill miði. Notið í fullri breidd (`blokkir`/`eftir`), ekki í hálfum dálki |
+
 ## Veitingasalan 2026 (`src/efni/veitingasala-2026.js`)
 
 Síðan „Veitingasala“ í Skýrslu stjórnar er heilsíða sem fylgir skjalinu „Veitingasalan 2026“ band fyrir band, í sérskrá

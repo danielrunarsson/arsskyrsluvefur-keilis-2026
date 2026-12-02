@@ -23,7 +23,7 @@ const BLOKKIR = {
   sulur: ['*titill', '*atridi', 'eining', 'hlutfallAf', 'ar', 'fyrraAr'],
   pdf: ['*titill', '*src', 'staerd'],
   kynning: ['*titill', '*src', '*mynd', 'alt', 'fjoldi'],
-  folk: ['*titill', '*atridi'],
+  folk: ['*titill', '*atridi', 'snid'],
   nofn: ['*titill', '*atridi'],
   nefndir: ['*atridi'],
   grof: ['*atridi'],
@@ -44,6 +44,10 @@ const BLOKKIR = {
   topplisti: ['*atridi', 'titill', 'snid', 'athugasemd', 'fra'],
   // Tímasúlur (src/components/Timasulur.astro): tveir flokkar bornir saman í hverri röð, tímar „k:mm“.
   timasulur: ['*flokkar', '*atridi', 'titill', 'fra', 'athugasemd'],
+  // Stigatafla (src/components/Stigatafla.astro): lykiltölur eins og stigatafla á golfmóti.
+  stigatafla: ['*titill', '*atridi', 'yfirskrift', 'dalkar', 'athugasemd'],
+  // Staflar (src/components/Staflar.astro): staflaðar láréttar súlur, t.d. félagar eftir aldri og völlum.
+  staflar: ['*flokkar', '*atridi', 'titill', 'athugasemd'],
   handlod: ['*flokkar', '*atridi', 'titill', 'fra', 'til', 'athugasemd'],
   // Mótadagatal (src/components/Motadagatal.astro).
   motadagatal: ['*atridi', 'titill', 'samantekt'],
@@ -333,7 +337,20 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
         case 'tolukort':
           atr.forEach((a, j) => { if (!a?.heiti || !a?.tala) v(bs, `kort ${j + 1}: heiti og tala verða að vera til`); });
           break;
+        case 'stigatafla':
+          atr.forEach((a, j) => {
+            if (!a?.heiti || !a?.tala) v(bs, `röð ${j + 1}: heiti og tala verða að vera til`);
+            else if (String(a.heiti).split('|').some((h) => h.length > 10)) v(bs, `röð ${j + 1}: hver hluti heitis má mest vera 10 stafir svo hann passi í síma; skiptu löngu heiti með | (t.d. "Vallar|starfsmenn")`);
+          });
+          break;
+        case 'staflar':
+          atr.forEach((a, j) => {
+            if (!a?.heiti || !Array.isArray(a?.gildi)) v(bs, `röð ${j + 1}: heiti og gildi (listi) verða að vera til`);
+            else if (a.gildi.length !== (b.flokkar ?? []).length) v(bs, `röð ${j + 1}: jafnmörg gildi og flokkar`);
+          });
+          break;
         case 'folk':
+          if (b.snid !== undefined && b.snid !== 'spjold') v(bs, `snid á að vera "spjold" (er ${b.snid})`);
           atr.forEach((a, j) => { if (!a?.nafn) v(bs, `manneskja ${j + 1}: nafn vantar`); });
           break;
         case 'nefndir':
