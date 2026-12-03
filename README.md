@@ -317,6 +317,17 @@ punktur), á sameiginlegum ási með línu á milli, svo breytingin sést í hve
 
 Nákvæmlega tveir flokkar og tvö gildi „k:mm“ í hverri röð; `fra`/`til` ráða ásnum (sjálfgefið lægsta og hæsta gildi).
 
+**Viðurkenning** (`vidurkenning`, `src/components/Vidurkenning.astro`): skjöldur fyrir viðurkenningu sem klúbburinn
+hlaut, teiknaður í SVG í litum vefsins (ekki merki annarra): dökkur skjöldur með golfflaggi, gylltur borði og stjörnur.
+
+```js
+{ t: "vidurkenning", efst: "TagMarshal", bordi: "Gull 2026–27", nedst: "Leikhraði", stjornur: 5,
+  lysing: "Skjöldur: gullviðurkenning TagMarshal 2026–27 …", texti: "Keilir í gullflokki TagMarshal 2026" }
+```
+
+`bordi` (texti á borðanum) og `lysing` (fyrir skjálesara) eru skyldusvið; `stjornur` 0–5 (sjálfgefið 5).
+Notað sem lokapunktur Leikhraðasíðunnar.
+
 **Skipting í %**: `skipting` með `eining: "%"` bætir „%“ aftan við tölurnar (í stikunni og línunni undir).
 
 ## Viðhorfskönnun 2026 (`src/efni/vidhorfskonnun-2026.js`)

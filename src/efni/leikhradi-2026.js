@@ -128,8 +128,22 @@ const sida = {
         { t: "p", texti: "Mælingarnar sýna hve lengi ráshópar eru á hverri holu. Mest bið myndast á **7., 8., 14. og 18. holu**, þar sem ráshópar eru um tveimur mínútum lengur en viðmiðið gerir ráð fyrir, mest á brautinni. Á **9., 10. og 12. holu** vinna ráshóparnir hins vegar upp tíma." },
         { t: "p", texti: "Mestur árangur náðist á **13. holu**, þar sem ráshópar voru nærri mínútu fljótari en árið 2025, og á **5. og 10. holu**, um 40 sekúndum fljótari." }] },
 
-    { t: "hluti", blokkir: [
-      { t: "p", texti: "Heimildir: TagMarshal (mælingar á ráshópum á Hvaleyrarvelli 2025 og 2026) og rástímabókanir í Golfbox. Mótsdagar eru dagar með móti á Hvaleyrarvelli, líka mót sem eru bókuð sem frátekin rástímaröð. Dagar með gestahópum eru dagar þar sem hópur hafði frátekna nokkra rástíma. Venjulegir dagar eru aðrir dagar með að minnsta kosti 10 bókuðum ráshópum. TagMarshal mælir ekki alla ráshópa." }] }
+    { t: "hluti", snid: "fotur", blokkir: [
+      { t: "p", texti: "Heimildir: TagMarshal (mælingar á ráshópum á Hvaleyrarvelli 2025 og 2026) og rástímabókanir í Golfbox. Mótsdagar eru dagar með móti á Hvaleyrarvelli, líka mót sem eru bókuð sem frátekin rástímaröð. Dagar með gestahópum eru dagar þar sem hópur hafði frátekna nokkra rástíma. Venjulegir dagar eru aðrir dagar með að minnsta kosti 10 bókuðum ráshópum. TagMarshal mælir ekki alla ráshópa." }] },
+
+    // ───────── Viðurkenning (lokapunktur síðunnar) ─────────
+    // Heimild: https://www.tagmarshal.com/awards/ – Keilir Golf Club í gullflokki 2026. 50 demant, 105 platína, 143 gull.
+    { t: "hluti", snid: "kort",
+      vinstri: [
+        { t: "h2", texti: "Gullviðurkenning TagMarshal" },
+        { t: "p", texti: "Árangurinn vakti athygli. TagMarshal veitti Keili **gullviðurkenningu fyrir árið 2026** fyrir góðan leikhraða og skipulag á vellinum." },
+        { t: "p", texti: "TagMarshal starfar með yfir 1.000 golfvöllum um allan heim og ber leikhraðann saman við sambærilega velli, miðað við lengd og erfiðleika vallarins og fjölda mældra ráshópa. Um 300 vellir hlutu viðurkenningu í þremur flokkum: demant, platínu og gulli. Í gullflokknum með Keili eru meðal annars **Shinnecock Hills, Medinah, Lahinch og Royal Dublin**." },
+        { t: "p", texti: "Þetta er viðurkenning til allra sem leika Hvaleyrina: kylfinganna sem halda góðum hraða og starfsfólksins sem fylgist með leiknum. Takk fyrir sumarið." },
+        { t: "hnappur", texti: "Verðlaunahafar TagMarshal 2026", href: "https://www.tagmarshal.com/awards/" }],
+      haegri: [
+        { t: "vidurkenning", efst: "TagMarshal", bordi: "Gull 2026–27", nedst: "Leikhraði", stjornur: 5,
+          lysing: "Skjöldur: gullviðurkenning TagMarshal 2026–27 fyrir leikhraða, með fimm stjörnum.",
+          texti: "Keilir í gullflokki TagMarshal 2026" }] }
   ]
 };
 
