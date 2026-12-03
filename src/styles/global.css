@@ -4553,3 +4553,142 @@ html.hreyfing [data-vaxa].synilegt .staflar__braut {
   height: 100%;
   object-fit: cover;
 }
+
+/* ───────── Tímabil: opnunartími vallar borinn saman milli ára (blokk `timabil`) ───────── */
+.timabil {
+  margin: 0;
+}
+.timabil__titill {
+  font: 400 24px/1.15 var(--serif);
+  color: var(--blek);
+  margin-bottom: 18px;
+}
+.timabil__as,
+.timabil__rod {
+  display: grid;
+  grid-template-columns: 3em minmax(0, 1fr) 5.2em;
+  column-gap: 12px;
+}
+.timabil__manudir {
+  position: relative;
+  height: 1.4em;
+}
+.timabil__manudur {
+  position: absolute;
+  top: 0;
+  text-align: center;
+  font: 400 12px/1.4 var(--sans);
+  color: var(--aukatexti);
+  white-space: nowrap;
+  overflow: hidden;
+}
+.timabil__listi {
+  list-style: none;
+  margin: 6px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.timabil__rod {
+  grid-template-areas: 'heiti braut dagar' '. dags .';
+  row-gap: 4px;
+  align-items: center;
+  font: 400 15px/1.35 var(--sans);
+}
+.timabil__heiti {
+  grid-area: heiti;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.timabil__braut {
+  grid-area: braut;
+  position: relative;
+  height: 26px;
+  background: rgba(0, 0, 0, 0.06);
+}
+.timabil__skil {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgba(0, 0, 0, 0.12);
+}
+.timabil__bil {
+  position: absolute;
+  top: 3px;
+  bottom: 3px;
+  background: var(--daufur);
+}
+.timabil__rod--aherslu .timabil__bil {
+  background: var(--gull);
+}
+.timabil__dagar {
+  grid-area: dagar;
+  font: 400 13px/1.2 var(--sans);
+  white-space: nowrap;
+}
+.timabil__dagar [data-telja] {
+  font: 600 20px/1 var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+.timabil__dags {
+  grid-area: dags;
+  font: 400 13px/1.3 var(--sans);
+  color: var(--aukatexti);
+}
+.timabil__athugasemd {
+  margin: 16px 0 0;
+  font: 400 13px/1.5 var(--sans);
+  color: var(--aukatexti);
+}
+html.hreyfing [data-vaxa] .timabil__bil {
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 1.4s cubic-bezier(0.33, 1, 0.68, 1);
+}
+html.hreyfing [data-vaxa].synilegt .timabil__bil {
+  clip-path: inset(0);
+}
+.timabil__rod + .timabil__rod .timabil__bil {
+  transition-delay: 0.25s;
+}
+/* Í dökku bandi (t.d. haus síðunnar) */
+.hluti--dokkt .timabil__titill,
+.hluti--dokkt .timabil__heiti,
+.hluti--dokkt .timabil__dagar {
+  color: #fff;
+}
+.hluti--dokkt .timabil__manudur,
+.hluti--dokkt .timabil__dags,
+.hluti--dokkt .timabil__athugasemd {
+  color: #d9d3c5;
+}
+.hluti--dokkt .timabil__braut {
+  background: rgba(255, 255, 255, 0.08);
+}
+.hluti--dokkt .timabil__skil {
+  background: rgba(255, 255, 255, 0.16);
+}
+.hluti--dokkt .timabil__bil {
+  background: rgba(255, 255, 255, 0.5);
+}
+.hluti--dokkt .timabil__rod--aherslu .timabil__bil {
+  background: var(--gull);
+}
+.timabil__man-langt {
+  display: none;
+}
+@media (min-width: 900px) {
+  .timabil__man-langt {
+    display: inline;
+  }
+  .timabil__man-stutt {
+    display: none;
+  }
+  .timabil__braut {
+    height: 32px;
+  }
+  .timabil__manudur {
+    font-size: 13px;
+  }
+}

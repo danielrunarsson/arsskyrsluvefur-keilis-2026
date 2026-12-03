@@ -13,6 +13,7 @@ import Timasulur from './Timasulur.astro';
 import Handlod from './Handlod.astro';
 import Stigatafla from './Stigatafla.astro';
 import Staflar from './Staflar.astro';
+import Timabil from './Timabil.astro';
 import Texti from './Texti.astro';
 import { slod } from '../lib/skyrsla.js';
 import { skjalStaerd } from '../lib/skjol.js';
@@ -245,6 +246,7 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 {b.t === 'handlod' && <Handlod b={b} />}
 {b.t === 'stigatafla' && <Stigatafla b={b} />}
 {b.t === 'staflar' && <Staflar b={b} />}
+{b.t === 'timabil' && <Timabil b={b} />}
 
 {
   /* Band (`hluti`) á heilsíðu: full breidd, efni í miðjuðum ramma. Röð: yfirmerking, blokkir, dálkar

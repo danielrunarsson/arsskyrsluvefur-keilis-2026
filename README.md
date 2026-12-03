@@ -361,6 +361,16 @@ Síðan „Ávarp formanns“ í Skýrslu stjórnar (slóðin `/avarp/` er óbre
 `efni-2025.js`, í stað fyrri langlestrarsíðu), byggð á skjalinu „Ávarp formanns 2026“ (Guðmundur Örn Óskarsson).
 Kaflinn „Athugasemdir (eyða fyrir birtingu)“ í skjalinu er ekki birtur. Gröf og myndir eru úr íþrótta- og fjármálaköflunum.
 
+## Skýrsla vallarstjóra 2026 (`src/efni/vallarstjori-2026.js`)
+
+Síðan „Skýrsla vallarstjóra“ í Skýrslu stjórnar (slóðin `/vallarstjori/` er óbreytt) er heilsíða í sérskrá
+(`vallarstjori2026` í `efni-2025.js`, í stað fyrri langlestrarsíðu), byggð á skjalinu „Ársskýrsla vallastjóra 2026“
+(Haukur Jónsson). Myndirnar níu úr skjalinu eru í `src/assets/myndir/vallarstjori-2026/`. Hausinn notar nýja einingu:
+
+| Gerð | Svið | Hvað |
+|---|---|---|
+| `timabil` | `atridi: [{ heiti, fra: "ÁÁÁÁ-MM-DD", til: "ÁÁÁÁ-MM-DD", aherslu? }]`, `titill`, `fraManudur` (sjálfgefið 5), `tilManudur` (sjálfgefið 11), `athugasemd` | Tímabil (`src/components/Timabil.astro`): opnunartími vallar borinn saman milli ára. Hvert ár er súla á sameiginlegum mánaðaás frá opnun til lokunar, með fjölda daga (reiknaður, telur upp) og dagsetningum undir. `aherslu` = gyllt súla. Virkar bæði í ljósu og dökku bandi |
+
 ## Töflur á farsíma
 
 Fyrsti dálkur (heiti) er fastur, dálkar til hægri skrunast. Dofnun til hægri og „Strjúktu til hliðar →“ sýna að meira er til hliðar; vísbendingin hverfur eftir fyrsta skrun.
