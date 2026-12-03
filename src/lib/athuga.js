@@ -51,6 +51,7 @@ const BLOKKIR = {
   // Tímabil (src/components/Timabil.astro): opnunartími vallar borinn saman milli ára á mánaðaás.
   timabil: ['*atridi', 'titill', 'fraManudur', 'tilManudur', 'athugasemd'],
   handlod: ['*flokkar', '*atridi', 'titill', 'fra', 'til', 'athugasemd'],
+  vidurkenning: ['*bordi', '*lysing', 'efst', 'nedst', 'stjornur', 'texti'],
   // Mótadagatal (src/components/Motadagatal.astro).
   motadagatal: ['*atridi', 'titill', 'samantekt'],
   // Hópur (src/components/Hopur.astro): fólk sem golfkúlur, ein á mann.

@@ -11,6 +11,7 @@ import Profill from './Profill.astro';
 import Sveitir from './Sveitir.astro';
 import Timasulur from './Timasulur.astro';
 import Handlod from './Handlod.astro';
+import Vidurkenning from './Vidurkenning.astro';
 import Stigatafla from './Stigatafla.astro';
 import Staflar from './Staflar.astro';
 import Timabil from './Timabil.astro';
@@ -244,6 +245,7 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 {b.t === 'sveitir' && <Sveitir b={b} stig={stig} />}
 {b.t === 'timasulur' && <Timasulur b={b} />}
 {b.t === 'handlod' && <Handlod b={b} />}
+{b.t === 'vidurkenning' && <Vidurkenning b={b} />}
 {b.t === 'stigatafla' && <Stigatafla b={b} />}
 {b.t === 'staflar' && <Staflar b={b} />}
 {b.t === 'timabil' && <Timabil b={b} />}

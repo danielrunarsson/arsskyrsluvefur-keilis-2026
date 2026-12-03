@@ -1,0 +1,39 @@
+---
+// Viðurkenning (blokk `vidurkenning`): skjöldur fyrir viðurkenningu sem klúbburinn hlaut, t.d. gullviðurkenningu
+// TagMarshal. Teiknaður í SVG í litum vefsins (ekki merki annarra): dökkur skjöldur, golfflagg, borði með heiti
+// viðurkenningar og stjörnur. Skjöldurinn birtist mjúklega þegar hann kemur í sjónmál. Sjá README „Viðurkenning“.
+const { b } = Astro.props as { b: any };
+const stjornur = Math.max(0, Math.min(5, Number(b.stjornur ?? 5)));
+// Stjörnur í boga undir borðanum; sú í miðjunni stærst
+const stjornuStadir = Array.from({ length: stjornur }, (_, i) => {
+  const mid = (stjornur - 1) / 2;
+  const d = i - mid;
+  return { x: 100 + d * 19, y: 192 - (mid - Math.abs(d)) * 2.5, r: Math.abs(d) < 0.5 ? 8.5 : 6.5 };
+});
+const stjarna = (cx: number, cy: number, r: number) =>
+  Array.from({ length: 10 }, (_, i) => {
+    const h = (Math.PI / 5) * i - Math.PI / 2;
+    const rr = i % 2 ? r * 0.45 : r;
+    return `${(cx + rr * Math.cos(h)).toFixed(1)},${(cy + rr * Math.sin(h)).toFixed(1)}`;
+  }).join(' ');
+---
+
+<figure class="vidk" data-vaxa>
+  <svg class="vidk__skjoldur" viewBox="-14 0 228 244" role="img" aria-label={b.lysing}>
+    <path class="vidk__grunnur" d="M100 6 L186 42 L186 150 Q186 198 100 236 Q14 198 14 150 L14 42 Z" />
+    <path class="vidk__rond" d="M100 16 L176 48 L176 148 Q176 190 100 225 Q24 190 24 148 L24 48 Z" />
+    {b.efst && <text class="vidk__efst" x="100" y="60" text-anchor="middle">{b.efst}</text>}
+    <g class="vidk__flagg">
+      <line x1="94" y1="74" x2="94" y2="112" />
+      <path d="M95 75 L116 82 L95 89 Z" />
+      <ellipse cx="100" cy="112" rx="16" ry="3" />
+    </g>
+    <path class="vidk__bordi-endi" d="M-12 124 L18 124 L18 156 L-12 156 L-2 140 Z" />
+    <path class="vidk__bordi-endi" d="M212 124 L182 124 L182 156 L212 156 L202 140 Z" />
+    <rect class="vidk__bordi" x="4" y="120" width="192" height="32" />
+    <text class="vidk__bordi-texti" x="100" y="141.5" text-anchor="middle">{b.bordi}</text>
+    {b.nedst && <text class="vidk__nedst" x="100" y="172" text-anchor="middle">{b.nedst}</text>}
+    {stjornuStadir.map((s) => <polygon class="vidk__stjarna" points={stjarna(s.x, s.y, s.r)} />)}
+  </svg>
+  {b.texti && <figcaption class="vidk__texti">{b.texti}</figcaption>}
+</figure>
