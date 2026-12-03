@@ -61,6 +61,8 @@ const BLOKKIR = {
   sveitir: ['*atridi', 'samantekt'],
   // Prófíll (src/components/Profill.astro): samfélagsmiðlaprófíll í síma með tölum og vinsælasta efninu.
   profill: ['*nafn', '*tolur', '*atridi', 'notandi', 'titill', 'reitirTitill'],
+  // Rástímaskrá (src/components/Rastimaskra.astro): vikudagar × klukkustundir, kylfingar í ráshópi (0–4).
+  rastimaskra: ['*radir', 'fra', 'tala', 'texti', 'titill', 'lysing'],
   // Band á heilsíðu (snid: "heilsida" á síðu): blokkir, tveir dálkar (vinstri | haegri) og eftir.
   hluti: ['snid', 'yfirmerking', 'afast', 'blokkir', 'vinstri', 'haegri', 'eftir', 'jafnt', 'midja', 'kort'],
 };
@@ -292,6 +294,16 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
               if (s?.saeti !== undefined && !/^[0-9]{1,2}$/.test(String(s.saeti))) v(bs, `keppni ${j + 1}, sveit ${i + 1}: saeti á að vera heil tala (er ${s.saeti})`);
               Object.keys(LIKLEG(s)).filter((x) => !SVEIT.includes(x)).forEach((x) => v(bs, `keppni ${j + 1}, sveit ${i + 1}: óþekkt svið „${x}“${uppastunga(x, SVEIT)}`));
             });
+          });
+          break;
+        }
+        case 'rastimaskra': {
+          const n = (b.radir ?? [])[0]?.gildi?.length;
+          (b.radir ?? []).forEach((r, j) => {
+            if (!r?.heiti) v(bs, `röð ${j + 1}: heiti (vikudagur) vantar`);
+            if (!Array.isArray(r?.gildi)) return v(bs, `röð ${j + 1}: gildi á að vera listi af tölum 0–4 (eða null)`);
+            if (r.gildi.length !== n) v(bs, `röð ${j + 1} („${r.heiti}“) hefur ${r.gildi.length} gildi en fyrsta röðin ${n}`);
+            r.gildi.forEach((g, i) => { if (g !== null && !(typeof g === 'number' && g >= 0 && g <= 4)) v(bs, `röð ${j + 1}, gildi ${i + 1}: á að vera tala 0–4 eða null (er ${g})`); });
           });
           break;
         }

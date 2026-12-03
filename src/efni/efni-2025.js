@@ -15,6 +15,7 @@ import samfelagsmidlar2026 from "./samfelagsmidlar-2026.js";
 import leikhradi2026 from "./leikhradi-2026.js";
 import folkid2026 from "./folkid-2026.js";
 import vallarstjori2026 from "./vallarstjori-2026.js";
+import hringir2026 from "./hringir-2026.js";
 
 const U = "https://2025.keilir.is/wp-content/uploads/";
 const K = "https://www.keilir.is/wp-content/uploads/";
@@ -70,22 +71,8 @@ export default {
     avarp2026,
     // Fólkið (2026, sjá folkid-2026.js)
     folkid2026,
-    {
-      slug: "hringir", kafli: "stjorn", heiti: "Leiknir hringir",
-      fyrirsogn: "Leiknir hringir", kicker: "Skýrsla stjórnar",
-      heimild: "https://2025.keilir.is/skyrsla-stjornar-leiknir-hringir/",
-      blokkir: [
-        { t: "inngangur", texti: "Golfárið 2025 fer sannarlega í sögubækurnar sem eitt af þeim allra viðburðarríkustu hjá klúbbnum. Sumarið var óvenju gott, veðrið hagstætt og aðstæður á vellinum almennt til fyrirmyndar. Kylfingar nýttu frábæra tíð til fulls og það sást skýrt á fjölda leikinna hringja." },
-        { t: "tolur", atridi: [{ tala: "35.575", texti: "hringir á Hvaleyrarvelli" }, { tala: "15.620", texti: "hringir á Sveinskotsvelli (12.279 árið áður)" }, { tala: "165", texti: "dagar opið, 10. maí – 21. október" }] },
-        { t: "p", texti: "Hvaleyrarvöllur opnaði 10. maí og lokaði 21. október, sem gerir tímabilið alls 165 daga. Á þessu tímabili voru leiknir 35.575 hringir, sem er veruleg aukning frá fyrri árum og endurspeglar þann mikla kraft sem ríkir í golfstarfi félagsins." },
-        { t: "p", texti: "Aðsóknin á Sveinskotsvöll heldur áfram að aukast. Þar voru leiknir 15.620 hringir, sem er aukning frá 12.279 hringjum árið áður. Kylfingar nýttu völlinn jafnt til æfinga sem og til skemmtilegra styttri golfhringa og skapaðist þar lífleg stemming allt sumarið." },
-        { t: "h2", texti: "Hvernig er skiptingin?" },
-        { t: "p", texti: "Hér fyrir neðan er hægt að sjá annars vegar hvernig leiknir hringir skiptast á milli karla og kvenna og hinsvegar félagsmanna Keilis og annarra. Einnig er hægt að sjá skiptingu á milli vallanna okkar, Sveinskotsvallar og Hvaleyrarvallar. Að lokum má sjá hvernig rástímabókanir skiptast á milli bókaðra tíma, móta og lokana." },
-        { t: "grof", atridi: [
-          { heiti: "Kynin", src: "myndir/u/2025/12/karlarkonur.png", alt: "Kökurit: karlar léku 65% hringja og konur 35%." }, { heiti: "Félagsmenn", src: "myndir/u/2025/12/felagsmenn.png", alt: "Kökurit: félagsmenn léku 91% hringja og gestir 9%." }, { heiti: "Vellir", src: "myndir/u/2025/12/vellir.png", alt: "Kökurit: 69% hringja voru leiknir á Hvaleyrarvelli og 31% á Sveinskotsvelli." }, { heiti: "Rástímabókanir", src: "myndir/u/2025/12/rastimabokanir.png", alt: "Kökurit yfir ráðstöfun rástíma: almennar rástímabókanir 72%, mót 12% og lokanir 16%." }, { heiti: "Meðalfjöldi hringja", src: "myndir/u/2024/12/medalfjoldihringja_aldur_kyn_24.png", alt: "Línurit yfir meðalfjölda leikinna hringja eftir aldri og kyni. Undir fertugu leika karlar mun fleiri hringi en konur; frá 45 ára aldri eru kynin svipuð, um 16–21 hringur á ári. Flestir hringir eru hjá körlum 80–84 ára, um 24." }, { heiti: "Fjöldi í mótum", src: "myndir/u/2025/12/motahald.png", alt: "Súlurit yfir fjölda keppenda í mótum sumarsins. Meistaramótið var stærst með 365 keppendur, þá Opna Nike með 204 og Opna Fótbolti.net með 168; fæstir voru í Fjarðarbikarnum, 39." }, { heiti: "Nýting yfir daginn", src: "myndir/u/2025/12/nyting.png", alt: "Súlurit yfir nýtingu rástíma yfir daginn. Nýtingin er 51% kl. 6:30, nær hámarki, 88,6%, um kl. 9 og helst yfir 80% fram undir kl. 17, en fellur síðan niður í 12% kl. 21:30." }] },
-        { t: "sulur", titill: "Leiknir hringir eftir völlum", eining: "hringir", hlutfallAf: "hringjum 2025", atridi: [{ heiti: "Hvaleyrarvöllur 2025", gildi: "35.575", pct: 100 }, { heiti: "Sveinskotsvöllur 2025", gildi: "15.620", pct: 44 }, { heiti: "Sveinskotsvöllur 2024", gildi: "12.279", pct: 34.5, daufur: true }] }
-      ]
-    },
+    // Leiknir hringir (2026, sjá hringir-2026.js)
+    hringir2026,
     // Samfélagsmiðlar (2026, sjá samfelagsmidlar-2026.js)
     samfelagsmidlar2026,
     // Veitingasala (2026, sjá veitingasala-2026.js)
