@@ -134,6 +134,7 @@ const sida = {
         { t: "p", texti: "Til að halda úti golfvelli í hæsta gæðaflokki þarf gott vökvunarkerfi, að minnsta kosti flest ár, þótt kannski ekki í sumar. Stofnlögnin á Hvaleyrinni er **35 ára gömul** og var ekki hönnuð til að anna því vatnsmagni sem þarf í dag til að vökva völlinn. Því munum við uppfæra vökvunarkerfið í nokkrum skrefum á næstu árum. Við gerum ráð fyrir að kylfingar verði lítið varir við þær framkvæmdir." }],
       haegri: [
         { t: "p", texti: "Bætt aðstaða fyrir kylfinga er einnig hluti af uppbyggingunni. **Salernið á fyrri níu** var tekið í gegn í haust og er nú tilbúið." },
+        { t: "mynd", breidd: "mjo", src: M + "salerni-fyrri-niu.png", alt: "Uppgert salerni með brúnum flísum á gólfi og veggjum, grænum þiljum að ofan, upphengdu klósetti, hvítri innréttingu með vaski og litlum glugga.", texti: "Salernið á fyrri níu eftir endurbæturnar." },
         { t: "p", texti: "Við stefnum á að hefja framkvæmdir við **nýtt salerni á seinni níu** nú í vetur. Það verður staðsett á milli 13. teigs Hvaleyrarvallar og 3. flatar Sveinskotsvallar og mun því nýtast kylfingum á báðum völlum." }] },
 
     // ───────── Starfsfólkið ─────────
