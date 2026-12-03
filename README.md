@@ -258,6 +258,16 @@ Blokkir inni í `hluti` fara í gegnum sömu efnisathugun og aðrar blokkir.
 Í töflu (`tafla`) má merkja áherslugildi með `**…**` í reit, t.d. `"**4,7**"` – það birtist feitletrað og grænt (t.d. hæsta gildi raðar).
 Töflur mega hafa 3–6 dálka.
 
+## Fólkið 2026 (`src/efni/folkid-2026.js`)
+
+Síðan „Fólkið“ í Skýrslu stjórnar er heilsíða í sérskrá (`folkid2026` í `efni-2025.js`; slóðin er óbreytt). Hún notar þrjár almennar einingar:
+
+| Gerð | Svið | Hvað |
+|---|---|---|
+| `stigatafla` | `titill` (birtist undir töflunni), `atridi: [{ heiti, tala, breyting? }]`, `yfirskrift` (skilti efst, sjálfgefið „Keilir“), `dalkar` (þrjár dálkafyrirsagnir), `athugasemd` | Stigatafla (`src/components/Stigatafla.astro`): lykiltölur eins og gamaldags stigatafla á golfmóti. Heiti stafað í hvítum reitum (mest 10 stafir í hverjum hluta; `|` skiptir löngu heiti í tvær línur í síma, t.d. `"Vallar|starfsmenn"`), tölur telja upp og `breyting` er rauð eins og skor undir pari. Hönnuð fyrir dökkt band (`hetja`). Venjuleg tafla fyrir skjálesara |
+| `staflar` | `flokkar` (t.d. tveir vellir), `atridi: [{ heiti, gildi: [..], breyting? }]`, `titill`, `athugasemd` | Staflar (`src/components/Staflar.astro`): staflaðar láréttar súlur, ein röð á flokk, með samtölu (telur upp) og breytingu (`+…` gyllt). Fyrri flokkur svartur, seinni gylltur |
+| `folk` með `snid: "spjold"` | `atridi: [{ nafn, hlutverk, merki?, mynd? }]` | Fólk sem nafnspjöld með mynd (`mynd`, t.d. `myndir/folk-2026/...`, ferningur) eða upphafsstöfum í hring; `merki` (t.d. „Nýr“) birtist sem lítill miði. Notið í fullri breidd (`blokkir`/`eftir`), ekki í hálfum dálki |
+
 ## Veitingasalan 2026 (`src/efni/veitingasala-2026.js`)
 
 Síðan „Veitingasala“ í Skýrslu stjórnar er heilsíða sem fylgir skjalinu „Veitingasalan 2026“ band fyrir band, í sérskrá
@@ -273,7 +283,42 @@ Veitingagröfin eru í `src/components/Veitingagraf.astro`:
 | Gerð | Svið | Hvað |
 |---|---|---|
 | `kvittun` | `titill`, `lysing` (fyrir skjálesara), `undirtitill`, `atridi: [{ heiti, gildi }]`, `vinsaelast: [{ heiti, gildi }]`, `athugasemd`, `kvedja` | Kassakvittun með rifnum brúnum og strikamerki; `|` í texta = ný lína |
-| `topplisti` | `titill`, `atridi: [{ heiti, gildi, birta? }]`, `athugasemd`, `snid: "hlutfall"` | Raðaðar láréttar súlur í spjaldi (efsta súlan gyllt); `hlutfall` = án sætisnúmera og spjalds, `birta` = texti sem sýndur er í stað gildis (t.d. „22%“) |
+| `topplisti` | `titill`, `atridi: [{ heiti, gildi, birta? }]`, `athugasemd`, `snid: "hlutfall"` | Raðaðar láréttar súlur í spjaldi (efsta súlan gyllt); `hlutfall` = án sætisnúmera og spjalds, `birta` = texti sem sýndur er í stað gildis (t.d. „22%“), `fra` = gildið sem súlurnar byrja við (sjálfgefið 0; t.d. `"230"` svo munur á hringtímum sjáist – segið frá því í `athugasemd`) |
+
+## Leikhraði 2026 (`src/efni/leikhradi-2026.js`)
+
+Síðan „Leikhraði“ í Skýrslu stjórnar (slóðin `/tagmarshal/` er óbreytt) er heilsíða í sérskrá (`leikhradi2026` í
+`efni-2025.js`, í stað fyrri TagMarshal-síðu). Tölurnar koma úr TagMarshal (dagleg meðaltöl, eftir rástíma og holum) tengdum
+við rástímabókanir úr Golfbox. Mótsdagar eru dagar með skráðu móti eða átta eða fleiri samfelldum lokuðum rástímum milli
+06:30 og 14:45 (mót bókuð sem lokun); dagar með styttri lokunum eru „dagar með gestahópum“ og viðhaldslokanir
+mán/mið/fös 06:30–07:33 eru ekki taldar. Aðrir dagar með a.m.k. 10 bókuðum ráshópum eru venjulegir dagar.
+Síðan er skrifuð fyrir almenning: orðið „lokun“ er ekki notað. Meðaltöl eru vegin með ráshópum, eins og TagMarshal
+reiknar (venjulegir dagar 4:16, dagar með gestahópum 4:21, mótsdagar 4:40, allt saman 4:23); rástíma- og vikudagatölurnar
+voru sóttar dag fyrir dag úr TagMarshal og eru vistaðar í `gogn/leikhradi-dagtegund-2026.json` (ekki í git).
+Í vikudagagrafinu eru gildi aðeins sýnd þar sem flokkurinn átti a.m.k. þrjá daga.
+
+**Tímasúlur** (`timasulur`, `src/components/Timasulur.astro`): tveir eða þrír flokkar bornir saman í hverri röð, t.d.
+venjulegir dagar (gyllt), dagar með gestahópum (grátt) og mótsdagar (dökkt) eftir rástíma eða vikudegi.
+
+```js
+{ t: "timasulur", titill: "Meðalhringur eftir vikudögum 2026", flokkar: ["Venjulegir dagar", "Með gestahópum", "Mótsdagar"],
+  fra: "3:50", athugasemd: "Súlurnar byrja við 3:50.", atridi: [{ heiti: "Þriðjudagur", gildi: ["4:13", null, "4:35"] }, …] }
+```
+
+Gildi eru tímar „k:mm“ (eða `null` ef gögn vantar), eitt á flokk; `fra` er tíminn sem súlurnar byrja við. Tímarnir telja
+upp sem klukkustundir og mínútur. Efnisathugunin stöðvar build ef gildi er ekki á forminu „k:mm“ eða fjöldi gilda passar ekki.
+
+**Handlóð** (`handlod`, `src/components/Handlod.astro`): tvö gildi í hverri röð, t.d. 2025 (hringur) og 2026 (fylltur
+punktur), á sameiginlegum ási með línu á milli, svo breytingin sést í hverri röð.
+
+```js
+{ t: "handlod", titill: "Meðalhringur eftir rástíma", flokkar: ["2025", "2026"], fra: "4:00", til: "4:40",
+  athugasemd: "…", atridi: [{ heiti: "kl. 7–8", gildi: ["4:31", "4:13"] }, …] }
+```
+
+Nákvæmlega tveir flokkar og tvö gildi „k:mm“ í hverri röð; `fra`/`til` ráða ásnum (sjálfgefið lægsta og hæsta gildi).
+
+**Skipting í %**: `skipting` með `eining: "%"` bætir „%“ aftan við tölurnar (í stikunni og línunni undir).
 
 ## Leiknir hringir 2026 (`src/efni/hringir-2026.js`)
 
@@ -323,6 +368,16 @@ fjármála- og íþróttakaflanum.
 Síðan „Ávarp formanns“ í Skýrslu stjórnar (slóðin `/avarp/` er óbreytt) er heilsíða í sérskrá (`avarp2026` í
 `efni-2025.js`, í stað fyrri langlestrarsíðu), byggð á skjalinu „Ávarp formanns 2026“ (Guðmundur Örn Óskarsson).
 Kaflinn „Athugasemdir (eyða fyrir birtingu)“ í skjalinu er ekki birtur. Gröf og myndir eru úr íþrótta- og fjármálaköflunum.
+
+## Skýrsla vallarstjóra 2026 (`src/efni/vallarstjori-2026.js`)
+
+Síðan „Skýrsla vallarstjóra“ í Skýrslu stjórnar (slóðin `/vallarstjori/` er óbreytt) er heilsíða í sérskrá
+(`vallarstjori2026` í `efni-2025.js`, í stað fyrri langlestrarsíðu), byggð á skjalinu „Ársskýrsla vallastjóra 2026“
+(Haukur Jónsson). Myndirnar níu úr skjalinu eru í `src/assets/myndir/vallarstjori-2026/`. Hausinn notar nýja einingu:
+
+| Gerð | Svið | Hvað |
+|---|---|---|
+| `timabil` | `atridi: [{ heiti, fra: "ÁÁÁÁ-MM-DD", til: "ÁÁÁÁ-MM-DD", aherslu? }]`, `titill`, `fraManudur` (sjálfgefið 5), `tilManudur` (sjálfgefið 11), `athugasemd` | Tímabil (`src/components/Timabil.astro`): opnunartími vallar borinn saman milli ára. Hvert ár er súla á sameiginlegum mánaðaás frá opnun til lokunar, með fjölda daga (reiknaður, telur upp) og dagsetningum undir. `aherslu` = gyllt súla. Virkar bæði í ljósu og dökku bandi |
 
 ## Töflur á farsíma
 

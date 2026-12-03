@@ -1,0 +1,45 @@
+---
+// Tímasúlur (blokk `timasulur`): láréttar súlur sem bera saman tvo flokka (t.d. venjulega daga og mótsdaga)
+// í hverri röð (t.d. rástíma eða vikudegi). Gildin eru tímar „k:mm“ og súlurnar byrja við `fra` svo munurinn sjáist.
+// Reiknað við build; súlur vaxa og tölur telja upp með sameiginlegu hreyfingunni. Sjá README „Tímasúlur“.
+const { b } = Astro.props as { b: any };
+
+/** „4:17“ → mínútur. */
+const lesa = (t: string) => {
+  const [h, m] = String(t).split(':').map(Number);
+  return h * 60 + m;
+};
+const flokkar: string[] = b.flokkar;
+const fra = b.fra ? lesa(b.fra) : 0;
+const oll = b.atridi.flatMap((a: any) => a.gildi.filter(Boolean).map(lesa));
+const mx = Math.max(...oll);
+const pct = (t: string) => Math.max(2, ((lesa(t) - fra) / (mx - fra || 1)) * 100);
+---
+
+<figure class="tsul">
+  {b.titill && <figcaption class="tsul__titill">{b.titill}</figcaption>}
+  <ul class="tsul__skyring" aria-hidden="true">
+    {flokkar.map((f, i) => <li><span class={`tsul__lit tsul__lit--${i}`} />{f}</li>)}
+  </ul>
+  <ol class="tsul__listi" data-vaxa>
+    {
+      b.atridi.map((a: any) => (
+        <li class="tsul__rod">
+          <span class="tsul__heiti">{a.heiti}</span>
+          <span class="sr-only">{flokkar.map((f, i) => `${f}: ${a.gildi[i] ?? 'engin gögn'}`).join(', ')}</span>
+          <span class="tsul__parid" aria-hidden="true">
+            {flokkar.map((_f, i) => (
+              <span class="tsul__lina">
+                <span class="tsul__braut">
+                  {a.gildi[i] && <span class={`tsul__sula tsul__sula--${i}`} style={`width:${pct(a.gildi[i]).toFixed(1)}%`} />}
+                </span>
+                <span class="tsul__gildi" data-telja={a.gildi[i] ? '' : undefined}>{a.gildi[i] ?? '–'}</span>
+              </span>
+            ))}
+          </span>
+        </li>
+      ))
+    }
+  </ol>
+  {b.athugasemd && <p class="tsul__athugasemd">{b.athugasemd}</p>}
+</figure>

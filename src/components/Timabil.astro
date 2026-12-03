@@ -1,0 +1,76 @@
+---
+// Tímabil (blokk `timabil`): opnunartími vallar borinn saman milli ára. Hvert ár er súla á sameiginlegum
+// mánaðaás (sjálfgefið maí–nóvember) frá opnun til lokunar, með fjölda daga sem telur upp.
+// Súlur vaxa með sameiginlegu hreyfingunni; skjálesarar fá hverja röð sem texta. Sjá README „Tímabil“.
+const { b } = Astro.props as { b: any };
+const MAN = ['jan.', 'feb.', 'mars', 'apr.', 'maí', 'júní', 'júlí', 'ág.', 'sept.', 'okt.', 'nóv.', 'des.'];
+const MAN_LANGT = ['janúar', 'febrúar', 'mars', 'apríl', 'maí', 'júní', 'júlí', 'ágúst', 'september', 'október', 'nóvember', 'desember'];
+const DAGUR = 864e5;
+const lesa = (s: string) => String(s).split('-').map(Number) as [number, number, number];
+// Dagur ársins í ári sem er ekki hlaupár, svo ár séu borin saman á sama ás.
+const arsdagur = (m: number, d: number) => Math.round((Date.UTC(2001, m - 1, d) - Date.UTC(2001, 0, 1)) / DAGUR);
+const fraM: number = b.fraManudur ?? 5;
+const tilM: number = b.tilManudur ?? 11;
+const upphaf = arsdagur(fraM, 1);
+const endir = tilM === 12 ? 365 : arsdagur(tilM + 1, 1);
+const lengd = endir - upphaf;
+const pct = (n: number) => ((n / lengd) * 100).toFixed(2);
+const manudir = Array.from({ length: tilM - fraM + 1 }, (_, i) => {
+  const m = fraM + i;
+  const fyrsti = arsdagur(m, 1);
+  const naesti = m === 12 ? 365 : arsdagur(m + 1, 1);
+  return { heiti: MAN[m - 1], vinstri: pct(fyrsti - upphaf), breidd: pct(naesti - fyrsti) };
+});
+const radir = b.atridi.map((a: any) => {
+  const [fy, fm, fd] = lesa(a.fra);
+  const [ty, tm, td] = lesa(a.til);
+  const dagar = Math.round((Date.UTC(ty, tm - 1, td) - Date.UTC(fy, fm - 1, fd)) / DAGUR) + 1;
+  const byrjun = arsdagur(fm, fd);
+  const lok = arsdagur(tm, td) + 1;
+  return {
+    ...a,
+    dagar,
+    vinstri: pct(byrjun - upphaf),
+    breidd: pct(lok - byrjun),
+    stutt: `${fd}. ${MAN[fm - 1]} – ${td}. ${MAN[tm - 1]}`,
+    langt: `${fd}. ${MAN_LANGT[fm - 1]} til ${td}. ${MAN_LANGT[tm - 1]}`,
+  };
+});
+---
+
+<figure class="timabil">
+  {b.titill && <figcaption class="timabil__titill">{b.titill}</figcaption>}
+  <div class="timabil__as" aria-hidden="true">
+    <span />
+    <span class="timabil__manudir">
+      {manudir.map((m) => (
+        <span class="timabil__manudur" style={`left:${m.vinstri}%;width:${m.breidd}%`}>
+          <span class="timabil__man-langt">{m.heiti}</span>
+          <span class="timabil__man-stutt">{m.heiti[0].toUpperCase()}</span>
+        </span>
+      ))}
+    </span>
+    <span />
+  </div>
+  <ol class="timabil__listi" data-vaxa>
+    {
+      radir.map((r: any) => (
+        <li class:list={['timabil__rod', { 'timabil__rod--aherslu': r.aherslu }]}>
+          <span class="timabil__heiti">{r.heiti}</span>
+          <span class="sr-only">
+            {r.heiti}: opið frá {r.langt}, {r.dagar} dagar.
+          </span>
+          <span class="timabil__braut" aria-hidden="true">
+            {manudir.slice(1).map((m) => <span class="timabil__skil" style={`left:${m.vinstri}%`} />)}
+            <span class="timabil__bil" style={`left:${r.vinstri}%;width:${r.breidd}%`} />
+          </span>
+          <span class="timabil__dagar" aria-hidden="true">
+            <span data-telja>{r.dagar}</span> dagar
+          </span>
+          <span class="timabil__dags" aria-hidden="true">{r.stutt}</span>
+        </li>
+      ))
+    }
+  </ol>
+  {b.athugasemd && <p class="timabil__athugasemd">{b.athugasemd}</p>}
+</figure>

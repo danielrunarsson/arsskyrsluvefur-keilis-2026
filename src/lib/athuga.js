@@ -23,7 +23,7 @@ const BLOKKIR = {
   sulur: ['*titill', '*atridi', 'eining', 'hlutfallAf', 'ar', 'fyrraAr'],
   pdf: ['*titill', '*src', 'staerd'],
   kynning: ['*titill', '*src', '*mynd', 'alt', 'fjoldi'],
-  folk: ['*titill', '*atridi'],
+  folk: ['*titill', '*atridi', 'snid'],
   nofn: ['*titill', '*atridi'],
   nefndir: ['*atridi'],
   grof: ['*atridi'],
@@ -41,7 +41,16 @@ const BLOKKIR = {
   skref: ['*atridi'],
   // Veitingagröf (src/components/Veitingagraf.astro).
   kvittun: ['*titill', '*atridi', '*lysing', 'undirtitill', 'vinsaelast', 'athugasemd', 'kvedja'],
-  topplisti: ['*atridi', 'titill', 'snid', 'athugasemd'],
+  topplisti: ['*atridi', 'titill', 'snid', 'athugasemd', 'fra'],
+  // Tímasúlur (src/components/Timasulur.astro): tveir flokkar bornir saman í hverri röð, tímar „k:mm“.
+  timasulur: ['*flokkar', '*atridi', 'titill', 'fra', 'athugasemd'],
+  // Stigatafla (src/components/Stigatafla.astro): lykiltölur eins og stigatafla á golfmóti.
+  stigatafla: ['*titill', '*atridi', 'yfirskrift', 'dalkar', 'athugasemd'],
+  // Staflar (src/components/Staflar.astro): staflaðar láréttar súlur, t.d. félagar eftir aldri og völlum.
+  staflar: ['*flokkar', '*atridi', 'titill', 'athugasemd'],
+  // Tímabil (src/components/Timabil.astro): opnunartími vallar borinn saman milli ára á mánaðaás.
+  timabil: ['*atridi', 'titill', 'fraManudur', 'tilManudur', 'athugasemd'],
+  handlod: ['*flokkar', '*atridi', 'titill', 'fra', 'til', 'athugasemd'],
   // Mótadagatal (src/components/Motadagatal.astro).
   motadagatal: ['*atridi', 'titill', 'samantekt'],
   // Hópur (src/components/Hopur.astro): fólk sem golfkúlur, ein á mann.
@@ -310,15 +319,65 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
           break;
         case 'topplisti':
           if (b.snid !== undefined && b.snid !== 'hlutfall') w(bs, `óþekkt snið „${b.snid}“ – leyft er aðeins „hlutfall“`);
+          if (b.fra !== undefined && !ER_TALA(b.fra)) v(bs, `fra á að vera tala (er ${b.fra})`);
           atr.forEach((a, j) => {
             if (!a?.heiti) v(bs, `atriði ${j + 1}: heiti vantar`);
             if (!ER_TALA(a?.gildi ?? '')) v(bs, `atriði ${j + 1}: gildi á að vera tala, t.d. "1.195" (er ${a?.gildi})`);
           });
           break;
+        case 'timasulur': {
+          const TIMI = /^\d{1,2}:\d{2}$/;
+          if (!Array.isArray(b.flokkar) || b.flokkar.length < 2 || b.flokkar.some((f) => typeof f !== 'string')) v(bs, 'flokkar á að vera listi með a.m.k. tveimur heitum');
+          if (b.fra !== undefined && !TIMI.test(String(b.fra))) v(bs, `fra á að vera tími „k:mm“ (er ${b.fra})`);
+          atr.forEach((a, j) => {
+            if (!a?.heiti) v(bs, `röð ${j + 1}: heiti vantar`);
+            if (!Array.isArray(a?.gildi) || a.gildi.length !== (b.flokkar?.length ?? 0)) { v(bs, `röð ${j + 1}: gildi á að vera listi, eitt gildi á flokk`); return; }
+            a.gildi.forEach((g, i) => { if (g !== null && !TIMI.test(String(g))) v(bs, `röð ${j + 1}, gildi ${i + 1}: á að vera tími „k:mm“ eða null (er ${g})`); });
+          });
+          break;
+        }
+        case 'handlod': {
+          const TIMI = /^\d{1,2}:\d{2}$/;
+          if (!Array.isArray(b.flokkar) || b.flokkar.length !== 2 || b.flokkar.some((f) => typeof f !== 'string')) v(bs, 'flokkar á að vera listi með tveimur heitum, t.d. ["2025", "2026"]');
+          if (b.fra !== undefined && !TIMI.test(String(b.fra))) v(bs, `fra á að vera tími „k:mm“ (er ${b.fra})`);
+          if (b.til !== undefined && !TIMI.test(String(b.til))) v(bs, `til á að vera tími „k:mm“ (er ${b.til})`);
+          atr.forEach((a, j) => {
+            if (!a?.heiti) v(bs, `röð ${j + 1}: heiti vantar`);
+            if (!Array.isArray(a?.gildi) || a.gildi.length !== 2) { v(bs, `röð ${j + 1}: gildi á að vera listi með tveimur tímum`); return; }
+            a.gildi.forEach((g, i) => { if (!TIMI.test(String(g))) v(bs, `röð ${j + 1}, gildi ${i + 1}: á að vera tími „k:mm“ (er ${g})`); });
+          });
+          break;
+        }
         case 'tolukort':
           atr.forEach((a, j) => { if (!a?.heiti || !a?.tala) v(bs, `kort ${j + 1}: heiti og tala verða að vera til`); });
           break;
+        case 'stigatafla':
+          atr.forEach((a, j) => {
+            if (!a?.heiti || !a?.tala) v(bs, `röð ${j + 1}: heiti og tala verða að vera til`);
+            else if (String(a.heiti).split('|').some((h) => h.length > 10)) v(bs, `röð ${j + 1}: hver hluti heitis má mest vera 10 stafir svo hann passi í síma; skiptu löngu heiti með | (t.d. "Vallar|starfsmenn")`);
+          });
+          break;
+        case 'staflar':
+          atr.forEach((a, j) => {
+            if (!a?.heiti || !Array.isArray(a?.gildi)) v(bs, `röð ${j + 1}: heiti og gildi (listi) verða að vera til`);
+            else if (a.gildi.length !== (b.flokkar ?? []).length) v(bs, `röð ${j + 1}: jafnmörg gildi og flokkar`);
+          });
+          break;
+        case 'timabil': {
+          const DAGS = /^\d{4}-\d{2}-\d{2}$/;
+          const fraM = b.fraManudur ?? 5, tilM = b.tilManudur ?? 11;
+          if (!(fraM >= 1 && tilM <= 12 && fraM <= tilM)) v(bs, `fraManudur og tilManudur eiga að vera 1–12, fraManudur ≤ tilManudur (er ${fraM}–${tilM})`);
+          atr.forEach((a, j) => {
+            if (!a?.heiti) v(bs, `röð ${j + 1}: heiti vantar`);
+            if (!DAGS.test(String(a?.fra)) || !DAGS.test(String(a?.til))) { v(bs, `röð ${j + 1}: fra og til eiga að vera dagsetningar „ÁÁÁÁ-MM-DD“`); return; }
+            const fm = Number(a.fra.slice(5, 7)), tm = Number(a.til.slice(5, 7));
+            if (fm < fraM || tm > tilM) v(bs, `röð ${j + 1}: tímabilið ${a.fra} – ${a.til} fer út fyrir ásinn (mánuðir ${fraM}–${tilM})`);
+            if (a.til < a.fra) v(bs, `röð ${j + 1}: til er á undan fra`);
+          });
+          break;
+        }
         case 'folk':
+          if (b.snid !== undefined && b.snid !== 'spjold') v(bs, `snid á að vera "spjold" (er ${b.snid})`);
           atr.forEach((a, j) => { if (!a?.nafn) v(bs, `manneskja ${j + 1}: nafn vantar`); });
           break;
         case 'nefndir':

@@ -28,7 +28,7 @@ const sida = {
       { t: "tolukort", atridi: [
         { heiti: "Hagnaður ársins", tala: "63,1", texti: "m.kr., 25,9 m.kr. árið 2025" },
         { heiti: "Íslandsmeistaratitlar", tala: "6", texti: "í einstaklingskeppni" },
-        { heiti: "Félagar í lok október", tala: "2.367", texti: "2.192 árið áður" },
+        { heiti: "Félagar í lok starfsárs", tala: "2.340", texti: "2.192 árið áður" },
         { heiti: "Einkunn Hvaleyrarvallar", tala: "4,3", texti: "af 5, sú hæsta frá upphafi" }] }] },
 
     // ───────── Keppnisárið ─────────
@@ -124,7 +124,7 @@ const sida = {
     { t: "hluti", snid: "kort",
       blokkir: [
         { t: "h2", texti: "Ánægðir félagsmenn, en verk að vinna" },
-        { t: "p", texti: "Félögum fjölgaði enn á árinu og í lok október voru þeir **2.367**, en 2.192 árið áður. Alls svöruðu 770 félagsmenn viðhorfskönnuninni, fleiri en árið áður." },
+        { t: "p", texti: "Félögum fjölgaði enn á árinu og í lok starfsársins voru þeir **2.340**, en 2.192 árið áður. Alls svöruðu 770 félagsmenn viðhorfskönnuninni, fleiri en árið áður." },
         { t: "p", texti: "Hvaleyrarvöllur fékk sína hæstu einkunn, 4,3, og flatirnar 4,7. Hulduheimsóknir Better Business skiluðu 88,7%, besta árangri frá því mælingar hófust 2018. Og loksins svaraði Hraunið fyrir sig: 43% telja það skemmtilegri helminginn, en 34% Hvaleyrina. Haukur Jónsson yfirvallarstjóri og vallarstarfsfólk eiga miklar þakkir fyrir sitt starf." },
         { t: "tolukort", atridi: [
           { heiti: "Hvaleyrarvöllur", tala: "4,3", texti: "af 5, hæsta einkunn frá upphafi" },
