@@ -29,7 +29,7 @@ const BLOKKIR = {
   grof: ['*atridi'],
   undirsidur: ['*atridi'],
   tenglar: ['*atridi'],
-  undirskrift: ['*nafn', 'titill'],
+  undirskrift: ['*nafn', 'titill', 'mynd', 'alt'],
   // Fjármálagröf (src/components/Fjarmalagraf.astro). deila: t.d. 1000000 ef gildi eru í krónum en birt í m.kr.
   flogg: ['*titill', '*atridi', 'eining', 'deila', 'aukastafir'],
   skorkort: ['*titill', '*atridi', 'lidur', 'ar', 'fyrraAr', 'samtals', 'eining', 'deila'],
@@ -390,6 +390,10 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
             if (!a?.heiti) v(bs, `tengill ${j + 1}: heiti vantar`);
             if (!til(a?.slug)) v(bs, `tengill „${a?.heiti}“ vísar á síðu sem er ekki til: „${a?.slug}“${uppastunga(String(a?.slug), [...slugs.keys()])}`);
           });
+          break;
+        case 'undirskrift':
+          // Valkvæð portrettmynd við hlið nafnsins.
+          if (b.mynd) athugaMynd(bs, b.mynd);
           break;
         case 'kynning': {
           // Glærusýning í public/ (t.d. /kynningar/heiti/), opnast í nýjum flipa; mynd = forsíða hennar.

@@ -419,7 +419,8 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 
 {
   b.t === 'undirskrift' && (
-    <div class="b-undirskrift">
+    <div class:list={['b-undirskrift', b.mynd && 'b-undirskrift--mynd']}>
+      {b.mynd && <Mynd src={b.mynd} alt={b.alt || b.nafn} class="b-undirskrift__mynd" sizes="88px" widths={[88, 176]} />}
       <span class="b-undirskrift__nafn">{b.nafn}</span>
       <span class="b-undirskrift__titill">{b.titill}</span>
     </div>
