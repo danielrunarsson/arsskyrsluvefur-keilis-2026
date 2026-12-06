@@ -108,12 +108,12 @@ const sida = {
     { t: "hluti", afast: true, jafnt: true,
       vinstri: [
         { t: "h2", texti: "Spilið á völlunum" },
-        { t: "p", texti: "Á Hvaleyrarvelli voru leiknir **30.950 hringir** árið 2026. Keilisfélagar léku þar 26.782 þeirra og voru 1.668 talsins, hver þeirra að jafnaði sextán hringi, og miðgildið var þrettán." },
+        { t: "p", texti: "Á Hvaleyrarvelli voru leiknir **31.939 hringir** árið 2026. Keilisfélagar léku þar 26.782 þeirra og voru 1.668 talsins, hver þeirra að jafnaði sextán hringi, og miðgildið var þrettán." },
         { t: "p", texti: "Spilið dreifist þó ekki jafnt. Virkustu 10% kylfinganna taka 29% allra rástíma vallarins, og það þarf ekki nema 356 félaga, rúman fimmtung þeirra sem þar spila, til að fylla helming allra rástíma ársins." },
         { t: "p", texti: "Á Sveinskotsvelli er sagan önnur og vöxturinn hraður. Þar hafa leiknir hringir nær tvöfaldast á tveimur árum, úr tæpum 9.000 í rúmlega 17.000." }],
       haegri: [
         { t: "tolur", snid: "stadreyndir", atridi: [
-          { tala: "30.950", texti: "hringir á Hvaleyrarvelli" },
+          { tala: "31.939", texti: "hringir á Hvaleyrarvelli" },
           { tala: "1.668", texti: "Keilisfélagar léku á Hvaleyrarvelli" },
           { tala: "16", texti: "hringir á félaga að jafnaði, miðgildið 13" },
           { tala: "356", texti: "félagar fylla helming allra rástíma ársins" }] },

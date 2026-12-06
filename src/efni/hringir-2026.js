@@ -1,10 +1,15 @@
-// Leiknir hringir 2026 – tölur úr greiningunni „Keilir í tölum“ (uppfærð 13. október 2026), sem byggir á
-// rástímaskrá og Mótaskrá GolfBox 2024–2026. Hvaleyrarvöllur og Sveinskotsvöllur eru alltaf taldir hvor í sínu lagi.
+// Leiknir hringir 2026 – tölur úr greiningum Keilis „Keilir í tölum“, „Vallanýting Keilis“ og „Kylfingarnir í Keili“
+// (uppfærðar 5. desember 2026), sem byggja á rástímaskrá, bókunarútflutningi og Mótaskrá GolfBox 2024–2026.
+// Hvaleyrarvöllur og Sveinskotsvöllur eru alltaf taldir hvor í sínu lagi.
 // Einn leikinn hringur = einn kylfingur skráður í einn rástíma (fullur ráshópur = fjórir hringir).
+// Tímabil: heildartölur ársins ná frá 18. maí til 10. nóvember (Hvaleyri) og 25. nóvember (Sveinskot);
+// samanburður milli ára, nýting og hlutur félaga miðast við 18. maí – 22. október (opið öll þrjú árin);
+// kylfingar, dreifing og gestir miðast við 1. apríl – 4. október hvert ár (Kylfingarnir í Keili).
 // Sér skrá svo kaflinn rekist ekki á aðrar breytingar í efnisskránni; hún er flutt inn í síðulistann í efni-2025.js
 // (í stað síðunnar „hringir“ í Skýrslu stjórnar). Slóðin helst óbreytt.
 // Heilsíða (snid: "heilsida") í böndum (`hluti`). Rástímaskráin í haus og hjá Sveinskoti er í src/components/Rastimaskra.astro
-// (kylfingar í bókuðum ráshópi að jafnaði eftir vikudegi og klukkustund, kl. 6–21; null = of fáir bókaðir ráshópar).
+// (kylfingar í bókuðum ráshópi að jafnaði eftir vikudegi og klukkustund, kl. 6–21, mælt yfir sumarið;
+// null = of fáir bókaðir ráshópar).
 
 const sida = {
   slug: "hringir", kafli: "stjorn", heiti: "Leiknir hringir", snid: "heilsida",
@@ -14,13 +19,13 @@ const sida = {
     // ───────── Haus: rástímaskrá Hvaleyrar ─────────
     { t: "hluti", snid: "hetja",
       vinstri: [
-        { t: "p", texti: "Á Hvaleyrarvelli voru leiknir **30.950 hringir** árið 2026 og **17.135** á Sveinskotsvelli, samtals rúmlega 48 þúsund hringir á 140 dögum, frá 18. maí til 4. október." },
+        { t: "p", texti: "Á Hvaleyrarvelli voru leiknir **31.939 hringir** árið 2026 og **17.435** á Sveinskotsvelli, samtals tæplega 49.400 hringir. Tímabilið hófst 18. maí og síðasti hringurinn var leikinn 10. nóvember á Hvaleyri og 25. nóvember á Sveinskoti." },
         { t: "p", texti: "Hvaleyrin stendur í stað á milli ára en Sveinskotsvöllur heldur áfram að vaxa hratt: þar hafa leiknir hringir nær tvöfaldast á tveimur árum." },
         { t: "p", texti: "Myndin sýnir rástímaskrá Hvaleyrar eins og vikan leit út að jafnaði í sumar. Hver reitur er ráshópur með fjórum plássum, og þegar ráshópur var bókaður fóru að jafnaði rúmlega þrír kylfingar út saman." }],
       haegri: [
         { t: "rastimaskra", tala: "3,25", texti: "kylfingar af fjórum í hverjum bókuðum ráshópi á Hvaleyri",
-          titill: "Rástímaskrá Hvaleyrarvallar 2026: kylfingar í bókuðum ráshópi að jafnaði, eftir vikudegi og klukkustund",
-          lysing: "Rástímaskrá Hvaleyrarvallar 2026. Bókaðir ráshópar voru að jafnaði með 3,25 kylfinga af fjórum. Frá kl. 8 til 17 voru flestir ráshópar með þrjá til fjóra kylfinga, en snemma morguns og eftir kl. 19 fóru færri saman, niður í um tvo.",
+          titill: "Rástímaskrá Hvaleyrarvallar sumarið 2026: kylfingar í bókuðum ráshópi að jafnaði, eftir vikudegi og klukkustund",
+          lysing: "Rástímaskrá Hvaleyrarvallar sumarið 2026. Bókaðir ráshópar voru að jafnaði með 3,25 kylfinga af fjórum. Frá kl. 8 til 17 voru flestir ráshópar með þrjá til fjóra kylfinga, en snemma morguns og eftir kl. 19 fóru færri saman, niður í um tvo.",
           fra: 6, radir: [
             { heiti: "mán", gildi: [null, 2.97, 3.43, 3.62, 3.49, 3.42, 3.65, 3.61, 3.22, 3.41, 3.61, 3.52, 3.2, 3.09, 3.12, 1.97] },
             { heiti: "þri", gildi: [2.12, 2.69, 3.2, 3.5, 3.39, 3.34, 3.3, 3.54, 3.56, 3.34, 3.28, 3.5, 3.4, 3.11, 2.69, 1.82] },
@@ -33,9 +38,9 @@ const sida = {
     // ───────── Lykiltölur ─────────
     { t: "hluti", blokkir: [
       { t: "tolukort", atridi: [
-        { heiti: "Leiknir hringir á Hvaleyrarvelli", tala: "30.950", texti: "29.698 í almennu spili og 1.252 í mótum" },
-        { heiti: "Leiknir hringir á Sveinskotsvelli", tala: "17.135", breyting: "+29,6%", texti: "13.217 á sama tímabili 2025" },
-        { heiti: "Nýting rástíma á Hvaleyri", tala: "58,8%", texti: "af rástímum í boði fyrir almennt spil" },
+        { heiti: "Leiknir hringir á Hvaleyrarvelli", tala: "31.939", texti: "30.687 í almennu spili og 1.252 í mótum" },
+        { heiti: "Leiknir hringir á Sveinskotsvelli", tala: "17.435", breyting: "+29,2%", texti: "miðað við sama tímabil 2025" },
+        { heiti: "Keilisfélagar sem léku golf", tala: "2.123", texti: "956 þeirra léku á báðum völlunum (til 4. október)" },
         { heiti: "Hringir Keilisfélaga á Hvaleyri", tala: "90%", texti: "í almennu spili, 84% á Sveinskoti" }] },
       { t: "p", texti: "Einn leikinn hringur er einn kylfingur í einum rástíma, svo ráshópur sem fer út fullur telur fjóra hringi. Níu holu hringur á haustvöllunum telst jafnt og átján holu hringur." }] },
 
@@ -43,48 +48,74 @@ const sida = {
     { t: "hluti", snid: "kort", kort: true,
       vinstri: [
         { t: "h2", texti: "Hvaleyrin stendur í stað, Sveinskot vex" },
-        { t: "p", texti: "Til að bera árin saman þarf tímabil sem vellirnir voru opnir öll þrjú árin: **18. maí – 4. október**. Á því tímabili eru leiknir hringir á Hvaleyri nánast óbreyttir, 30.697 árið 2024, 29.872 árið 2025 og 30.950 í ár." },
-        { t: "p", texti: "Á Sveinskotsvelli er vöxturinn raunverulegur. Leiknir hringir fóru úr 8.699 árið 2024 í 17.135 í ár, **97% fleiri**, og það á nánast sama fjölda rástíma." },
-        { t: "p", texti: "Hvaleyrin er líka orðin þéttari. Rástímum í boði á tímabilinu fækkaði um 7% á tveimur árum, en hringjunum fækkaði ekki. Nýtingin á tímabilinu fór því úr 51,6% í 56,0%." }],
+        { t: "p", texti: "Til að bera árin saman þarf tímabil sem vellirnir voru opnir öll þrjú árin: **18. maí – 22. október**. Á því tímabili eru leiknir hringir á Hvaleyri nánast óbreyttir, 31.383 árið 2024, 30.963 árið 2025 og 31.625 í ár." },
+        { t: "p", texti: "Á Sveinskotsvelli er vöxturinn raunverulegur. Leiknir hringir fóru úr 8.823 árið 2024 í 17.346 í ár, **97% fleiri**, og það á nánast sama fjölda rástíma." },
+        { t: "p", texti: "Hvaleyrin er líka orðin þéttari. Rástímum í boði á tímabilinu fækkaði um 8% á tveimur árum, en hringjunum fækkaði ekki. Nýtingin með mótum fór því úr 45,4% í 49,6%." }],
       haegri: [
-        { t: "sulur", titill: "Leiknir hringir 18. maí – 4. október", eining: "hringir", hlutfallAf: "hringjum beggja valla 2026", ar: "2026", fyrraAr: "2025", atridi: [
-          { heiti: "Hvaleyrarvöllur", gildi: "30.950", pct: 100, fyrra: "29.872" },
-          { heiti: "Sveinskotsvöllur", gildi: "17.135", pct: 55.4, fyrra: "13.217" },
-          { heiti: "Sveinskotsvöllur 2024", gildi: "8.699", pct: 28.1, daufur: true }] }] },
+        { t: "sulur", titill: "Leiknir hringir 18. maí – 22. október", eining: "hringir", hlutfallAf: "hringjum beggja valla á tímabilinu", ar: "2026", fyrraAr: "2025", atridi: [
+          { heiti: "Hvaleyrarvöllur", gildi: "31.625", pct: 100, fyrra: "30.963" },
+          { heiti: "Sveinskotsvöllur", gildi: "17.346", pct: 54.8, fyrra: "13.426" },
+          { heiti: "Sveinskotsvöllur 2024", gildi: "8.823", pct: 27.9, daufur: true }] }] },
 
     // ───────── Nýtingin ─────────
     { t: "hluti", afast: true,
       blokkir: [
         { t: "h2", texti: "Hvernig nýttust rástímarnir?" },
-        { t: "p", texti: "Hver ráshópur rúmar fjóra rástíma. Nýtingin er fjöldi rástíma sem kylfingur stóð í, deilt með öllum rástímum sem stóðu til boða í almennu spili. Lokanir vegna móta og árstíðar eru ekki taldar með." }],
+        { t: "p", texti: "Hver ráshópur rúmar fjóra rástíma. Nýtingin er fjöldi rástíma sem kylfingur stóð í, deilt með öllum rástímum sem stóðu til boða í almennu spili frá 18. maí til 22. október. Lokanir vegna móta og árstíðar eru ekki taldar með." }],
       vinstri: [
-        { t: "h3", texti: "Hvaleyrarvöllur: 58,8% nýting" },
-        { t: "skipting", titill: "Rástímar í boði á Hvaleyrarvelli 2026", eining: "rástímar", aukastafir: 0, merkiFra: 8, atridi: [
-          { heiti: "Keilisfélagar", gildi: "27.303" },
-          { heiti: "Aðrir klúbbar", gildi: "1.489" },
-          { heiti: "Gestir", gildi: "1.440" },
-          { heiti: "Ónotað", gildi: "21.140" }] }],
+        { t: "h3", texti: "Hvaleyrarvöllur: 50,8% nýting" },
+        { t: "skipting", titill: "Rástímar í boði á Hvaleyrarvelli, 18. maí – 22. október 2026", eining: "rástímar", aukastafir: 0, merkiFra: 8, atridi: [
+          { heiti: "Keilisfélagar", gildi: "27.477" },
+          { heiti: "Aðrir klúbbar", gildi: "1.471" },
+          { heiti: "Gestir", gildi: "1.425" },
+          { heiti: "Ónotað", gildi: "29.423" }] }],
       haegri: [
-        { t: "h3", texti: "Sveinskotsvöllur: 34,8% nýting" },
-        { t: "skipting", titill: "Rástímar í boði á Sveinskotsvelli 2026", eining: "rástímar", aukastafir: 0, merkiFra: 8, atridi: [
-          { heiti: "Keilisfélagar", gildi: "14.546" },
-          { heiti: "Aðrir klúbbar", gildi: "1.467" },
-          { heiti: "Gestir", gildi: "1.287" },
-          { heiti: "Ónotað", gildi: "32.436" }] }],
+        { t: "h3", texti: "Sveinskotsvöllur: 31,4% nýting" },
+        { t: "skipting", titill: "Rástímar í boði á Sveinskotsvelli, 18. maí – 22. október 2026", eining: "rástímar", aukastafir: 0, merkiFra: 8, atridi: [
+          { heiti: "Keilisfélagar", gildi: "14.605" },
+          { heiti: "Aðrir klúbbar", gildi: "1.452" },
+          { heiti: "Gestir", gildi: "1.282" },
+          { heiti: "Ónotað", gildi: "37.909" }] }],
       eftir: [
-        { t: "p", texti: "Keilisfélagar eiga langstærstan hluta hringjanna: **90%** í almennu spili á Hvaleyri og **84%** á Sveinskoti. Á Sveinskoti hefur hlutur félaga vaxið úr 80% árið 2024, en á Hvaleyri hefur hann haldist um 90–91% öll þrjú árin." }] },
+        { t: "p", texti: "Nýtingin hefur hækkað á báðum völlum: á Hvaleyri úr 46,4% árið 2024 í 50,8%, og á Sveinskoti úr 16,2% í 31,4%. Keilisfélagar eiga langstærstan hluta hringjanna, **90%** í almennu spili á Hvaleyri og **84%** á Sveinskoti. Á Sveinskoti hefur hlutur félaga vaxið úr 80% árið 2024, en á Hvaleyri hefur hann haldist um 90–91% öll þrjú árin." }] },
 
-    // ───────── Ráshóparnir ─────────
+    // ───────── Tveir vellir, tveir hópar ─────────
     { t: "hluti", snid: "kort",
       vinstri: [
-        { t: "h2", texti: "Hvaleyrin er óbókuð, Sveinskot hálftómt" },
-        { t: "p", texti: "Vellirnir tveir hafa hvor sitt verkefni. Á Hvaleyri fer bókaður ráshópur að jafnaði út með **3,25 kylfinga** og aðeins fjórðungur ráshópa fer með einn eða tvo. Svigrúmið þar liggur í **3.528 ráshópum** sem enginn bókaði, aðallega snemma morguns og seint á kvöldin." },
-        { t: "p", texti: "Á Sveinskoti fara **62% bókaðra ráshópa** út með einn eða tvo kylfinga og meðaltalið er 2,33 af fjórum. Það hefur samt batnað mikið, því árið 2024 var hlutfallið 80%. Ráshóparnir fyllast helst síðdegis og á kvöldin, eftir vinnu." },
-        { t: "p", texti: "Ef sömu 17.310 kylfingar á Sveinskoti hefðu farið út þrír saman hefði þurft 5.770 ráshópa. Þá hefðu **1.646 ráshópar** losnað án þess að nokkur spilaði minna." }],
+        { t: "h2", texti: "Tveir ólíkir vellir" },
+        { t: "p", texti: "**2.123 Keilisfélagar** léku að minnsta kosti einn hring í sumar. Tæpur helmingur þeirra, 956, lék á báðum völlunum, 712 léku aðeins á Hvaleyri og 455 aðeins á Sveinskoti." },
+        { t: "p", texti: "Á Hvaleyri dreifist spilið á breiðan hóp. Miðgildið er 13 hringir á félaga og virkustu 10% kylfinganna taka 29% rástímanna. Það þarf 765 af 1.668 kylfingum, tæpan helming, til að ná 80% allra hringja vallarins." },
+        { t: "p", texti: "Sveinskot er kjarnahópur með langan hala: lítill hópur fastagesta sem spilar nánast daglega og margir sem koma örfáum sinnum. Þar er miðgildið fimm hringir og virkustu 10% taka 42% rástímanna." },
+        { t: "p", texti: "Aldurinn skiptist líka. Fimm af 25 virkustu kylfingunum á Hvaleyri eru afreksunglingar, 14–17 ára með forgjöf undir fjórum. Á Sveinskoti er virkasti kylfingurinn 74 ára með 111 hringi, en í fjórða sæti er ellefu ára kylfingur með 81 hring." }],
+      haegri: [
+        { t: "skipting", titill: "Keilisfélagar sem léku golf 2026, eftir völlum", eining: "kylfingar", aukastafir: 0, merkiFra: 40, atridi: [
+          { heiti: "Báða vellina", gildi: "956" },
+          { heiti: "Aðeins Hvaleyri", gildi: "712" },
+          { heiti: "Aðeins Sveinskot", gildi: "455" }] },
+        { t: "tolur", snid: "stadreyndir", atridi: [
+          { tala: "13", texti: "hringir á félaga, miðgildi á Hvaleyri" },
+          { tala: "5", texti: "hringir á félaga, miðgildi á Sveinskoti" },
+          { tala: "42%", texti: "rástímanna á Sveinskoti hjá virkustu 10%, á móti 29% á Hvaleyri" }] },
+        { t: "tafla", snid: "texti", titill: "Leiknir hringir eftir forgjöf kylfinga 2026", dalkar: ["Forgjöf", "Hvaleyrarvöllur", "Sveinskotsvöllur"], radir: [
+          ["Undir 5", "1.873", "138"],
+          ["5–10", "3.093", "197"],
+          ["10–15", "4.574", "476"],
+          ["15–20", "5.204", "1.019"],
+          ["20–28", "**8.029**", "3.370"],
+          ["28–36", "3.417", "4.036"],
+          ["Yfir 36", "972", "**6.612**"]] }] },
+
+    // ───────── Ráshóparnir ─────────
+    { t: "hluti", afast: true,
+      vinstri: [
+        { t: "h2", texti: "Hvaleyrin óbókuð, Sveinskot hálftómt" },
+        { t: "p", texti: "Vellirnir tveir hafa hvor sitt verkefni. Á Hvaleyri fer bókaður ráshópur að jafnaði út með **3,25 kylfinga** og aðeins fjórðungur ráshópa fer með einn eða tvo. Svigrúmið þar liggur í ráshópum sem enginn bókaði, aðallega snemma morguns og seint á kvöldin." },
+        { t: "p", texti: "Á Sveinskoti fara **62% bókaðra ráshópa** út með einn eða tvo kylfinga og meðaltalið er 2,33 af fjórum. Það hefur samt batnað mikið, því árið 2024 var hlutfallið 80%. Virka daga er Sveinskot kvöldvöllur, en um helgar fyllist hann á morgnana." },
+        { t: "p", texti: "Ef kylfingarnir á Sveinskoti í sumar hefðu farið út þrír saman hefðu **1.646 ráshópar** losnað án þess að nokkur spilaði minna." }],
       haegri: [
         { t: "rastimaskra", tala: "2,33", texti: "kylfingar af fjórum í hverjum bókuðum ráshópi á Sveinskoti",
-          titill: "Rástímaskrá Sveinskotsvallar 2026: kylfingar í bókuðum ráshópi að jafnaði, eftir vikudegi og klukkustund",
-          lysing: "Rástímaskrá Sveinskotsvallar 2026. Bókaðir ráshópar voru að jafnaði með 2,33 kylfinga af fjórum. Á morgnana fóru oftast einn eða tveir saman, en á virkum dögum milli kl. 17 og 20 og um helgar fór fjöldinn upp í um þrjá.",
+          titill: "Rástímaskrá Sveinskotsvallar sumarið 2026: kylfingar í bókuðum ráshópi að jafnaði, eftir vikudegi og klukkustund",
+          lysing: "Rástímaskrá Sveinskotsvallar sumarið 2026. Bókaðir ráshópar voru að jafnaði með 2,33 kylfinga af fjórum. Á morgnana fóru oftast einn eða tveir saman, en á virkum dögum milli kl. 17 og 20 og um helgar fór fjöldinn upp í um þrjá.",
           fra: 6, radir: [
             { heiti: "mán", gildi: [1.5, 1.33, 1.38, 1.65, 1.92, 2.25, 2.02, 2.05, 1.99, 2.1, 2.35, 2.93, 2.92, 2.7, 2.41, 1.87] },
             { heiti: "þri", gildi: [1.46, 1.19, 1.45, 1.65, 2.11, 2.14, 1.82, 1.61, 1.89, 1.99, 2.34, 2.85, 3.01, 3.01, 2.59, 2.02] },
@@ -94,21 +125,42 @@ const sida = {
             { heiti: "lau", gildi: [null, 1.31, 2, 2.39, 2.66, 2.79, 2.56, 2.66, 2.64, 2.43, 2.17, 2.05, 2.02, 1.79, 1.88, 1.53] },
             { heiti: "sun", gildi: [null, 1.42, 1.89, 2.19, 2.63, 2.87, 2.87, 2.67, 2.51, 2.73, 2.67, 2.73, 2.61, 2.62, 2.49, 2.27] }] }] },
 
+    // ───────── Gestirnir ─────────
+    { t: "hluti", snid: "kort",
+      blokkir: [
+        { t: "h2", texti: "Hvaðan koma gestirnir?" },
+        { t: "p", texti: "Kylfingar úr öðrum klúbbum velja sér völl eftir því hvaðan þeir koma. Höfuðborgarklúbbarnir senda flesta á Hvaleyri, en nálægir klúbbar með styttri velli velja Sveinskot. Af 1.970 kylfingum úr öðrum klúbbum léku aðeins 88 á báðum völlunum." },
+        { t: "p", texti: "Flestir gestir koma einu sinni: **81%** gesta á Hvaleyri og **70%** á Sveinskoti. Á Sveinskoti eru fastagestirnir þó fleiri, 39 gestir komu þangað fimm til níu sinnum á móti tólf á Hvaleyri." }],
+      vinstri: [
+        { t: "topplisti", titill: "Hvaleyrarvöllur: hringir kylfinga úr öðrum klúbbum", athugasemd: "Golfklúbbar eftir fjölda hringja, 1. apríl – 4. október 2026.", atridi: [
+          { heiti: "Golfklúbbur Reykjavíkur", gildi: "307" },
+          { heiti: "Golfklúbbur Kópavogs og Garðabæjar", gildi: "185" },
+          { heiti: "Golfklúbburinn Oddur", gildi: "134" },
+          { heiti: "Golfklúbbur Grindavíkur", gildi: "100" },
+          { heiti: "Golfklúbburinn Vestarr", gildi: "84" }] }],
+      haegri: [
+        { t: "topplisti", titill: "Sveinskotsvöllur: hringir kylfinga úr öðrum klúbbum", athugasemd: "Golfklúbbar eftir fjölda hringja, 1. apríl – 4. október 2026.", atridi: [
+          { heiti: "Golfklúbbur Þorlákshafnar", gildi: "226" },
+          { heiti: "Golfklúbbur Grindavíkur", gildi: "121" },
+          { heiti: "Golfklúbbur Kópavogs og Garðabæjar", gildi: "107" },
+          { heiti: "Golfklúbburinn Vestarr", gildi: "93" },
+          { heiti: "Golfklúbbur Hveragerðis", gildi: "90" }] }] },
+
     // ───────── Mótin ─────────
     { t: "hluti", afast: true, jafnt: true,
       vinstri: [
         { t: "h2", texti: "Stóru mótin taka heila daga" },
-        { t: "p", texti: "Á Hvaleyri fóru **3.944 rástímar** undir mót sem tóku rástíma frá, 6,9% allra rástíma í boði. Þeir dreifðust á aðeins **16 daga**, því stór mót loka heilum degi eða stærstum hluta hans. Föstudagar og laugardagar vega þyngst, með 56% allra mótaráshópa ársins." },
+        { t: "p", texti: "Á Hvaleyri fóru **3.944 rástímar** undir mót sem tóku rástíma frá, 6,0% allra rástíma í boði. Þeir dreifðust á aðeins **16 daga**, því stór mót loka heilum degi eða stærstum hluta hans. Föstudagar og laugardagar vega þyngst, með 56% allra mótaráshópa ársins." },
         { t: "p", texti: "Mótaraðir félagsins, svo sem Kvennamótaröðin, GH-mótaröðin, Bleiku bytturnar og mótaröð 65+, bóka venjulega rástíma og teljast því með almennu spili. Á Sveinskoti fóru aðeins 368 rástímar undir mót, á þremur dögum." }],
       haegri: [
         { t: "topplisti", snid: "hlutfall", titill: "Hlutfall ráshópa sem fór undir mót á Hvaleyri, eftir vikudegi", atridi: [
-          { heiti: "Laugardagar", gildi: "14,7", birta: "14,7%" },
-          { heiti: "Föstudagar", gildi: "12,6", birta: "12,6%" },
-          { heiti: "Sunnudagar", gildi: "5,8", birta: "5,8%" },
-          { heiti: "Þriðjudagar", gildi: "4,8", birta: "4,8%" },
-          { heiti: "Fimmtudagar", gildi: "3,9", birta: "3,9%" },
-          { heiti: "Miðvikudagar", gildi: "3,8", birta: "3,8%" },
-          { heiti: "Mánudagar", gildi: "2,6", birta: "2,6%" }] }] },
+          { heiti: "Laugardagar", gildi: "14,0", birta: "14,0%" },
+          { heiti: "Föstudagar", gildi: "11,8", birta: "11,8%" },
+          { heiti: "Sunnudagar", gildi: "5,3", birta: "5,3%" },
+          { heiti: "Þriðjudagar", gildi: "4,2", birta: "4,2%" },
+          { heiti: "Miðvikudagar", gildi: "3,5", birta: "3,5%" },
+          { heiti: "Fimmtudagar", gildi: "3,4", birta: "3,4%" },
+          { heiti: "Mánudagar", gildi: "2,2", birta: "2,2%" }] }] },
 
     // ───────── Framundan ─────────
     { t: "hluti", snid: "dokkt", yfirmerking: "Framundan",
@@ -122,7 +174,7 @@ const sida = {
           { tala: "35%", texti: "kylfinga bókuðu sig inn á síðustu stundu á mældum dögum í ágúst" }] }] },
 
     { t: "hluti", snid: "fotur", blokkir: [
-      { t: "p", texti: "Heimild: rástímaskrá og Mótaskrá GolfBox 2024–2026, greining Keilis „Keilir í tölum“, uppfærð 13. október 2026. Tölur ársins 2026 ná frá 18. maí til 4. október. Hringir í mótum sem tóku rástíma frá eru taldir eftir staðfestum skráningum og eru því neðri mörk; mót sem bókuðu venjulega rástíma eru talin með almennu spili. Talningin er önnur en í ársskýrslu 2025, svo tölurnar þar eru ekki sambærilegar við tölurnar hér." }] },
+      { t: "p", texti: "Heimild: rástímaskrá, bókunarútflutningur og Mótaskrá GolfBox 2024–2026; greiningar Keilis „Keilir í tölum“, „Vallanýting Keilis“ og „Kylfingarnir í Keili“, uppfærðar 5. desember 2026. Heildartölur ársins ná frá 18. maí til 10. nóvember á Hvaleyri og 25. nóvember á Sveinskoti. Samanburður milli ára, nýting og hlutur félaga miðast við 18. maí – 22. október, og tölur um kylfinga, forgjöf og gesti við 1. apríl – 4. október. Hringir í mótum sem tóku rástíma frá eru taldir eftir staðfestum skráningum og eru því neðri mörk; mót sem bókuðu venjulega rástíma eru talin með almennu spili. Talningin er önnur en í ársskýrslu 2025, svo tölurnar þar eru ekki sambærilegar við tölurnar hér." }] },
   ],
 };
 
