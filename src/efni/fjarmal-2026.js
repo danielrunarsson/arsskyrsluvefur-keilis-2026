@@ -183,8 +183,8 @@ const sidur = [
 
       { t: "myndir", snid: "threnna", atridi: [
         { src: M + "glompuhogg.jpg", alt: "Kylfingur slær úr glompu svo sandurinn þyrlast upp." },
-        { src: M + "ahorfendur-vid-sjoinn.jpg", alt: "Áhorfendur fylgja kylfingum eftir braut á sjávarbakkanum, séð úr lofti." },
-        { src: M + "hvaleyrin-ur-lofti.jpg", alt: "Hvaleyrin úr lofti: völlurinn á nesinu umkringdur sjó og byggð Hafnarfjarðar fyrir ofan." }] },
+        { src: M + "ahorfendur-vid-grjotgard.jpg", alt: "Áhorfendur fylgja kylfingum eftir braut við grjótgarðinn á Íslandsmótinu 2025, séð úr lofti." },
+        { src: M + "ahorfendur-kringum-flot.jpg", alt: "Loftmynd af flöt á sjávarbakkanum; áhorfendur raða sér í hring umhverfis hana á Íslandsmótinu 2025." }] },
 
       { t: "hluti", snid: "kort", jafnt: true,
         blokkir: [
@@ -234,7 +234,7 @@ const sidur = [
           { t: "h2", texti: "Tekjurnar: Hraunkot og Hvaleyrarvöllur slógu í gegn" },
           { t: "p", texti: "Heildartekjur námu 632,4 m.kr. og hækkuðu um 63 milljónir. Félagsgjöld eru sem fyrr um 40% tekna og hækkuðu um 12,5%, að mestu vegna fjölgunar á Sveinskotsvelli. Í lok október voru félagar 2.367." },
           { t: "p", texti: "Mesta stökkið var á æfingasvæðinu: tekjur Hraunkots jukust um 27%, eða um 15 milljónir, og boltasalan ein stendur fyrir um 13 milljónum af aukningunni. Fleiri gestir og hærra verð skiluðu um 31% aukningu í flatargjöldum. Íslandsmótið í golfi 2025 reyndist góð auglýsing fyrir Hvaleyrarvöll og fleiri kylfingar vildu spila völlinn í sumar." },
-          { t: "mynd", src: M + "islandsmot-ahorfendur.jpg", alt: "Fjöldi áhorfenda fylgist með kylfingi á flöt fyrir framan golfskálann á Íslandsmótinu 2025; sjórinn í baksýn.", texti: "Íslandsmótið í golfi 2025 dró fjölda áhorfenda á Hvaleyrarvöll" }],
+          { t: "mynd", src: M + "islandsmot-flot-tjorn.jpg", alt: "Kylfingar á flöt fyrir framan golfskálann á Íslandsmótinu 2025; fjöldi áhorfenda í brekkunni og tjörn í forgrunni.", texti: "Íslandsmótið í golfi 2025 dró fjölda áhorfenda á Hvaleyrarvöll" }],
         haegri: [SKOR_TEKJUR] },
 
       { t: "hluti", afast: true,
@@ -308,7 +308,7 @@ const sidur = [
           { t: "p", texti: "Vaxtaberandi skuldir eru 88,8 m.kr., en að frádregnu handbæru fé lækkuðu nettóskuldir úr 79,3 í 57,5 m.kr." }],
         haegri: [
           { t: "flogg", titill: "Eigið fé, m.kr.", atridi: [{ ar: "2025", gildi: "776,8" }, { ar: "2026", gildi: "872,9" }] }] },
-      { t: "mynd", breidd: "full", stada: "center 55%", src: M + "hvaleyrarvollur-loftmynd.jpg", alt: "Loftmynd af brautum sem liðast um mosavaxið hraun við sjóinn.", texti: "Golfvöllurinn er stærsta eign klúbbsins, bókfærður á 438,6 m.kr." },
+      { t: "mynd", breidd: "full", stada: "center 55%", src: M + "hvaleyrin-og-hofnin.jpg", alt: "Hvaleyrarvöllur úr lofti: brautirnar á nesinu, grjótgarður við sjóinn og Hafnarfjarðarhöfn og bærinn í baksýn.", texti: "Golfvöllurinn er stærsta eign klúbbsins, bókfærður á 438,6 m.kr." },
 
       { t: "hluti", blokkir: [
         { t: "tolukort", atridi: [
