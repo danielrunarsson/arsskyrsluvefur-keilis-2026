@@ -401,7 +401,8 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
       {tenglar.map((a: any) => (
         <a href={a.href}>
           <span class="b-undirsidur__heiti">{a.heiti}</span>
-          <span class="b-undirsidur__meira">Sjá nánar →</span>
+          {a.texti && <span class="b-undirsidur__texti">{a.texti}</span>}
+          <span class="b-undirsidur__meira" aria-hidden="true">Sjá nánar →</span>
         </a>
       ))}
     </div>
