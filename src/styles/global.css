@@ -1586,9 +1586,27 @@ html.hreyfing [data-vaxa].synilegt .b-sulur__sula {
 .b-undirsidur__heiti {
   font: 400 24px/1.1 var(--serif);
 }
+.b-undirsidur__texti {
+  font: 400 15px/1.45 var(--sans);
+  color: var(--daufur);
+  flex: 1;
+}
 .b-undirsidur__meira {
   font: 600 14px var(--sans);
   color: var(--gull-dokkt);
+}
+.b-undirsidur a:hover {
+  background: var(--blek);
+  color: #fff;
+}
+.b-undirsidur a:hover .b-undirsidur__texti,
+.b-undirsidur a:hover .b-undirsidur__meira {
+  color: inherit;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .b-undirsidur a {
+    transition: background-color 0.15s, color 0.15s;
+  }
 }
 .b-tenglar {
   display: flex;
@@ -2330,6 +2348,7 @@ html.hreyfing [data-vaxa].synilegt .b-sulur__sula {
   color: #fff;
 }
 .hluti--dokkt .b-p,
+.hluti--dokkt .b-listi,
 .hluti--dokkt .b-inngangur {
   color: #e8e3d8;
 }

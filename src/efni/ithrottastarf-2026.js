@@ -24,7 +24,7 @@ const sidur = [
           { t: "hopur", tala: "246", fyrra: "230", fyrraAr: "2025", eining: "iðkendur", dalkar: 16, texti: "iðkendur í íþróttastarfi Keilis, ein golfkúla á hvern",
             skyringFast: "230 árið 2025", skyringMunur: "16 fleiri í ár",
             lysing: "Iðkendur Keilis voru 246 árið 2026, 16 fleiri en árið 2025 (230). Hver iðkandi er sýndur sem golfkúla." }] },
-      { t: "mynd", breidd: "full", stada: "center 40%", src: M + "oliver-eli-bikar.jpg", alt: "Óliver Elí Björnsson í rauðri pólóskyrtu krýpur á golfvelli við hlið stórs silfurbikars.", texti: "Óliver Elí Björnsson með bikarinn eftir sigurinn á R&A Boys' Amateur Championship á Gailes Links. Mynd: The R&A" },
+      { t: "mynd", breidd: "full", stada: "center 0%", src: M + "oliver-eli-bikar.jpg", alt: "Óliver Elí Björnsson í rauðri pólóskyrtu krýpur á golfvelli við hlið stórs silfurbikars.", texti: "Óliver Elí Björnsson með bikarinn eftir sigurinn á R&A Boys' Amateur Championship á Gailes Links. Mynd: The R&A" },
 
       { t: "hluti", blokkir: [
         { t: "h2", texti: "Árið í tölum" },
@@ -43,16 +43,16 @@ const sidur = [
           { t: "h2", texti: "Í þessum kafla" },
           { t: "p", texti: "Íþróttastjóri fer fyrst yfir árið: fjölda iðkenda, samstarf við nágranna okkar, helstu viðburði, áskoranir og markmið. Þar á eftir er sagt frá Íslandsmeisturum, árangri og þátttöku á mótum, sveitakeppnum, eldri kylfingum, landsliðsfólki og Meistaramóti Keilis. Að lokum er fjallað um þjálfarateymið, forvarnir, nefndir og ráð, tilnefningar til Íþróttafólks Hafnarfjarðar og viðurkenningar Keilis." },
           { t: "undirsidur", atridi: [
-            { heiti: "Ársskýrsla íþróttastjóra", slug: "ithrottastjori" },
-            { heiti: "Íslandsmeistarar 2026", slug: "islandsmeistarar" },
-            { heiti: "Árangur á mótum", slug: "arangur" },
-            { heiti: "Þátttaka og meðalskor", slug: "thatttaka" },
-            { heiti: "Sveitakeppnir", slug: "sveitakeppnir" },
-            { heiti: "Eldri kylfingar", slug: "eldri-kylfingar" },
-            { heiti: "Landslið og háskólagolf", slug: "landslid" },
-            { heiti: "Meistaramót 2026", slug: "meistaramot" },
-            { heiti: "Þjálfarar, nefndir og ráð", slug: "nefndir-rad" },
-            { heiti: "Viðurkenningar og Íþróttafólk Hafnarfjarðar", slug: "ithrottafolk" }] }] },
+            { heiti: "Ársskýrsla íþróttastjóra", slug: "ithrottastjori", texti: "Fjöldi iðkenda, samstarf, viðburðir ársins, það sem þarf að bæta og markmiðin fyrir 2027." },
+            { heiti: "Íslandsmeistarar 2026", slug: "islandsmeistarar", texti: "Sex Íslandsmeistaratitlar í einstaklingskeppni og báðir flokkar í holukeppni." },
+            { heiti: "Árangur á mótum", slug: "arangur", texti: "26 sigrar og 73 verðlaunasæti á skráðum mótum, eitt spjald á hvern kylfing." },
+            { heiti: "Þátttaka og meðalskor", slug: "thatttaka", texti: "86 keppendur á mótaröðum GSÍ og meðalskor þriggja bestu í hverjum flokki." },
+            { heiti: "Sveitakeppnir", slug: "sveitakeppnir", texti: "Íslandsmót golfklúbba í öllum aldursflokkum, frá 12 ára og yngri upp í 75+." },
+            { heiti: "Eldri kylfingar", slug: "eldri-kylfingar", texti: "25 Keilisfélagar á öldungamótaröð LEK, 20 verðlaunasæti og 8 sigrar." },
+            { heiti: "Landslið og háskólagolf", slug: "landslid", texti: "Fimm Keilisfélagar í landsliðshópi GSÍ og tveir á leið í háskólagolf vestanhafs." },
+            { heiti: "Meistaramót 2026", slug: "meistaramot", texti: "347 keppendur í 26 flokkum og nýir klúbbmeistarar." },
+            { heiti: "Þjálfarar, nefndir og ráð", slug: "nefndir-rad", texti: "Þjálfarateymið, forvarnir, íþróttanefnd og foreldraráð." },
+            { heiti: "Viðurkenningar og Íþróttafólk Hafnarfjarðar", slug: "ithrottafolk", texti: "Tilnefningar til Íþróttafólks Hafnarfjarðar og viðurkenningar Keilis 2026." }] }] },
 
       fotur(),
     ]
@@ -115,7 +115,7 @@ const sidur = [
           { t: "p", texti: "Stærsta afrek ársins var sigur **Ólivers Elís Björnssonar** á R&A Boys' Amateur Championship á Gailes Links. Hann varð fyrstur Íslendinga til að vinna mótið og var viku síðar valinn í lið meginlands Evrópu í Jacques Léglise Trophy (nánar á síðunni um Íþróttafólk Hafnarfjarðar). Alls vann Keilisfólk 26 sigra á skráðum mótum og náði 73 verðlaunasætum; árið 2025 voru verðlaunasætin 59." },
           { t: "p", texti: "Á unglingamótaröðinni náði Keilisfólk 18 verðlaunasætum, þar af sex sigrum. Á fyrsta mótinu, í Þorlákshöfn, komust 14 Keilisleikmenn í gegnum niðurskurð, flestir allra klúbba, og Keilir fékk flest verðlaunasæti. Á öðru mótinu, í Mosfellsbæ, komust 17 Keilisleikmenn í gegnum niðurskurð, flestir allra klúbba. Á Icewear-bikarnum hjá GKG komust 14 Keilisleikmenn í gegnum niðurskurð og Keilisfólk náði þremur verðlaunasætum, þar á meðal sigri Elvu Maríu Jónsdóttur. Á Akureyri í júlí vann Kristín María Valsdóttir sinn fyrsta sigur á mótaröðinni." },
           { t: "p", texti: "Hápunkturinn var Íslandsmót unglinga í höggleik á Hvaleyrarvelli í ágúst. Þar komust allir 18 keppendur Keilis í gegnum niðurskurð, flestir allra klúbba, og Keilisfólk náði fjórum verðlaunasætum og tveimur Íslandsmeistaratitlum, fleiri titlum en nokkur annar klúbbur. Á lokamótinu, N1-mótinu hjá GR í september, náði Keilisfólk aftur fjórum verðlaunasætum, þeim næstflestu á eftir GKG." },
-          { t: "mynd", src: M + "mottaka-oliver-eli.jpg", alt: "Maður í jakkafötum afhendir Óliver Elí blómvönd í golfskálanum; á skjá í bakgrunni er mynd af golfvelli.", texti: "Móttaka fyrir Óliver Elí í golfskála Keilis 18. ágúst. Húsið var fullt. Mynd: keilir.is" }] },
+          { t: "mynd", stada: "center 20%", src: M + "mottaka-oliver-eli.jpg", alt: "Maður í jakkafötum afhendir Óliver Elí blómvönd í golfskálanum; á skjá í bakgrunni er mynd af golfvelli.", texti: "Móttaka fyrir Óliver Elí í golfskála Keilis 18. ágúst. Húsið var fullt. Mynd: keilir.is" }] },
 
       { t: "mynd", breidd: "full", stada: "center 45%", src: M + "aefingaferd-spann.jpg", alt: "Um fjörutíu iðkendur Keilis í dökkum fötum stilla sér upp á golfvelli á Spáni, með pálmatré og hótel í baksýn.", texti: "Iðkendur Keilis í æfingaferðinni á Spáni í vor. Mynd: keilir.is" },
 
@@ -140,13 +140,13 @@ const sidur = [
 
       { t: "hluti", snid: "dokkt", yfirmerking: "Áskoranir",
         blokkir: [
-          { t: "h2", texti: "Hreinskilin um áskoranirnar" },
-          { t: "p", texti: "Áskoranirnar eru líka nokkrar og við viljum vera hreinskilin um þær:" },
+          { t: "h2", texti: "Það sem við þurfum að bæta" },
+          { t: "p", texti: "Árið gekk vel, en nokkur atriði þurfa að batna á næstu árum:" },
           { t: "listi", atridi: [
             "**Stúlkur í lægra hlutfalli.** Fjölgun stúlkna hefur ekki haldið í við fjölgun drengja. Stúlkur eru 49 af 213 iðkendum í barna- og unglingastarfi, eða 23%, og konum og stúlkum á mótaröðum GSÍ fækkaði úr 21 í 20 milli ára. Við þurfum sérstakt átak til að fá fleiri stúlkur í golfið og halda þeim.",
             "**Brottfall unglinga.** Alls hættu 17,2% iðkenda á aldrinum 13–16 ára milli ára. Markmið okkar er að lækka það í 10%.",
             "**Vöxturinn reynir á aðstöðu og þjálfara.** Iðkendum hefur fjölgað um 55% frá 2021 og á almennum æfingum eru allt að 12 iðkendur á hvern þjálfara. Aðstaðan í Hraunkoti og þjálfarateymið þurfa að vaxa með.",
-            "**Kostnaður fjölskyldna.** Keppnis- og landsliðsferðir erlendis eru dýrar fyrir fjölskyldur og kosta fjarvistir frá skóla."] }] },
+            "**Kostnaður fjölskyldna.** Keppnis- og landsliðsferðir erlendis eru dýrar fyrir fjölskyldur, og börnin missa úr skóla á meðan."] }] },
 
       { t: "hluti", afast: true, jafnt: true,
         blokkir: [
@@ -247,80 +247,106 @@ const sidur = [
       { t: "hluti", blokkir: [
         { t: "h2", texti: "Öll verðlaunasæti Keilisfólks 2026" },
         { t: "p", texti: "Sætin eru tekin úr GolfBox og, þar sem þau finnast ekki þar, úr fréttum. Þegar keppt er bæði í aldursflokki og sameinuðum flokki (t.d. 15–18 ára) er aðeins aldursflokkurinn talinn, og Meistaramót Keilis telst ekki með enda hefur það sinn eigin kafla." },
-        { t: "tafla", snid: "texti", titill: "Verðlaunasæti Keilisfólks 2026", dalkar: ["Nafn", "Dagsetning", "Mót", "Keppnisstaður", "Flokkur", "Sæti"], radir: [
-          ["Óliver Elí Björnsson", "Lok mars", "Global Junior Golf, fyrra mót", "PGA Aroeira, Portúgal", "Piltar", "2"],
-          ["Axel Bóasson", "15. maí", "Reykjanesmót GS & GSG (GSÍ)", "Golfklúbbur Suðurnesja", "Karlar", "2"],
-          ["Elva María Jónsdóttir", "23. maí", "Unglingamótaröðin, mót 1", "Þorlákshöfn", "Stúlkur 15–16", "2"],
-          ["Máni Freyr Vigfússon", "23. maí", "Unglingamótaröðin, mót 1", "Þorlákshöfn", "Piltar 15–16", "T2"],
-          ["Halldór Jóhannsson", "23. maí", "Unglingamótaröðin, mót 1", "Þorlákshöfn", "Piltar 15–16", "T2"],
-          ["Óliver Elí Björnsson", "23. maí", "Unglingamótaröðin, mót 1", "Þorlákshöfn", "Piltar 17–18", "2"],
-          ["Þórdís Geirsdóttir", "25. maí", "LEK 1 – Opna Icewear", "Þorlákshöfn", "Besta skor, konur bláir teigar", "2"],
-          ["Sigurður Aðalsteinsson", "25. maí", "LEK 1 – Opna Icewear", "Þorlákshöfn", "Besta skor, karlar bláir teigar", "2"],
-          ["Halldór Ásgrímur Ingólfsson", "25. maí", "LEK 1 – Opna Icewear", "Þorlákshöfn", "Besta skor, gulir teigar", "2"],
-          ["Sólveig Arnardóttir", "Lok maí", "Golf 14, mót 1", "Nesvöllur", "Stúlkur 13–14", "3"],
-          ["Elva María Jónsdóttir", "30. maí", "Unglingamótaröðin, mót 2", "Mosfellsbær", "Stúlkur 15–16", "1"],
-          ["Máni Freyr Vigfússon", "30. maí", "Unglingamótaröðin, mót 2", "Mosfellsbær", "Piltar 15–16", "3"],
-          ["Þórdís Geirsdóttir", "31. maí", "LEK 2 – Blue Lagoon Open", "Húsatóftavöllur, Grindavík", "Besta skor, konur 50+", "1"],
-          ["Ragnheiður Sigurðardóttir", "31. maí", "LEK 2 – Blue Lagoon Open", "Húsatóftavöllur, Grindavík", "Besta skor, konur 50+", "2"],
-          ["Kristján V. Kristjánsson", "31. maí", "LEK 2 – Blue Lagoon Open", "Húsatóftavöllur, Grindavík", "Besta skor, karlar 65+", "T3"],
-          ["Elva María Jónsdóttir", "4. júní", "Unglingamótaröðin, mót 3 – Icewear bikarinn", "GKG", "Stúlkur 15–16", "1"],
-          ["Halldór Jóhannsson", "4. júní", "Unglingamótaröðin, mót 3 – Icewear bikarinn", "GKG", "Piltar 15–16", "3"],
-          ["Óliver Elí Björnsson", "4. júní", "Unglingamótaröðin, mót 3 – Icewear bikarinn", "GKG", "Piltar 17–18", "3"],
-          ["Jón Ómar Sveinsson", "5. júní", "Golf 14, mót 2 – Icewear, Leirdalur", "GKG", "Drengir 14 ára og yngri", "1"],
-          ["Óttar Elí Friðbjörnsson", "5. júní", "Golf 14, mót 2 – Icewear, Mýrin", "GKG", "Drengir 10 ára og yngri", "1"],
-          ["Viktóría Mörk Theodórsdóttir", "5. júní", "Golf 14, mót 2 – Icewear, Mýrin", "GKG", "Stúlkur 14 ára og yngri", "3"],
-          ["Halldór Ásgrímur Ingólfsson", "7. júní", "LEK 3 – Opna Kaffitár", "Kirkjubólsvöllur, Sandgerði", "Besta skor, karlar 55+", "T1"],
-          ["Tryggvi Þór Tryggvason", "7. júní", "LEK 3 – Opna Kaffitár", "Kirkjubólsvöllur, Sandgerði", "Besta skor, karlar 75+", "T2"],
-          ["Þórdís Geirsdóttir", "7. júní", "LEK 3 – Opna Kaffitár", "Kirkjubólsvöllur, Sandgerði", "Besta skor, konur 50+ bláir teigar", "T3"],
-          ["Anna Snædís Sigmarsdóttir", "14. júní", "LEK 4 – Opna Icewear", "Strandarvöllur, Hellu", "Besta skor, rauðir teigar", "1"],
-          ["Anna Snædís Sigmarsdóttir", "14. júní", "LEK 4 – Opna Icewear", "Strandarvöllur, Hellu", "Besta skor, konur 65+", "1"],
-          ["Gráa liðið", "18.–20. júní", "Íslandsmót golfklúbba 12 ára og yngri", "Sveinskot o.fl.", "Sveitakeppni, sín deild", "2"],
-          ["Bláa liðið", "18.–20. júní", "Íslandsmót golfklúbba 12 ára og yngri", "Sveinskot o.fl.", "Sveitakeppni, sín deild", "3"],
-          ["Guðrún Brá Björgvinsdóttir", "19.–21. júní", "Íslandsmótið í holukeppni", "Urriðavöllur", "Meistaraflokkur kvenna", "1"],
-          ["Birgir Björn Magnússon", "19.–21. júní", "Íslandsmótið í holukeppni", "Hólmsvöllur, Leiru", "Meistaraflokkur karla", "1"],
-          ["Drengjasveit Keilis A", "24.–26. júní", "Íslandsmót golfklúbba 16 ára og yngri", "Akranes", "Drengir 15–16", "3"],
-          ["Stúlknasveit Keilis A", "24.–26. júní", "Íslandsmót golfklúbba 18 ára og yngri", "Akranes", "Stúlkur 18 ára og yngri", "2"],
-          ["Óttar Elí Friðbjörnsson", "14. júlí", "Golf 14 – Sveinskotsmótið", "Sveinskotsvöllur", "Drengir 9–10 ára", "2"],
-          ["Elísa Lind Egilsdóttir", "14. júlí", "Golf 14 – Sveinskotsmótið", "Sveinskotsvöllur", "Stúlkur 9–10 ára", "3"],
-          ["Þórdís Geirsdóttir", "16.–18. júlí", "Íslandsmót 50 ára og eldri", "Kiðjaberg", "Konur 50+", "1"],
-          ["Ragnheiður Sigurðardóttir", "16.–18. júlí", "Íslandsmót 50 ára og eldri", "Kiðjaberg", "Konur 50+", "2"],
-          ["Kristján V. Kristjánsson", "16.–18. júlí", "Íslandsmót 50 ára og eldri", "Kiðjaberg", "Karlar 65+", "2"],
-          ["Axel Bóasson", "17.–19. júlí", "Hvaleyrarbikarinn (GSÍ)", "Hvaleyrarvöllur", "Karlaflokkur", "1"],
-          ["Guðrún Brá Björgvinsdóttir", "17.–19. júlí", "Hvaleyrarbikarinn (GSÍ)", "Hvaleyrarvöllur", "Kvennaflokkur", "1"],
-          ["Kristín María Valsdóttir", "17. júlí", "Unglingamótaröðin, mót 4", "Akureyri", "Stúlkur 15–16", "1"],
-          ["Daníel Ísak Steinarsson", "23.–25. júlí", "Lexus bikarinn (GSÍ)", "GKG", "Karlaflokkur", "1"],
-          ["Guðrún Birna Snæþórsdóttir", "23.–25. júlí", "Lexus bikarinn (GSÍ)", "GKG", "Kvennaflokkur", "T3"],
-          ["Þórdís Geirsdóttir", "26. júlí", "LEK 5 – Opna Ping", "Hlíðavöllur, Mosfellsbæ", "Besta skor, konur bláir teigar", "1"],
-          ["Tryggvi Þór Tryggvason", "26. júlí", "LEK 5 – Opna Ping", "Hlíðavöllur, Mosfellsbæ", "Besta skor, karlar 75+", "1"],
-          ["Anna Snædís Sigmarsdóttir", "26. júlí", "LEK 5 – Opna Ping", "Hlíðavöllur, Mosfellsbæ", "Besta skor, rauðir teigar", "2"],
-          ["Tryggvi Þór Tryggvason", "26. júlí", "LEK 5 – Opna Ping", "Hlíðavöllur, Mosfellsbæ", "Punktakeppni", "T2"],
-          ["Anna Snædís Sigmarsdóttir", "26. júlí", "LEK 5 – Opna Ping", "Hlíðavöllur, Mosfellsbæ", "Besta skor, konur 65+", "3"],
-          ["Axel Þórir Alfreðsson", "4. ágúst", "LEK 6 – Opna Domino's", "Kiðjaberg", "Besta skor, karlar bláir teigar", "1"],
-          ["Tryggvi Þór Tryggvason", "4. ágúst", "LEK 6 – Opna Domino's", "Kiðjaberg", "Besta skor, karlar 75+", "T1"],
-          ["Þórdís Geirsdóttir", "4. ágúst", "LEK 6 – Opna Domino's", "Kiðjaberg", "Besta skor, konur bláir teigar", "2"],
-          ["Ragnheiður Sigurðardóttir", "4. ágúst", "LEK 6 – Opna Domino's", "Kiðjaberg", "Besta skor, konur bláir teigar", "T3"],
-          ["Guðrún Brá Björgvinsdóttir", "6.–9. ágúst", "Íslandsmótið í golfi", "Korpúlfsstaðavöllur", "Konur", "1"],
-          ["Kvennasveit Keilis", "10.–11. ágúst", "Íslandsmót golfklúbba 65+", "Húsatóftavöllur, Grindavík", "Konur 65+", "2"],
-          ["Karlasveit Keilis 65+", "10.–11. ágúst", "Sveitakeppni LEK 65+", "Öndverðarnesvöllur", "Karlar 65+", "2"],
-          ["Karlasveit Keilis 75+", "10.–11. ágúst", "Sveitakeppni LEK 75+", "Þorláksvöllur, Þorlákshöfn", "Karlar 75+", "3"],
-          ["Óliver Elí Björnsson", "Ágúst", "R&A Boys' Amateur Championship", "Gailes Links, Skotlandi", "Piltar", "1"],
-          ["Karlasveit Keilis", "13.–15. ágúst", "Íslandsmót golfklúbba, 1. deild", "Strandarvöllur, Hellu", "Karlar", "3"],
-          ["Karlasveit Keilis 50+", "20.–22. ágúst", "Íslandsmót golfklúbba 50+, 2. deild", "Kirkjubólsvöllur, Sandgerði", "Karlar 50+", "1"],
-          ["Kvennasveit Keilis 50+", "20.–22. ágúst", "Íslandsmót golfklúbba 50+, 1. deild", "Hólmsvöllur, Leiru", "Konur 50+", "3"],
-          ["Halldór Jóhannsson", "20.–22. ágúst", "Íslandsmót unglinga í höggleik 15–18 ára", "Hvaleyrarvöllur", "Piltar 15–16", "1"],
-          ["Máni Freyr Vigfússon", "20.–22. ágúst", "Íslandsmót unglinga í höggleik 15–18 ára", "Hvaleyrarvöllur", "Piltar 15–16", "3"],
-          ["Elva María Jónsdóttir", "20.–22. ágúst", "Íslandsmót unglinga í höggleik 15–18 ára", "Hvaleyrarvöllur", "Stúlkur 15–16", "1"],
-          ["Sigurást Júlía Arnarsdóttir", "20.–22. ágúst", "Íslandsmót unglinga í höggleik 15–18 ára", "Hvaleyrarvöllur", "Stúlkur 17–18", "T2"],
-          ["Jón Ómar Sveinsson", "20.–22. ágúst", "Íslandsmót unglinga í höggleik 14 ára og yngri", "Þorláksvöllur", "Drengir 13–14", "2"],
-          ["Elva María Jónsdóttir", "5. sept.", "N1 Unglingamótið, mót 7", "GR", "Stúlkur 15–16", "1"],
-          ["Kristín María Valsdóttir", "5. sept.", "N1 Unglingamótið, mót 7", "GR", "Stúlkur 15–16", "3"],
-          ["Halldór Jóhannsson", "5. sept.", "N1 Unglingamótið, mót 7", "GR", "Piltar 15–16", "3"],
-          ["Óliver Elí Björnsson", "5. sept.", "N1 Unglingamótið, mót 7", "GR", "Piltar 17–18", "3"],
-          ["Jón Ómar Sveinsson", "5.–6. sept.", "Golf 14 – 66°Norður mótið, lokamót", "Urriðavöllur (GO)", "Drengir 14 ára og yngri", "2"],
-          ["Þórunn Emma McGinley", "5.–6. sept.", "Golf 14 – 66°Norður mótið, lokamót", "Ljúflingur (GO)", "Stúlkur 12 ára og yngri", "3"],
-          ["Elva María Jónsdóttir", "Lok tímabils", "Stigalisti unglingamótaraðar", "–", "Stúlkur 15–16", "1 (stigameistari)"],
-          ["Halldór Jóhannsson", "Lok tímabils", "Stigalisti unglingamótaraðar", "–", "Piltar 15–16", "2"],
-          ["Guðrún Brá Björgvinsdóttir", "Lok tímabils", "Stigalisti GSÍ-mótaraðarinnar", "–", "Konur", "2"]] },
+        { t: "sveitir", snid: "thett", samantekt: false, atridi: [
+          { flokkur: "Mótaröð þeirra bestu og Íslandsmót", keppni: "Guðrún Brá Björgvinsdóttir", stadur: "3 sigrar · 4 verðlaunasæti", sveitir: [
+            { heiti: "Íslandsmótið í holukeppni", saeti: 1, merki: "Meistaraflokkur kvenna", texti: "19.–21. júní · Urriðavöllur" },
+            { heiti: "Hvaleyrarbikarinn (GSÍ)", saeti: 1, merki: "Kvennaflokkur", texti: "17.–19. júlí · Hvaleyrarvöllur" },
+            { heiti: "Íslandsmótið í golfi", saeti: 1, merki: "Konur", texti: "6.–9. ágúst · Korpúlfsstaðavöllur" },
+            { heiti: "Stigalisti GSÍ-mótaraðarinnar", saeti: 2, merki: "Konur", texti: "Lok tímabils" }] },
+          { flokkur: "Mótaröð þeirra bestu og Íslandsmót", keppni: "Axel Bóasson", stadur: "1 sigur · 2 verðlaunasæti", sveitir: [
+            { heiti: "Reykjanesmót GS & GSG (GSÍ)", saeti: 2, merki: "Karlar", texti: "15. maí · Golfklúbbur Suðurnesja" },
+            { heiti: "Hvaleyrarbikarinn (GSÍ)", saeti: 1, merki: "Karlaflokkur", texti: "17.–19. júlí · Hvaleyrarvöllur" }] },
+          { flokkur: "Mótaröð þeirra bestu og Íslandsmót", keppni: "Birgir Björn Magnússon", stadur: "1 sigur · 1 verðlaunasæti", sveitir: [
+            { heiti: "Íslandsmótið í holukeppni", saeti: 1, merki: "Meistaraflokkur karla", texti: "19.–21. júní · Hólmsvöllur, Leiru" }] },
+          { flokkur: "Mótaröð þeirra bestu og Íslandsmót", keppni: "Daníel Ísak Steinarsson", stadur: "1 sigur · 1 verðlaunasæti", sveitir: [
+            { heiti: "Lexus bikarinn (GSÍ)", saeti: 1, merki: "Karlaflokkur", texti: "23.–25. júlí · GKG" }] },
+          { flokkur: "Mótaröð þeirra bestu og Íslandsmót", keppni: "Guðrún Birna Snæþórsdóttir", stadur: "1 verðlaunasæti", sveitir: [
+            { heiti: "Lexus bikarinn (GSÍ)", saeti: 3, merki: "Kvennaflokkur · jafnt", texti: "23.–25. júlí · GKG" }] },
+          { flokkur: "Börn og unglingar", keppni: "Elva María Jónsdóttir", stadur: "5 sigrar · 6 verðlaunasæti", sveitir: [
+            { heiti: "Unglingamótaröðin, mót 1", saeti: 2, merki: "Stúlkur 15–16", texti: "23. maí · Þorlákshöfn" },
+            { heiti: "Unglingamótaröðin, mót 2", saeti: 1, merki: "Stúlkur 15–16", texti: "30. maí · Mosfellsbær" },
+            { heiti: "Unglingamótaröðin, mót 3 – Icewear bikarinn", saeti: 1, merki: "Stúlkur 15–16", texti: "4. júní · GKG" },
+            { heiti: "Íslandsmót unglinga í höggleik 15–18 ára", saeti: 1, merki: "Stúlkur 15–16", texti: "20.–22. ágúst · Hvaleyrarvöllur" },
+            { heiti: "N1 Unglingamótið, mót 7", saeti: 1, merki: "Stúlkur 15–16", texti: "5. sept. · GR" },
+            { heiti: "Stigalisti unglingamótaraðar", saeti: 1, merki: "Stúlkur 15–16 · stigameistari", texti: "Lok tímabils" }] },
+          { flokkur: "Börn og unglingar", keppni: "Halldór Jóhannsson", stadur: "1 sigur · 5 verðlaunasæti", sveitir: [
+            { heiti: "Unglingamótaröðin, mót 1", saeti: 2, merki: "Piltar 15–16 · jafnt", texti: "23. maí · Þorlákshöfn" },
+            { heiti: "Unglingamótaröðin, mót 3 – Icewear bikarinn", saeti: 3, merki: "Piltar 15–16", texti: "4. júní · GKG" },
+            { heiti: "Íslandsmót unglinga í höggleik 15–18 ára", saeti: 1, merki: "Piltar 15–16", texti: "20.–22. ágúst · Hvaleyrarvöllur" },
+            { heiti: "N1 Unglingamótið, mót 7", saeti: 3, merki: "Piltar 15–16", texti: "5. sept. · GR" },
+            { heiti: "Stigalisti unglingamótaraðar", saeti: 2, merki: "Piltar 15–16", texti: "Lok tímabils" }] },
+          { flokkur: "Börn og unglingar", keppni: "Óliver Elí Björnsson", stadur: "1 sigur · 5 verðlaunasæti", sveitir: [
+            { heiti: "Global Junior Golf, fyrra mót", saeti: 2, merki: "Piltar", texti: "Lok mars · PGA Aroeira, Portúgal" },
+            { heiti: "Unglingamótaröðin, mót 1", saeti: 2, merki: "Piltar 17–18", texti: "23. maí · Þorlákshöfn" },
+            { heiti: "Unglingamótaröðin, mót 3 – Icewear bikarinn", saeti: 3, merki: "Piltar 17–18", texti: "4. júní · GKG" },
+            { heiti: "R&A Boys' Amateur Championship", saeti: 1, merki: "Piltar", texti: "Ágúst · Gailes Links, Skotlandi" },
+            { heiti: "N1 Unglingamótið, mót 7", saeti: 3, merki: "Piltar 17–18", texti: "5. sept. · GR" }] },
+          { flokkur: "Börn og unglingar", keppni: "Jón Ómar Sveinsson", stadur: "1 sigur · 3 verðlaunasæti", sveitir: [
+            { heiti: "Golf 14, mót 2 – Icewear, Leirdalur", saeti: 1, merki: "Drengir 14 ára og yngri", texti: "5. júní · GKG" },
+            { heiti: "Íslandsmót unglinga í höggleik 14 ára og yngri", saeti: 2, merki: "Drengir 13–14", texti: "20.–22. ágúst · Þorláksvöllur" },
+            { heiti: "Golf 14 – 66°Norður mótið, lokamót", saeti: 2, merki: "Drengir 14 ára og yngri", texti: "5.–6. sept. · Urriðavöllur (GO)" }] },
+          { flokkur: "Börn og unglingar", keppni: "Kristín María Valsdóttir", stadur: "1 sigur · 2 verðlaunasæti", sveitir: [
+            { heiti: "Unglingamótaröðin, mót 4", saeti: 1, merki: "Stúlkur 15–16", texti: "17. júlí · Akureyri" },
+            { heiti: "N1 Unglingamótið, mót 7", saeti: 3, merki: "Stúlkur 15–16", texti: "5. sept. · GR" }] },
+          { flokkur: "Börn og unglingar", keppni: "Óttar Elí Friðbjörnsson", stadur: "1 sigur · 2 verðlaunasæti", sveitir: [
+            { heiti: "Golf 14, mót 2 – Icewear, Mýrin", saeti: 1, merki: "Drengir 10 ára og yngri", texti: "5. júní · GKG" },
+            { heiti: "Golf 14 – Sveinskotsmótið", saeti: 2, merki: "Drengir 9–10 ára", texti: "14. júlí · Sveinskotsvöllur" }] },
+          { flokkur: "Börn og unglingar", keppni: "Máni Freyr Vigfússon", stadur: "3 verðlaunasæti", sveitir: [
+            { heiti: "Unglingamótaröðin, mót 1", saeti: 2, merki: "Piltar 15–16 · jafnt", texti: "23. maí · Þorlákshöfn" },
+            { heiti: "Unglingamótaröðin, mót 2", saeti: 3, merki: "Piltar 15–16", texti: "30. maí · Mosfellsbær" },
+            { heiti: "Íslandsmót unglinga í höggleik 15–18 ára", saeti: 3, merki: "Piltar 15–16", texti: "20.–22. ágúst · Hvaleyrarvöllur" }] },
+          { flokkur: "Börn og unglingar", keppni: "Elísa Lind Egilsdóttir", stadur: "1 verðlaunasæti", sveitir: [
+            { heiti: "Golf 14 – Sveinskotsmótið", saeti: 3, merki: "Stúlkur 9–10 ára", texti: "14. júlí · Sveinskotsvöllur" }] },
+          { flokkur: "Börn og unglingar", keppni: "Sigurást Júlía Arnarsdóttir", stadur: "1 verðlaunasæti", sveitir: [
+            { heiti: "Íslandsmót unglinga í höggleik 15–18 ára", saeti: 2, merki: "Stúlkur 17–18 · jafnt", texti: "20.–22. ágúst · Hvaleyrarvöllur" }] },
+          { flokkur: "Börn og unglingar", keppni: "Sólveig Arnardóttir", stadur: "1 verðlaunasæti", sveitir: [
+            { heiti: "Golf 14, mót 1", saeti: 3, merki: "Stúlkur 13–14", texti: "Lok maí · Nesvöllur" }] },
+          { flokkur: "Börn og unglingar", keppni: "Viktóría Mörk Theodórsdóttir", stadur: "1 verðlaunasæti", sveitir: [
+            { heiti: "Golf 14, mót 2 – Icewear, Mýrin", saeti: 3, merki: "Stúlkur 14 ára og yngri", texti: "5. júní · GKG" }] },
+          { flokkur: "Börn og unglingar", keppni: "Þórunn Emma McGinley", stadur: "1 verðlaunasæti", sveitir: [
+            { heiti: "Golf 14 – 66°Norður mótið, lokamót", saeti: 3, merki: "Stúlkur 12 ára og yngri", texti: "5.–6. sept. · Ljúflingur (GO)" }] },
+          { flokkur: "Eldri kylfingar", keppni: "Þórdís Geirsdóttir", stadur: "3 sigrar · 6 verðlaunasæti", sveitir: [
+            { heiti: "LEK 1 – Opna Icewear", saeti: 2, merki: "Besta skor, konur bláir teigar", texti: "25. maí · Þorlákshöfn" },
+            { heiti: "LEK 2 – Blue Lagoon Open", saeti: 1, merki: "Besta skor, konur 50+", texti: "31. maí · Húsatóftavöllur, Grindavík" },
+            { heiti: "LEK 3 – Opna Kaffitár", saeti: 3, merki: "Besta skor, konur 50+ bláir teigar · jafnt", texti: "7. júní · Kirkjubólsvöllur, Sandgerði" },
+            { heiti: "Íslandsmót 50 ára og eldri", saeti: 1, merki: "Konur 50+", texti: "16.–18. júlí · Kiðjaberg" },
+            { heiti: "LEK 5 – Opna Ping", saeti: 1, merki: "Besta skor, konur bláir teigar", texti: "26. júlí · Hlíðavöllur, Mosfellsbæ" },
+            { heiti: "LEK 6 – Opna Domino's", saeti: 2, merki: "Besta skor, konur bláir teigar", texti: "4. ágúst · Kiðjaberg" }] },
+          { flokkur: "Eldri kylfingar", keppni: "Anna Snædís Sigmarsdóttir", stadur: "2 sigrar · 4 verðlaunasæti", sveitir: [
+            { heiti: "LEK 4 – Opna Icewear", saeti: 1, merki: "Besta skor, rauðir teigar", texti: "14. júní · Strandarvöllur, Hellu" },
+            { heiti: "LEK 4 – Opna Icewear", saeti: 1, merki: "Besta skor, konur 65+", texti: "14. júní · Strandarvöllur, Hellu" },
+            { heiti: "LEK 5 – Opna Ping", saeti: 2, merki: "Besta skor, rauðir teigar", texti: "26. júlí · Hlíðavöllur, Mosfellsbæ" },
+            { heiti: "LEK 5 – Opna Ping", saeti: 3, merki: "Besta skor, konur 65+", texti: "26. júlí · Hlíðavöllur, Mosfellsbæ" }] },
+          { flokkur: "Eldri kylfingar", keppni: "Tryggvi Þór Tryggvason", stadur: "2 sigrar · 4 verðlaunasæti", sveitir: [
+            { heiti: "LEK 3 – Opna Kaffitár", saeti: 2, merki: "Besta skor, karlar 75+ · jafnt", texti: "7. júní · Kirkjubólsvöllur, Sandgerði" },
+            { heiti: "LEK 5 – Opna Ping", saeti: 1, merki: "Besta skor, karlar 75+", texti: "26. júlí · Hlíðavöllur, Mosfellsbæ" },
+            { heiti: "LEK 5 – Opna Ping", saeti: 2, merki: "Punktakeppni · jafnt", texti: "26. júlí · Hlíðavöllur, Mosfellsbæ" },
+            { heiti: "LEK 6 – Opna Domino's", saeti: 1, merki: "Besta skor, karlar 75+ · jafnt", texti: "4. ágúst · Kiðjaberg" }] },
+          { flokkur: "Eldri kylfingar", keppni: "Halldór Ásgrímur Ingólfsson", stadur: "1 sigur · 2 verðlaunasæti", sveitir: [
+            { heiti: "LEK 1 – Opna Icewear", saeti: 2, merki: "Besta skor, gulir teigar", texti: "25. maí · Þorlákshöfn" },
+            { heiti: "LEK 3 – Opna Kaffitár", saeti: 1, merki: "Besta skor, karlar 55+ · jafnt", texti: "7. júní · Kirkjubólsvöllur, Sandgerði" }] },
+          { flokkur: "Eldri kylfingar", keppni: "Axel Þórir Alfreðsson", stadur: "1 sigur · 1 verðlaunasæti", sveitir: [
+            { heiti: "LEK 6 – Opna Domino's", saeti: 1, merki: "Besta skor, karlar bláir teigar", texti: "4. ágúst · Kiðjaberg" }] },
+          { flokkur: "Eldri kylfingar", keppni: "Ragnheiður Sigurðardóttir", stadur: "3 verðlaunasæti", sveitir: [
+            { heiti: "LEK 2 – Blue Lagoon Open", saeti: 2, merki: "Besta skor, konur 50+", texti: "31. maí · Húsatóftavöllur, Grindavík" },
+            { heiti: "Íslandsmót 50 ára og eldri", saeti: 2, merki: "Konur 50+", texti: "16.–18. júlí · Kiðjaberg" },
+            { heiti: "LEK 6 – Opna Domino's", saeti: 3, merki: "Besta skor, konur bláir teigar · jafnt", texti: "4. ágúst · Kiðjaberg" }] },
+          { flokkur: "Eldri kylfingar", keppni: "Kristján V. Kristjánsson", stadur: "2 verðlaunasæti", sveitir: [
+            { heiti: "LEK 2 – Blue Lagoon Open", saeti: 3, merki: "Besta skor, karlar 65+ · jafnt", texti: "31. maí · Húsatóftavöllur, Grindavík" },
+            { heiti: "Íslandsmót 50 ára og eldri", saeti: 2, merki: "Karlar 65+", texti: "16.–18. júlí · Kiðjaberg" }] },
+          { flokkur: "Eldri kylfingar", keppni: "Sigurður Aðalsteinsson", stadur: "1 verðlaunasæti", sveitir: [
+            { heiti: "LEK 1 – Opna Icewear", saeti: 2, merki: "Besta skor, karlar bláir teigar", texti: "25. maí · Þorlákshöfn" }] },
+          { flokkur: "Sveitakeppnir", keppni: "Verðlaun sveita", stadur: "1 sigur · 10 verðlaunasæti", sveitir: [
+            { heiti: "Gráa liðið", saeti: 2, merki: "Íslandsmót golfklúbba 12 ára og yngri", texti: "18.–20. júní · Sveinskot o.fl." },
+            { heiti: "Bláa liðið", saeti: 3, merki: "Íslandsmót golfklúbba 12 ára og yngri", texti: "18.–20. júní · Sveinskot o.fl." },
+            { heiti: "Drengjasveit Keilis A", saeti: 3, merki: "Íslandsmót golfklúbba 16 ára og yngri", texti: "24.–26. júní · Akranes" },
+            { heiti: "Stúlknasveit Keilis A", saeti: 2, merki: "Íslandsmót golfklúbba 18 ára og yngri", texti: "24.–26. júní · Akranes" },
+            { heiti: "Kvennasveit Keilis", saeti: 2, merki: "Íslandsmót golfklúbba 65+", texti: "10.–11. ágúst · Húsatóftavöllur, Grindavík" },
+            { heiti: "Karlasveit Keilis 65+", saeti: 2, merki: "Sveitakeppni LEK 65+", texti: "10.–11. ágúst · Öndverðarnesvöllur" },
+            { heiti: "Karlasveit Keilis 75+", saeti: 3, merki: "Sveitakeppni LEK 75+", texti: "10.–11. ágúst · Þorláksvöllur, Þorlákshöfn" },
+            { heiti: "Karlasveit Keilis", saeti: 3, merki: "Íslandsmót golfklúbba, 1. deild", texti: "13.–15. ágúst · Strandarvöllur, Hellu" },
+            { heiti: "Karlasveit Keilis 50+", saeti: 1, merki: "Íslandsmót golfklúbba 50+, 2. deild", texti: "20.–22. ágúst · Kirkjubólsvöllur, Sandgerði" },
+            { heiti: "Kvennasveit Keilis 50+", saeti: 3, merki: "Íslandsmót golfklúbba 50+, 1. deild", texti: "20.–22. ágúst · Hólmsvöllur, Leiru" }] }] },
         { t: "p", texti: "Golf 14-mótin á Bakkakoti og Akureyri skiluðu engu verðlaunasæti fyrir Keili. Á lokamóti Golf 14, 66°Norður-mótinu hjá Oddi, varð Jón Ómar Sveinsson annar í flokki 14 ára og yngri á Urriðavelli og Þórunn Emma McGinley þriðja í flokki 12 ára og yngri stúlkna á Ljúflingi. Alls tóku 20 Keiliskrakkar þátt í lokamótinu." }] },
 
       { t: "hluti", snid: "kort",
@@ -380,11 +406,23 @@ const sidur = [
       { t: "hluti", blokkir: [
         { t: "h2", texti: "Meðalskor þriggja bestu" },
         { t: "p", texti: "Högg yfir pari á 18 holur, vegið eftir fjölda hringja; lægra er betra. Á mótaröð þeirra bestu eru tveir höggleikshringir Íslandsmótsins í holukeppni taldir með." },
-        { t: "tafla", snid: "texti", titill: "Meðalskor þriggja bestu 2024–2026, högg yfir pari", dalkar: ["Mótaröð", "Kyn", "2024", "2025", "2026", "Hringir 2026", "Bestu þrír 2026 (meðalskor hvers)"], radir: [
-          ["Mótaröð þeirra bestu", "Karlar", "0,00", "0,72", "0,52", "31", "Axel Bóasson −0,41 · Markús Marelsson 1,25 · Daníel Ísak Steinarsson 1,80"],
-          ["Mótaröð þeirra bestu", "Konur", "3,95", "4,36", "5,36", "33", "Guðrún Brá Björgvinsdóttir 0,33 · Elva María Jónsdóttir 6,89 · Guðrún Birna Snæþórsdóttir 7,47"],
-          ["Unglingamótaröð", "Piltar", "3,60", "1,20", "0,53", "42", "Óliver Elí Björnsson −0,58 · Halldór Jóhannsson 0,67 · Máni Freyr Vigfússon 1,27"],
-          ["Unglingamótaröð", "Stúlkur", "17,36", "8,38", "6,31", "51", "Elva María Jónsdóttir 5,13 · Tinna Alexía Harðardóttir 5,61 · Sigurást Júlía Arnarsdóttir 8,00"]] },
+        { t: "sveitir", snid: "thett", samantekt: false, atridi: [
+          { flokkur: "Mótaröð þeirra bestu", keppni: "Karlar: 0,52 yfir pari", stadur: "31 hringur 2026", texti: "Meðaltal þriggja bestu: 0,00 árið 2024, 0,72 árið 2025 og 0,52 árið 2026.", sveitir: [
+            { heiti: "Axel Bóasson", saeti: 1, merki: "0,41 undir pari" },
+            { heiti: "Markús Marelsson", saeti: 2, merki: "1,25 yfir pari" },
+            { heiti: "Daníel Ísak Steinarsson", saeti: 3, merki: "1,80 yfir pari" }] },
+          { flokkur: "Mótaröð þeirra bestu", keppni: "Konur: 5,36 yfir pari", stadur: "33 hringir 2026", texti: "Meðaltal þriggja bestu: 3,95 árið 2024, 4,36 árið 2025 og 5,36 árið 2026.", sveitir: [
+            { heiti: "Guðrún Brá Björgvinsdóttir", saeti: 1, merki: "0,33 yfir pari" },
+            { heiti: "Elva María Jónsdóttir", saeti: 2, merki: "6,89 yfir pari" },
+            { heiti: "Guðrún Birna Snæþórsdóttir", saeti: 3, merki: "7,47 yfir pari" }] },
+          { flokkur: "Unglingamótaröð", keppni: "Piltar: 0,53 yfir pari", stadur: "42 hringir 2026", texti: "Meðaltal þriggja bestu: 3,60 árið 2024, 1,20 árið 2025 og 0,53 árið 2026.", sveitir: [
+            { heiti: "Óliver Elí Björnsson", saeti: 1, merki: "0,58 undir pari" },
+            { heiti: "Halldór Jóhannsson", saeti: 2, merki: "0,67 yfir pari" },
+            { heiti: "Máni Freyr Vigfússon", saeti: 3, merki: "1,27 yfir pari" }] },
+          { flokkur: "Unglingamótaröð", keppni: "Stúlkur: 6,31 yfir pari", stadur: "51 hringur 2026", texti: "Meðaltal þriggja bestu: 17,36 árið 2024, 8,38 árið 2025 og 6,31 árið 2026.", sveitir: [
+            { heiti: "Elva María Jónsdóttir", saeti: 1, merki: "5,13 yfir pari" },
+            { heiti: "Tinna Alexía Harðardóttir", saeti: 2, merki: "5,61 yfir pari" },
+            { heiti: "Sigurást Júlía Arnarsdóttir", saeti: 3, merki: "8,00 yfir pari" }] }] },
         { t: "p", texti: "**Unglingastarfið sýnir mestu framfarirnar.** Frá 2024 hefur meðalskor þriggja bestu pilta lækkað úr 3,60 í 0,53 högg yfir pari á hring og stúlkna úr 17,36 í 6,31. Á mótaröð þeirra bestu hækkaði það hins vegar, hjá körlum úr 0,00 í 0,52 og hjá konum úr 3,95 í 5,36." }] },
 
       { t: "hluti", snid: "kort",
@@ -567,13 +605,13 @@ const sidur = [
           { t: "hopur", tala: "347", fyrra: "365", fyrraAr: "2025", eining: "keppendur", dalkar: 20, texti: "keppendur á Meistaramótinu, ein golfkúla á hvern",
             skyringFast: "347 keppendur í ár", skyringMunur: "18 færri en 2025",
             lysing: "Keppendur á Meistaramóti Keilis voru 347 árið 2026, 18 færri en árið 2025 (365). Hver keppandi er sýndur sem golfkúla." }] },
-      { t: "mynd", breidd: "full", stada: "center 30%", src: M + "klubbmeistarar.jpg", alt: "Guðrún Birna Snæþórsdóttir og Axel Bóasson brosa með gyllta bikara, verðlaunapeninga og blómvendi á Hvaleyrarvelli.", texti: "Klúbbmeistarar Keilis 2026, Guðrún Birna Snæþórsdóttir og Axel Bóasson. Mynd: kylfingur.is" },
 
       { t: "hluti", afast: true, jafnt: true,
         vinstri: [
           { t: "h2", texti: "Umspil um titilinn hjá konunum" },
           { t: "p", texti: "Axel Bóasson varð klúbbmeistari karla á 287 höggum, einu höggi undir pari, fjórum höggum á undan Birgi Birni Magnússyni. Axel vann titilinn í fimmta sinn." },
-          { t: "p", texti: "Hjá konum luku Guðrún Birna Snæþórsdóttir og Þórdís Geirsdóttir báðar leik á 315 höggum. Guðrún Birna hafði betur í þriggja holu umspili og vann sinn fyrsta klúbbmeistaratitil, en Þórdís var nálægt sínum átjánda." }],
+          { t: "p", texti: "Hjá konum luku Guðrún Birna Snæþórsdóttir og Þórdís Geirsdóttir báðar leik á 315 höggum. Guðrún Birna hafði betur í þriggja holu umspili og vann sinn fyrsta klúbbmeistaratitil, en Þórdís var nálægt sínum átjánda." },
+          { t: "mynd", stada: "center 10%", src: M + "klubbmeistarar.jpg", alt: "Guðrún Birna Snæþórsdóttir og Axel Bóasson brosa með gyllta bikara, verðlaunapeninga og blómvendi á Hvaleyrarvelli.", texti: "Klúbbmeistarar Keilis 2026, Guðrún Birna Snæþórsdóttir og Axel Bóasson. Mynd: kylfingur.is" }],
         haegri: [
           { t: "h3", texti: "Nýjungar ársins" },
           { t: "p", texti: "Leikinn var höggleikur án forgjafar, 72 holur í flestum flokkum og 54 holur í 4. flokki, 65–74 ára, 75 ára og eldri og 12 ára og yngri. Hvergi var leikin punktakeppni heldur höggleikur í öllum flokkum, með hámarki á höggafjölda í fjórða flokki karla og kvenna og í öllum aldursflokkum." },
@@ -787,7 +825,6 @@ const sidur = [
             "Með þátttökurétt á LET Evrópumótaröðinni eftir 3. sæti á lokaúrtökumótinu í Marokkó í desember 2025, þar sem hún lék besta hring mótsins. Einn átta kylfinga sem afrekssjóðurinn Forskot styður 2026."] }],
         haegri: [
           { t: "h3", texti: "Óliver Elí Björnsson" },
-          { t: "mynd", src: M + "sigurlid-evropu.jpg", alt: "Sigurlið meginlands Evrópu, piltar og stúlkur í liðsjökkum, stilla sér upp með bikara á golfvelli í sandhólum.", texti: "Sigurlið meginlands Evrópu í Jacques Léglise Trophy (piltar) og Junior Vagliano Trophy (stúlkur) 2026. Óliver Elí var í piltaliðinu, sem vann 14,5–10,5. Mynd: The R&A" },
           { t: "listi", atridi: [
             "Fyrstur Íslendinga til að vinna R&A Boys' Amateur Championship. Vann úrslitaleikinn á 37. holu á Gailes Links.",
             "Vann sex leiki í holukeppni eftir 36 holu höggleik, meðal annars gegn Evrópumeistara unglinga, og sneri úrslitaleiknum við úr þriggja holu stöðu undir. Sigurinn veitir þátttökurétt á The Amateur Championship og í lokaúrtökumóti fyrir The Open 2027 og skilaði stóru stökki upp heimslista áhugamanna.",
@@ -796,18 +833,25 @@ const sidur = [
             "2. sæti á Global Junior Golf í Portúgal.",
             "Fór úr 1.903. sæti á heimslista áhugamanna (WAGR) í byrjun árs í 1.088. sæti í nóvember. Stærsta stökkið kom með sigrinum á Boys' Amateur, úr 1.650. í 1.243. sæti, og hann er nú sjötti efsti íslenski karlinn á listanum."] }] },
 
+      { t: "mynd", breidd: "full", stada: "center 45%", src: M + "sigurlid-evropu.jpg", alt: "Sigurlið meginlands Evrópu, piltar og stúlkur í liðsjökkum, stilla sér upp með bikara á golfvelli í sandhólum.", texti: "Sigurlið meginlands Evrópu í Jacques Léglise Trophy (piltar) og Junior Vagliano Trophy (stúlkur) 2026. Óliver Elí var í piltaliðinu, sem vann 14,5–10,5. Mynd: The R&A" },
+
       { t: "hluti", blokkir: [
-        { t: "h3", texti: "Aðrar ábendingar klúbbsins til hátíðarinnar" },
-        { t: "tafla", snid: "texti", titill: "Aðrar ábendingar Keilis til Íþrótta- og viðurkenningarhátíðar Hafnarfjarðar", dalkar: ["Flokkur", "Ábending"], radir: [
-          ["Afrekslið", "Meistaraflokkur karla, 3. sæti í 1. deild á Íslandsmóti golfklúbba (Strandarvöllur, Hellu)"],
-          ["Íslandsmeistarar", "Elva María Jónsdóttir og Halldór Jóhannsson (15–16 ára, höggleikur), Guðrún Brá Björgvinsdóttir (kvennaflokkur, höggleikur), Þórdís Geirsdóttir (konur 50+)"],
-          ["Bikarmeistarar", "Guðrún Brá Björgvinsdóttir og Birgir Björn Magnússon (Íslandsmótið í holukeppni)"],
-          ["Deildarmeistarar", "Karlasveit 50+, sigurvegari 2. deildar (Kirkjubólsvöllur, Sandgerði)"],
-          ["Evrópu-, Norðurlanda- eða heimsmeistaratitill", "Óliver Elí Björnsson, R&A Boys' Amateur Championship"]] }] },
+        { t: "h2", texti: "Aðrar ábendingar klúbbsins til hátíðarinnar" },
+        { t: "nefndir", atridi: [
+          { heiti: "Afrekslið", texti: "Meistaraflokkur karla, 3. sæti í 1. deild á Íslandsmóti golfklúbba (Strandarvöllur, Hellu)." },
+          { heiti: "Íslandsmeistarar", texti: "Elva María Jónsdóttir og Halldór Jóhannsson (15–16 ára, höggleikur), Guðrún Brá Björgvinsdóttir (kvennaflokkur, höggleikur) og Þórdís Geirsdóttir (konur 50+)." },
+          { heiti: "Bikarmeistarar", texti: "Guðrún Brá Björgvinsdóttir og Birgir Björn Magnússon (Íslandsmótið í holukeppni)." },
+          { heiti: "Deildarmeistarar", texti: "Karlasveit 50+, sigurvegari 2. deildar (Kirkjubólsvöllur, Sandgerði)." },
+          { heiti: "Evrópu-, Norðurlanda- eða heimsmeistaratitill", texti: "Óliver Elí Björnsson, R&A Boys' Amateur Championship." }] }] },
 
       { t: "hluti", snid: "kort", jafnt: true,
         blokkir: [
-          { t: "h2", texti: "Viðurkenningar Keilis 2026" }],
+          { t: "h2", texti: "Viðurkenningar Keilis 2026" },
+          { t: "folk", snid: "spjold", titill: "Handhafar viðurkenninga 2026", atridi: [
+            { nafn: "Elva María Jónsdóttir", hlutverk: "Bjartasta vonin" },
+            { nafn: "Tinna Alexía Harðardóttir", hlutverk: "Framfarabikar kvenna" },
+            { nafn: "Hilmir Ingvi Heimisson", hlutverk: "Framfarabikar karla" },
+            { nafn: "Bjarki Hrafn Guðmundsson", hlutverk: "Háttvísisbikarinn" }] }],
         vinstri: [
           { t: "h3", texti: "Bjartasta vonin 2026: Elva María Jónsdóttir" },
           { t: "listi", atridi: [

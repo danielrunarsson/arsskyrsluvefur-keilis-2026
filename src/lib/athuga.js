@@ -389,6 +389,7 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
         case 'tenglar':
           atr.forEach((a, j) => {
             if (!a?.heiti) v(bs, `tengill ${j + 1}: heiti vantar`);
+            if (b.t === 'undirsidur' && a?.texti !== undefined && typeof a.texti !== 'string') v(bs, `tengill „${a?.heiti}“: texti á að vera strengur`);
             if (!til(a?.slug)) v(bs, `tengill „${a?.heiti}“ vísar á síðu sem er ekki til: „${a?.slug}“${uppastunga(String(a?.slug), [...slugs.keys()])}`);
           });
           break;
