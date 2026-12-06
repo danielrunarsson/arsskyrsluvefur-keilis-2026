@@ -25,7 +25,7 @@ const S = "/skjol/"; // PDF-skjöl í public/skjol/ (stærð reiknuð sjálfkraf
 export default {
   ar: "2026",
   heiti: "Ársskýrsla 2026",
-  adalfundur: "Aðalfundur 9. desember 2025",
+  adalfundur: "Aðalfundur 8. desember 2026",
   kynningPdf: S + "Keilir-Kynning-Adalfundur-09Des2025.pdf",
   kaflar: [
     { id: "stjorn", heiti: "Skýrsla stjórnar" },
