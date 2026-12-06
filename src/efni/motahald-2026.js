@@ -16,7 +16,7 @@ const sida = {
     // ───────── Haus ─────────
     { t: "hluti", snid: "hetja",
       vinstri: [
-        { t: "p", texti: "Mótahald er stór hluti af starfi Keilis. Mótin skapa félagslíf, laða gesti á Hvaleyrarvöll og skila klúbbnum umtalsverðum tekjum. En hvert mót tekur líka rástíma frá félagsmönnum, og þeir tímar eru eftirsóknarverðastir um helgar yfir hásumarið." },
+        { t: "p", texti: "Mótahald er stór hluti af starfi Keilis. Mótin skapa félagslíf, laða gesti á Hvaleyrarvöll og skila klúbbnum umtalsverðum tekjum. En hvert mót tekur líka rástíma frá félagsmönnum, og þeir tímar eru eftirsóknarverðir um helgar yfir hásumarið." },
         { t: "p", texti: "Árið 2026 léku **1.752 kylfingar** í þeim mótum mótaskrárinnar sem tölur liggja fyrir um, 122 fleiri en áætlað var." },
         { t: "p", texti: "Í mótaskrá ársins 2027 er stigið skref í átt að því að **forgangsraða félagsmönnum**: mótum fækkar úr 15 í 12 og nýjar reglur gilda um hvenær boðsmót fyrirtækja mega hefjast." }],
       haegri: [
@@ -115,16 +115,16 @@ const sida = {
     { t: "hluti", afast: true, jafnt: true,
       vinstri: [
         { t: "h2", texti: "Mótaskrá 2027: fleiri félagsmenn á völlinn um helgar" },
-        { t: "p", texti: "Í mótaskrá 2027 eru þrjú mót felld niður: **Opna 66° Norður**, **Opið mót** og **Minningarmót GFS & KP**. Árið 2026 voru þau haldin sem Minningarmótið sunnudaginn 28. júní, Opna Icewear laugardaginn 1. ágúst og Opna NOCCO laugardaginn 19. september, og í þeim léku samtals 406 kylfingar." },
+        { t: "p", texti: "Opnu mótin árið 2026 voru fjögur: **Opna Kristalsmótið**, **Opna kvennamótið**, **Opna Icewear** og **Opna NOCCO**. Í mótaskrá 2027 verður mótum um helgar fækkað, en ekki hefur enn verið ákveðið hvaða mót falla niður." },
         { t: "listi", atridi: [
-          "**Félagsmenn eiga að ganga fyrir um helgar.** Mótin þrjú eru öll haldin um helgar og taka stóran hluta rástíma dagsins. Hver helgardagur sem losnar er heill dagur sem félagsmenn geta bókað á eigin velli.",
-          "**Helgartímar eru eftirsóttastir.** Eftirspurn félagsmanna er mest um helgar yfir sumarið. Átta mót voru haldin um helgar 2026 og þrjú þeirra hverfa af mótaskránni.",
+          "**Félagsmenn eiga að ganga fyrir um helgar.** Opnu mótin eru haldin um helgar og taka stóran hluta rástíma dagsins. Hver helgardagur sem losnar er heill dagur sem félagsmenn geta bókað á eigin velli.",
+          "**Helgartímar eru eftirsóttastir.** Eftirspurn félagsmanna er mest um helgar yfir sumarið. Átta mót voru haldin um helgar 2026 og þeim fækkar á næsta ári.",
           "**Opnu mótin þjóna fyrst og fremst gestum.** Þau eru mikilvæg tekjulind, en stór hluti keppenda kemur utan klúbbsins. Mót sem þjóna félagsmönnum, svo sem Meistaramótið, Bændaglíman og vinamót við nágrannaklúbba, haldast óbreytt.",
           "**Mótaskráin verður markvissari.** Mótin dreifast á tólf viðburði frá maí til október, með þungann í júní, júlí og september, og meira rými verður fyrir almennan leik á hásumri."] }],
       haegri: [
         { t: "tolur", snid: "stadreyndir", atridi: [
           { tala: "3", texti: "helgarmót falla niður 2027" },
-          { tala: "406", texti: "kylfingar léku í mótunum þremur 2026" },
+          { tala: "4", texti: "opin mót haldin 2026" },
           { tala: "12", texti: "mót á mótaskrá 2027, frá maí til október" }] }] },
 
     // ───────── Fjárhagsleg áhrif ─────────
