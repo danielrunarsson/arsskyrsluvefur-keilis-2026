@@ -229,6 +229,8 @@ er byggð úr böndum í fullri breidd. Ef fyrsta blokkin er `hluti` með `snid:
 (yfirmerking, fyrirsögn og Deila efst í vinstri dálki). Á heilsíðu má líka nota `mynd` með `breidd: "mjo"` (mjó mynd upp á rönd, 4:5, mest 320px, t.d. andlitsmynd í haus), `mynd` með `breidd: "full"` (og
 `stada`, t.d. `"center 60%"`, fyrir myndfókus), `myndir` með `snid: "threnna"` (þrjár myndir hlið við hlið) og
 `tolur` með `snid: "stadreyndir"` (tala og texti með gylltri línu).
+`undirskrift` getur fengið `mynd` (t.d. `"myndir/portrett/haukur-jonsson.jpg"`) og `alt`: lítil kringlótt grátóna
+portrettmynd birtist vinstra megin við nafn og titil. Portrettmyndir starfsfólks búa í `src/assets/myndir/portrett/`.
 
 Fjármálagröfin eru í `src/components/Fjarmalagraf.astro`, reiknuð við build. Tölur telja upp og súlur vaxa eins og annars
 staðar. `deila: 1000000` (valkvætt) þýðir að gildi í efnisskránni eru í krónum en birt í m.kr.; `eining` (sjálfgefið
