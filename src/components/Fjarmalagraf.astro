@@ -64,7 +64,7 @@ if (b.t === 'skipting') {
 // ── arasulur: lóðréttar súlur yfir ár; neikvæð gildi fara niður fyrir núllínu ──
 let ara: any = null;
 if (b.t === 'arasulur') {
-  const radir = b.atridi.map((a: any) => ({ ar: String(a.ar), v: gildi(a.gildi), aaetlun: !!a.aaetlun, aherslu: !!a.aherslu }));
+  const radir = b.atridi.map((a: any) => ({ ar: String(a.ar), stutt: a.stutt ?? `’${String(a.ar).slice(2)}`, v: gildi(a.gildi), aaetlun: !!a.aaetlun, aherslu: !!a.aherslu }));
   const mx = Math.max(0, ...radir.map((r: any) => r.v));
   const mn = Math.min(0, ...radir.map((r: any) => r.v));
   const span = mx - mn || 1;
@@ -214,7 +214,7 @@ if (b.t === 'flogg') {
       <figcaption class="sr-only">{b.titill}</figcaption>
       <ol class="f-ara__listi" style={`--null:${ara.nullPct.toFixed(2)}%`}>
         {ara.radir.map((r: any, i: number) => (
-          <li class:list={['f-ara__ar', { 'f-ara__ar--aherslu': r.aherslu, 'f-ara__ar--aaetlun': r.aaetlun, 'f-ara__ar--neikv': r.v < 0, 'f-ara__ar--merkt': i === 0 || i >= ara.radir.length - 2 }]}>
+          <li class:list={['f-ara__ar', { 'f-ara__ar--aherslu': r.aherslu, 'f-ara__ar--aaetlun': r.aaetlun, 'f-ara__ar--neikv': r.v < 0, 'f-ara__ar--merkt': b.allarTolur || i === 0 || i >= ara.radir.length - 2 }]}>
             <span class="f-ara__svaedi" aria-hidden="true">
               <span class="f-ara__sula" style={`height:${r.h.toFixed(2)}%`}>
                 <span class="f-ara__tala">{snida(r.v, b.aukastafir ?? 1)}</span>
@@ -222,7 +222,7 @@ if (b.t === 'flogg') {
             </span>
             <span class="f-ara__merki" aria-hidden="true">
               <span class="f-ara__langt">{r.ar}</span>
-              <span class="f-ara__stutt">’{r.ar.slice(2)}</span>
+              <span class="f-ara__stutt">{r.stutt}</span>
             </span>
             <span class="sr-only">{r.ar}{r.aaetlun ? ' (áætlun)' : ''}: {snida(r.v, b.aukastafir ?? 1)} {eining}</span>
           </li>

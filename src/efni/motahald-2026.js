@@ -5,7 +5,6 @@
 // Heilsíða (snid: "heilsida") í böndum (`hluti`), sama uppbygging og 65+ starfið og kvennastarfið.
 
 const M = "myndir/fjarmal-2026/"; // sömu myndir og í fjármálakaflanum
-const I = "myndir/ithrottir-2026/";
 const MK = "myndir/motahald-2026/merki/"; // merki styrktaraðila og Keilis í mótadagatalinu
 
 const sida = {
@@ -76,7 +75,7 @@ const sida = {
           { ar: "2020", gildi: "1.706" }, { ar: "2021", gildi: "1.982" }, { ar: "2022", gildi: "1.940" },
           { ar: "2023", gildi: "2.137" }, { ar: "2024", gildi: "2.115" }, { ar: "2026", gildi: "1.752", aherslu: true }] },
         { t: "p", texti: "Tala ársins 2026 nær yfir 13 mót. Tölur fyrir 2025 eru ekki í heimildinni." }] },
-    { t: "mynd", breidd: "full", stada: "center 25%", src: I + "klubbmeistarar.jpg", alt: "Guðrún Birna Snæþórsdóttir og Axel Bóasson brosa með gyllta bikara, verðlaunapeninga og blómvendi á Hvaleyrarvelli.", texti: "Klúbbmeistarar Keilis 2026 á Meistaramótinu, stærsta móti ársins. Mynd: kylfingur.is" },
+    { t: "mynd", breidd: "full", stada: "center 45%", src: M + "islandsmot-flot-tjorn.jpg", alt: "Kylfingar og kylfuberar á flöt handan við tjörn; fjöldi áhorfenda situr í brekkunni fyrir ofan og golfskálinn í baksýn.", texti: "Áhorfendur í brekkunni við flötina handan tjarnarinnar á Íslandsmótinu í golfi á Hvaleyrarvelli 2025" },
 
     // ───────── Mótaraðir félagsmanna ─────────
     { t: "hluti", afast: true, jafnt: true,
@@ -115,7 +114,7 @@ const sida = {
     { t: "hluti", afast: true, jafnt: true,
       vinstri: [
         { t: "h2", texti: "Mótaskrá 2027: fleiri félagsmenn á völlinn um helgar" },
-        { t: "p", texti: "Opnu mótin árið 2026 voru fjögur: **Opna Kristalsmótið**, **Opna kvennamótið**, **Opna Icewear** og **Opna NOCCO**. Í mótaskrá 2027 verður mótum um helgar fækkað, en ekki hefur enn verið ákveðið hvaða mót falla niður." },
+        { t: "p", texti: "Opnu mótin árið 2026 voru fjögur: **Opna Kristalsmótið**, **Opna kvennamótið**, **Opna Icewear** og **Opna NOCCO**. Í drögum að mótaskrá 2027 fellur Minningarmót GFS & KP niður og opnum mótum styrktaraðila fækkar úr þremur í eitt. Drögin eru ekki endanleg og dagsetningar liggja ekki fyrir." },
         { t: "listi", atridi: [
           "**Félagsmenn eiga að ganga fyrir um helgar.** Opnu mótin eru haldin um helgar og taka stóran hluta rástíma dagsins. Hver helgardagur sem losnar er heill dagur sem félagsmenn geta bókað á eigin velli.",
           "**Helgartímar eru eftirsóttastir.** Eftirspurn félagsmanna er mest um helgar yfir sumarið. Átta mót voru haldin um helgar 2026 og þeim fækkar á næsta ári.",
@@ -127,6 +126,45 @@ const sida = {
           { tala: "4", texti: "opin mót haldin 2026" },
           { tala: "12", texti: "mót á mótaskrá 2027, frá maí til október" }] }] },
 
+    // ───────── Mótaskrá 2026 og drög 2027 hlið við hlið ─────────
+    { t: "hluti", afast: true, jafnt: true,
+      blokkir: [
+        { t: "h2", texti: "Mótaskráin 2026 og drög að 2027" },
+        { t: "p", texti: "Drögin eru úr mótaáætlun 2027 sem kynnt var stjórn 18. nóvember 2026. Þar eru mótin aðeins sett á mánuð; dagsetningar verða ákveðnar þegar mótaskráin er gefin út í vor. Fjarðarbikarinn er bikarkeppni Keilis." }],
+      vinstri: [
+        { t: "h3", texti: "Mótaskrá 2026: 15 mót" },
+        { t: "motadagatal", titill: "Mótaskrá Keilis 2026", samantekt: [{ stada: "haldid", texti: "haldið 2026" }, { stada: "laust", texti: "fellur niður 2027" }], atridi: [
+          { dags: "25.–31. maí", heiti: "Bikarkeppni Keilis" },
+          { dags: "13. júní", heiti: "Opna Kristals" },
+          { dags: "16. júní", heiti: "Jónsmessan" },
+          { dags: "júní", heiti: "Vinkvennamót GK & GO" },
+          { dags: "28. júní", heiti: "Minningarmót GFS & KP", stada: "laust" },
+          { dags: "5.–11. júlí", heiti: "Meistaramótið" },
+          { dags: "17.–19. júlí", heiti: "Hvaleyrarbikarinn" },
+          { dags: "1. ágúst", heiti: "Opna Icewear" },
+          { dags: "15. ágúst", heiti: "Opna kvennamótið" },
+          { dags: "20.–22. ágúst", heiti: "Íslandsmót unglinga" },
+          { dags: "5. sept.", heiti: "Fyrirtækja­keppnin" },
+          { dags: "september", heiti: "FH-mótið" },
+          { dags: "19. sept.", heiti: "Opna NOCCO" },
+          { dags: "25. sept.", heiti: "Haukamótið" },
+          { dags: "10. október", heiti: "Bændaglíman" }] }],
+      haegri: [
+        { t: "h3", texti: "Drög að mótaskrá 2027: 12 mót" },
+        { t: "motadagatal", titill: "Drög að mótaskrá Keilis 2027", samantekt: [], atridi: [
+          { dags: "maí", heiti: "Fjarðarbikarinn" },
+          { dags: "júní", heiti: "Jónsmessan" },
+          { dags: "júní", heiti: "Vinkvennamót GK & GO" },
+          { dags: "júní", heiti: "Opna Ölgerðin" },
+          { dags: "júlí", heiti: "Meistaramótið" },
+          { dags: "júlí", heiti: "Hvaleyrarbikarinn" },
+          { dags: "ágúst", heiti: "Opna kvennamótið" },
+          { dags: "september", heiti: "Íslandsmót unglinga" },
+          { dags: "september", heiti: "Fyrirtækja­keppnin" },
+          { dags: "september", heiti: "Haukamótið" },
+          { dags: "september", heiti: "FH-mótið" },
+          { dags: "október", heiti: "Bændaglíman" }] }] },
+
     // ───────── Fjárhagsleg áhrif ─────────
     { t: "hluti", snid: "kort", kort: true,
       vinstri: [
@@ -135,11 +173,18 @@ const sida = {
         { t: "p", texti: "Í grunnspá lækka mótatekjur um tæpar 3,8 milljónir króna frá 2026, sem eru nákvæmlega tekjur mótanna þriggja. Miðað við rekstraráætlun 2026 er lækkunin um 2,1 milljón. Miðað við raunskráningar og verð 2026 námu tekjur af mótunum þremur um 4,1 milljón, svo lækkunin gæti orðið nokkru meiri." },
         { t: "p", texti: "Stjórn og starfsfólk líta á þetta sem fjárfestingu í þjónustu við félagsmenn. Árgjöldin eru undirstaða rekstrarins og aðgengi að vellinum á bestu tímum er það sem félagsmenn greiða fyrir. Verðlagning mótanna sem eftir standa og ný tekjutækifæri á virkum dögum verða skoðuð." }],
       haegri: [
-        { t: "tafla", titill: "Mótaáætlun 2027 í þremur sviðsmyndum", dalkar: ["Sviðsmynd", "Svartsýn", "Grunnspá", "Bjartsýn"], radir: [
-          ["Þátttakendur", "1.332", "**1.480**", "1.628"],
-          ["Mótatekjur, m.kr.", "14,4", "**16,0**", "17,6"],
-          ["Frávik frá mótatekjum 2026", "−27%", "**−19%**", "−11%"],
-          ["Frávik frá rekstraráætlun 2026, m.kr.", "−3,7", "**−2,1**", "−0,5"]] }] },
+        { t: "h3", texti: "Mótatekjur, m.kr." },
+        { t: "arasulur", titill: "Mótatekjur í milljónum króna: tekjuspá 2026 og þrjár sviðsmyndir fyrir 2027", eining: "m.kr.", aukastafir: 1, skyring: false, allarTolur: true, atridi: [
+          { ar: "Tekjuspá 2026", stutt: "2026", gildi: "19,8" },
+          { ar: "Svartsýn 2027", stutt: "Svartsýn", gildi: "14,4", aaetlun: true },
+          { ar: "Grunnspá 2027", stutt: "Grunnspá", gildi: "16,0", aaetlun: true, aherslu: true },
+          { ar: "Bjartsýn 2027", stutt: "Bjartsýn", gildi: "17,6", aaetlun: true }] },
+        { t: "p", texti: "Röndóttu súlurnar eru áætlun. Rekstraráætlun 2026 gerði ráð fyrir 18,2 m.kr. í mótagjöld." }],
+      eftir: [
+        { t: "tolukort", atridi: [
+          { heiti: "Svartsýn spá", tala: "14,4", breyting: "−3,7", texti: "m.kr. frá rekstraráætlun 2026 · 1.332 þátttakendur (10% færri)" },
+          { heiti: "Grunnspá", tala: "16,0", breyting: "−2,1", texti: "m.kr. frá rekstraráætlun 2026 · 1.480 þátttakendur, sami fjöldi og verð og 2026" },
+          { heiti: "Bjartsýn spá", tala: "17,6", breyting: "−0,5", texti: "m.kr. frá rekstraráætlun 2026 · 1.628 þátttakendur (10% fleiri)" }] }] },
 
     // ───────── Boðsmót fyrirtækja ─────────
     { t: "hluti", afast: true, jafnt: true,
