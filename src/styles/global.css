@@ -1625,7 +1625,7 @@ html.hreyfing [data-vaxa].synilegt .b-sulur__sula {
   row-gap: 4px;
   align-content: center;
 }
-.b-undirskrift--mynd picture {
+.b-undirskrift--mynd .b-undirskrift__mynd {
   grid-row: 1 / span 2;
   align-self: center;
 }
