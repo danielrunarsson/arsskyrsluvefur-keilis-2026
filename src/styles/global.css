@@ -4260,6 +4260,47 @@ html.hreyfing [data-vaxa].synilegt .f-arshjol__bogi {
     font-size: 26px;
   }
 }
+/* Þétt útgáfa (snid "thett"): minni hringir og spjöld, þrír dálkar á tölvuskjá. */
+.f-sveitir--thett .f-sveitir__grind {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+}
+.f-sveitir--thett .f-sveitir__spjald {
+  padding: 14px 14px 4px;
+}
+.f-sveitir--thett .f-sveitir__keppni {
+  font-size: 20px;
+}
+.f-sveitir--thett .f-sveitir__sveit {
+  grid-template-columns: 28px minmax(0, 1fr);
+  gap: 10px;
+  padding: 7px 0;
+  align-items: center;
+}
+.f-sveitir--thett .f-sveitir__peningur {
+  width: 28px;
+  height: 28px;
+  font-size: 13px;
+}
+.f-sveitir--thett .f-sveitir__heiti {
+  font-size: 14.5px;
+  padding-top: 0;
+  gap: 0 8px;
+}
+@media (min-width: 900px) {
+  .f-sveitir--thett .f-sveitir__grind {
+    display: grid;
+    columns: auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  .f-sveitir--thett .f-sveitir__spjald {
+    margin-bottom: 0;
+    padding: 16px 16px 6px;
+  }
+  .f-sveitir--thett .f-sveitir__keppni {
+    font-size: 21px;
+  }
+}
 
 /* ───────── Prófíll (src/components/Profill.astro) ─────────
    Samfélagsmiðlaprófíll Keilis í síma: nafn, þrjár tölur og reitir með vinsælasta efni ársins. */
@@ -4760,6 +4801,12 @@ html.hreyfing [data-vaxa].synilegt .staflar__braut {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   vertical-align: 1px;
+}
+.b-folk__texti {
+  display: block;
+  margin-top: 3px;
+  font: 400 13.5px/1.45 var(--sans);
+  color: var(--daufur);
 }
 @media (min-width: 900px) {
   .b-folk--spjold .b-folk__listi > div {

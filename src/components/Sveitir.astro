@@ -1,6 +1,8 @@
 ---
 // Sveitir (blokk `sveitir`): sveitakeppnir sem spjöld, eitt á hverja keppni. Hver sveit fær hring með
-// sætinu (gull, silfur og brons fyrir 1.–3. sæti), stutta lýsingu og leikmenn. Efst er samantekt
+// sætinu (gull, silfur og brons fyrir 1.–3. sæti), stutta lýsingu og leikmenn; `merki` kemur í stað
+// sætistextans (t.d. flokkur Íslandsmeistara; skjálesari les sætið á undan). `snid: "thett"` = minni
+// hringir og þrír dálkar á tölvuskjá, t.d. fyrir verðlaunahafa meistaramóts. Efst er samantekt
 // verðlauna (tölurnar telja upp). Keppnir með sama `flokkur` raðast undir sameiginlega fyrirsögn.
 // Sjá README „Sveitir“.
 const { b, stig = 3 } = Astro.props as { b: any; stig?: 2 | 3 };
@@ -26,7 +28,7 @@ const verdlaun = [
 const SAETI_ORD: Record<number, string> = { 1: '1. sæti', 2: '2. sæti', 3: '3. sæti' };
 ---
 
-<div class="f-sveitir">
+<div class:list={['f-sveitir', { 'f-sveitir--thett': b.snid === 'thett' }]}>
   {b.samantekt !== false && verdlaun.length > 0 && (
     <ul class="f-sveitir__samantekt" aria-label="Verðlaun sveita">
       {verdlaun.map((v) => (
@@ -50,6 +52,7 @@ const SAETI_ORD: Record<number, string> = { 1: '1. sæti', 2: '2. sæti', 3: '3.
             <ul class="f-sveitir__listi">
               {k.sveitir.map((s: any) => {
                 const n = Number(s.saeti);
+                const saetiTexti = s.saeti ? `${SAETI_ORD[n] ?? `${s.saeti}. sæti`}${s.af ? ` af ${s.af}` : ''}` : '';
                 return (
                   <li class="f-sveitir__sveit">
                     <span
@@ -59,9 +62,9 @@ const SAETI_ORD: Record<number, string> = { 1: '1. sæti', 2: '2. sæti', 3: '3.
                     <div class="f-sveitir__efni">
                       <p class="f-sveitir__heiti">
                         {s.heiti}
-                        {s.saeti && (
+                        {(s.saeti || s.merki) && (
                           <span class="f-sveitir__saeti">
-                            <span class="sr-only">: </span>{SAETI_ORD[n] ?? `${s.saeti}. sæti`}{s.af ? ` af ${s.af}` : ''}
+                            <span class="sr-only">: {s.merki && saetiTexti ? `${saetiTexti}, ` : ''}</span>{s.merki ?? saetiTexti}
                           </span>
                         )}
                       </p>

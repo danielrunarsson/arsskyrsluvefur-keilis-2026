@@ -59,7 +59,7 @@ const BLOKKIR = {
   arshjol: ['*atridi', 'titill', 'ar', 'midjutexti'],
   hopur: ['*tala', 'fyrra', 'fyrraAr', 'titill', 'texti', 'eining', 'lysing', 'dalkar', 'synaTala', 'skyringFast', 'skyringMunur'],
   // Sveitir (src/components/Sveitir.astro): sveitakeppnir sem spjöld með sæti og leikmönnum.
-  sveitir: ['*atridi', 'samantekt'],
+  sveitir: ['*atridi', 'samantekt', 'snid'],
   // Prófíll (src/components/Profill.astro): samfélagsmiðlaprófíll í síma með tölum og vinsælasta efninu.
   profill: ['*nafn', '*tolur', '*atridi', 'notandi', 'titill', 'reitirTitill'],
   // Rástímaskrá (src/components/Rastimaskra.astro): vikudagar × klukkustundir, kylfingar í ráshópi (0–4).
@@ -284,8 +284,9 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
           (b.samantekt ?? []).forEach((s, j) => { if (!s?.texti) v(bs, `samantekt ${j + 1}: texti vantar`); });
           break;
         case 'sveitir': {
+          if (b.snid !== undefined && b.snid !== 'thett') v(bs, `snid á að vera "thett" (er ${b.snid})`);
           const KEPPNI = ['keppni', 'flokkur', 'stadur', 'dags', 'texti', 'sveitir'];
-          const SVEIT = ['heiti', 'saeti', 'af', 'texti', 'leikmenn'];
+          const SVEIT = ['heiti', 'saeti', 'af', 'merki', 'texti', 'leikmenn'];
           atr.forEach((k, j) => {
             if (!k?.keppni) v(bs, `keppni ${j + 1}: keppni (heiti) vantar`);
             Object.keys(LIKLEG(k)).filter((s) => !KEPPNI.includes(s)).forEach((s) => v(bs, `keppni ${j + 1}: óþekkt svið „${s}“${uppastunga(s, KEPPNI)}`));
