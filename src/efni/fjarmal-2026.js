@@ -183,8 +183,8 @@ const sidur = [
 
       { t: "myndir", snid: "threnna", atridi: [
         { src: M + "glompuhogg.jpg", alt: "Kylfingur slær úr glompu svo sandurinn þyrlast upp." },
-        { src: M + "ahorfendur-vid-sjoinn.jpg", alt: "Áhorfendur fylgja kylfingum eftir braut á sjávarbakkanum, séð úr lofti." },
-        { src: M + "hvaleyrin-ur-lofti.jpg", alt: "Hvaleyrin úr lofti: völlurinn á nesinu umkringdur sjó og byggð Hafnarfjarðar fyrir ofan." }] },
+        { src: M + "ahorfendur-vid-grjotgard.jpg", alt: "Áhorfendur fylgja kylfingum eftir braut við grjótgarðinn á Íslandsmótinu 2025, séð úr lofti." },
+        { src: M + "ahorfendur-kringum-flot.jpg", alt: "Loftmynd af flöt á sjávarbakkanum; áhorfendur raða sér í hring umhverfis hana á Íslandsmótinu 2025." }] },
 
       { t: "hluti", snid: "kort", jafnt: true,
         blokkir: [
@@ -201,7 +201,7 @@ const sidur = [
         haegri: [AAETLUN_2027] },
 
       GOLFSKALI,
-      { t: "mynd", breidd: "full", stada: "center 40%", src: M + "thoka-vid-strondina.jpg", alt: "Þokuslæða yfir grýttri strönd og grænum brautum Hvaleyrarvallar." },
+      { t: "mynd", breidd: "full", stada: "center 40%", src: M + "hraun-og-sjor.jpg", alt: "Flöt með glompu handan við grýtt hraun á Hvaleyrarvelli undir heiðum himni." },
       FOTUR
     ]
   },
@@ -217,7 +217,7 @@ const sidur = [
           { t: "p", texti: "Að frádregnum afskriftum og fjármagnsliðum, 21,6 m.kr., varð hagnaður ársins 63,1 m.kr., samanborið við 25,9 m.kr. árið áður." }],
         haegri: [
           { t: "flogg", titill: "EBITDA, m.kr.", atridi: [{ ar: "2025", gildi: "44,3" }, { ar: "2026", gildi: "84,7" }] }] },
-      { t: "mynd", breidd: "full", stada: "center 45%", src: M + "ahorfendur-vid-sjoinn.jpg", alt: "Áhorfendur fylgja kylfingum eftir braut á sjávarbakkanum, séð úr lofti.", texti: "Hvaleyrarvöllur" },
+      { t: "mynd", breidd: "full", stada: "center 45%", src: M + "flot-vid-sjovarnargard.jpg", alt: "Loftmynd af braut og flöt á nesi sem grjótgarður ver fyrir sjónum, undir dökkum skýjum.", texti: "Hvaleyrarvöllur" },
 
       { t: "hluti", blokkir: [
         { t: "tolukort", atridi: [
@@ -234,7 +234,7 @@ const sidur = [
           { t: "h2", texti: "Tekjurnar: Hraunkot og Hvaleyrarvöllur slógu í gegn" },
           { t: "p", texti: "Heildartekjur námu 632,4 m.kr. og hækkuðu um 63 milljónir. Félagsgjöld eru sem fyrr um 40% tekna og hækkuðu um 12,5%, að mestu vegna fjölgunar á Sveinskotsvelli. Í lok október voru félagar 2.367." },
           { t: "p", texti: "Mesta stökkið var á æfingasvæðinu: tekjur Hraunkots jukust um 27%, eða um 15 milljónir, og boltasalan ein stendur fyrir um 13 milljónum af aukningunni. Fleiri gestir og hærra verð skiluðu um 31% aukningu í flatargjöldum. Íslandsmótið í golfi 2025 reyndist góð auglýsing fyrir Hvaleyrarvöll og fleiri kylfingar vildu spila völlinn í sumar." },
-          { t: "mynd", src: M + "islandsmot-ahorfendur.jpg", alt: "Fjöldi áhorfenda fylgist með kylfingi á flöt fyrir framan golfskálann á Íslandsmótinu 2025; sjórinn í baksýn.", texti: "Íslandsmótið í golfi 2025 dró fjölda áhorfenda á Hvaleyrarvöll" }],
+          { t: "mynd", src: M + "islandsmot-flot-tjorn.jpg", alt: "Kylfingar á flöt fyrir framan golfskálann á Íslandsmótinu 2025; fjöldi áhorfenda í brekkunni og tjörn í forgrunni.", texti: "Íslandsmótið í golfi 2025 dró fjölda áhorfenda á Hvaleyrarvöll" }],
         haegri: [SKOR_TEKJUR] },
 
       { t: "hluti", afast: true,
@@ -245,7 +245,7 @@ const sidur = [
           STADREYNDIR_GJOLD],
         haegri: [SKOR_GJOLD] },
 
-      { t: "mynd", breidd: "full", src: M + "glompuhogg.jpg", stada: "center 40%", alt: "Kylfingur slær úr glompu svo sandurinn þyrlast upp." },
+      { t: "mynd", breidd: "full", src: M + "16-hola-kvold.jpg", stada: "center 40%", alt: "Braut og glompa á Hvaleyrarvelli í kvöldsól; sjórinn við sjóndeildarhring." },
 
       { t: "hluti", snid: "kort", jafnt: true,
         blokkir: [
@@ -308,7 +308,7 @@ const sidur = [
           { t: "p", texti: "Vaxtaberandi skuldir eru 88,8 m.kr., en að frádregnu handbæru fé lækkuðu nettóskuldir úr 79,3 í 57,5 m.kr." }],
         haegri: [
           { t: "flogg", titill: "Eigið fé, m.kr.", atridi: [{ ar: "2025", gildi: "776,8" }, { ar: "2026", gildi: "872,9" }] }] },
-      { t: "mynd", breidd: "full", stada: "center 55%", src: M + "hvaleyrin-ur-lofti.jpg", alt: "Hvaleyrin úr lofti: völlurinn á nesinu umkringdur sjó og byggð Hafnarfjarðar fyrir ofan.", texti: "Golfvöllurinn er stærsta eign klúbbsins, bókfærður á 438,6 m.kr." },
+      { t: "mynd", breidd: "full", stada: "center 55%", src: M + "hvaleyrin-og-hofnin.jpg", alt: "Hvaleyrarvöllur úr lofti: brautirnar á nesinu, grjótgarður við sjóinn og Hafnarfjarðarhöfn og bærinn í baksýn.", texti: "Golfvöllurinn er stærsta eign klúbbsins, bókfærður á 438,6 m.kr." },
 
       { t: "hluti", blokkir: [
         { t: "tolukort", atridi: [
@@ -351,7 +351,7 @@ const sidur = [
             ["Skammtímaskuldir", "45,4", "61,6"],
             { c: ["Skuldir og eigið fé alls", "992,5", "894,0"], samtala: true }] }] },
 
-      { t: "mynd", breidd: "full", stada: "center 50%", src: M + "hraunbrautir-ur-lofti.jpg", alt: "Loftmynd af brautum og flötum sem liðast um mosavaxið hraun meðfram ströndinni; Hafnarfjörður í baksýn." },
+      { t: "mynd", breidd: "full", stada: "center 50%", src: M + "tjorn-i-hrauninu.jpg", alt: "Loftmynd af flöt við dökka tjörn í hrauninu; sjórinn í baksýn." },
 
       { t: "hluti", kort: true,
         vinstri: [
@@ -375,7 +375,7 @@ const sidur = [
           { t: "p", texti: "Mismuninn brúuðu nýtt 33 m.kr. lán og 33 m.kr. framlag Hafnarfjarðarbæjar." }],
         haegri: [
           { t: "flogg", titill: "Handbært fé, m.kr.", atridi: [{ ar: "1. nóv. 2025", gildi: "1,6" }, { ar: "31. okt. 2026", gildi: "31,3" }] }] },
-      { t: "mynd", breidd: "full", stada: "center 45%", src: M + "glompuhogg.jpg", alt: "Kylfingur slær úr glompu svo sandurinn þyrlast upp." },
+      { t: "mynd", breidd: "full", stada: "center 45%", src: M + "3-braut-hraunid.jpg", alt: "Flöt og flagg handan við grýtta hraunklöpp á 3. braut Hvaleyrarvallar." },
 
       { t: "hluti", blokkir: [
         { t: "tolukort", atridi: [
@@ -409,7 +409,7 @@ const sidur = [
             ["Yfirdráttur greiddur upp", "−18,2"],
             { c: ["Handbært fé 31. október 2026", "31,3"], samtala: true }] }] },
 
-      { t: "mynd", breidd: "full", stada: "center 40%", src: M + "thoka-vid-strondina.jpg", alt: "Þokuslæða yfir grýttri strönd og grænum brautum Hvaleyrarvallar." },
+      { t: "mynd", breidd: "full", stada: "center 40%", src: M + "17-flot.jpg", alt: "17. flötin á sjávarbakkanum; sólin glitrar á sjónum." },
       FOTUR
     ]
   },
@@ -425,7 +425,7 @@ const sidur = [
           { t: "p", texti: "Áætlaður hagnaður er 55,6 m.kr., nokkru minni en 63,1 m.kr. hagnaður ársins 2026, meðal annars vegna hærri vaxtagjalda og aukins viðhalds á völlunum." }],
         haegri: [
           { t: "flogg", titill: "Hagnaður, m.kr.", atridi: [{ ar: "Raun 2026", gildi: "63,1" }, { ar: "Áætlun 2027", gildi: "55,6" }] }] },
-      { t: "mynd", breidd: "full", stada: "center 60%", src: M + "hvaleyri-sjovarnargardur.jpg", alt: "Hvaleyrarvöllur úr lofti: brautir og flatir á sjávarbakkanum, grjótgarður meðfram sjónum og áhorfendur á vellinum.", texti: "Hvaleyrarvöllur" },
+      { t: "mynd", breidd: "full", stada: "center 60%", src: M + "flot-vid-strondina.jpg", alt: "Loftmynd af flöt með glompum á sjávarbakkanum; sandfjara, brautir og Hafnarfjörður í baksýn.", texti: "Hvaleyrarvöllur" },
 
       { t: "hluti", blokkir: [
         { t: "tolukort", atridi: [
@@ -451,7 +451,7 @@ const sidur = [
         ...ARASULUR },
 
       GOLFSKALI,
-      { t: "mynd", breidd: "full", stada: "center 40%", src: M + "thoka-vid-strondina.jpg", alt: "Þokuslæða yfir grýttri strönd og grænum brautum Hvaleyrarvallar." },
+      { t: "mynd", breidd: "full", stada: "center 40%", src: M + "flot-vid-solsetur.jpg", alt: "Flöt á Hvaleyrarvelli við sólsetur undir dramatískum skýjum." },
       FOTUR
     ]
   }

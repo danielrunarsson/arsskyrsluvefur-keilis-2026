@@ -6,7 +6,7 @@
 
 const M = "myndir/fjarmal-2026/"; // sömu myndir og í fjármálakaflanum
 const I = "myndir/ithrottir-2026/";
-const MK = "myndir/motahald-2026/merki/"; // merki styrktaraðila og Keilis (gyllt) í mótadagatalinu
+const MK = "myndir/motahald-2026/merki/"; // merki styrktaraðila og Keilis í mótadagatalinu
 
 const sida = {
   slug: "motahald", kafli: "felagsstarf", heiti: "Mótahald og skemmtanir", snid: "heilsida",
@@ -22,13 +22,13 @@ const sida = {
       haegri: [
         { t: "motadagatal", titill: "Helgarmótin á mótaskrá Keilis 2026", samantekt: [], atridi: [
           { dags: "13. júní", heiti: "Opna Kristals", logo: MK + "kristall.png", logoAlt: "Merki Kristals" },
-          { dags: "28. júní", heiti: "Minningarmót GFS & KP", logo: MK + "keilir-gull.png" },
-          { dags: "5.–11. júlí", heiti: "Meistaramótið", logo: MK + "keilir-gull.png" },
+          { dags: "28. júní", heiti: "Minningarmót GFS & KP", logo: MK + "keilir.png" },
+          { dags: "5.–11. júlí", heiti: "Meistaramótið", logo: MK + "keilir.png" },
           { dags: "1. ágúst", heiti: "Opna Icewear", logo: MK + "icewear.png", logoAlt: "Merki Icewear" },
-          { dags: "15. ágúst", heiti: "Opna kvennamótið", logo: MK + "keilir-gull.png" },
+          { dags: "15. ágúst", heiti: "Opna kvennamótið", logo: MK + "keilir.png" },
           { dags: "5. september", heiti: "Fyrirtækja­keppnin", logo: MK + "bmw.png", logoAlt: "Merki BMW" },
           { dags: "19. september", heiti: "Opna NOCCO", logo: MK + "nocco.png", logoAlt: "Merki NOCCO" },
-          { dags: "10. október", heiti: "Bændaglíman", logo: MK + "keilir-gull.png" }] }] },
+          { dags: "10. október", heiti: "Bændaglíman", logo: MK + "keilir.png" }] }] },
     { t: "mynd", breidd: "full", stada: "center 45%", src: M + "ahorfendur-vid-sjoinn.jpg", alt: "Áhorfendur fylgja kylfingum eftir braut á sjávarbakkanum, séð úr lofti.", texti: "Mót á Hvaleyrarvelli" },
 
     // ───────── Lykiltölur ─────────

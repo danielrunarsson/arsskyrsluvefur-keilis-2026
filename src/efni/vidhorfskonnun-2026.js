@@ -19,7 +19,7 @@ const sida = {
         { t: "p", texti: "Alls svöruðu 770 félagsmenn könnuninni, fleiri en árið áður. Konum í hópi svarenda heldur áfram að fjölga: þær eru nú 36%, en voru 31% árið 2022." }],
       haegri: [
         { t: "flogg", titill: "Fjöldi svarenda", eining: "svarendur", aukastafir: 0, atridi: [{ ar: "2025", gildi: "702" }, { ar: "2026", gildi: "770" }] }] },
-    { t: "mynd", breidd: "full", stada: "center 50%", src: M + "hraunbrautir-ur-lofti.jpg", alt: "Loftmynd af brautum og flötum sem liðast um mosavaxið hraun meðfram ströndinni; Hafnarfjörður í baksýn.", texti: "Hraunið á Hvaleyrarvelli" },
+    { t: "mynd", breidd: "full", stada: "center 50%", src: M + "2-flot.jpg", alt: "Loftmynd af 2. flöt umkringdri mosavöxnu hrauni og göngustígum.", texti: "Hraunið á Hvaleyrarvelli" },
 
     // ───────── Lykiltölur ─────────
     { t: "hluti", blokkir: [
@@ -145,7 +145,7 @@ const sida = {
       { t: "p", texti: "Kynningin á viðhorfskönnun Keilis 2026 frá aðalfundi: allar helstu niðurstöður, samanburður við fyrri ár og hulduheimsóknir Better Business. Hún opnast sem glærusýning í nýjum flipa." },
       { t: "kynning", titill: "Viðhorfskönnun Keilis 2026", src: "/kynningar/vidhorfskonnun-2026/", fjoldi: 26,
         mynd: "myndir/vidhorfskonnun-2026/kynning-forsida.jpg", alt: "Forsíða kynningarinnar: „Hvað segja félagsmenn?“ yfir mynd af áhorfendum við flöt á Hvaleyrarvelli." }] },
-    { t: "mynd", breidd: "full", stada: "center 40%", src: M + "hvaleyri-sjovarnargardur.jpg", alt: "Hvaleyrarvöllur úr lofti: brautir og flatir á sjávarbakkanum, grjótgarður meðfram sjónum og áhorfendur á vellinum." },
+    { t: "mynd", breidd: "full", stada: "center 40%", src: M + "16-hola.jpg", alt: "Loftmynd af 16. flötinni á grýttum sjávarbakka; sjórinn og fjöllin í baksýn." },
 
     { t: "hluti", snid: "fotur", blokkir: [
       { t: "p", texti: "Heimildir: Viðhorfskönnun Keilis 2026 (770 svarendur) og Better Business, Mystery Golfers 2026. Einkunnir félagsmanna eru meðaltal á kvarðanum 1–5." }] },

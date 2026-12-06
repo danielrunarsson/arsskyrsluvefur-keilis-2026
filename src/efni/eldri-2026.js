@@ -67,7 +67,7 @@ const sida = {
         { t: "tolur", snid: "stadreyndir", atridi: [
           { tala: "1.603", texti: "punktar GKG í báðum mótum samanlagt" },
           { tala: "1.487", texti: "punktar Keilis, 116 punktum minna" }] }] },
-    { t: "mynd", breidd: "full", stada: "center 50%", src: M + "hvaleyrin-ur-lofti.jpg", alt: "Hvaleyrin úr lofti: völlurinn á nesinu umkringdur sjó og byggð Hafnarfjarðar fyrir ofan.", texti: "Hvaleyrarvöllur, heimavöllur mótaraðarinnar" },
+    { t: "mynd", breidd: "full", stada: "center 50%", src: M + "13-hola-kvoldsol.jpg", alt: "Loftmynd af 13. braut í kvöldsól; þrjár glompur á brautinni og sjórinn í fjarska.", texti: "Hvaleyrarvöllur, heimavöllur mótaraðarinnar" },
 
     // ───────── Ný árangursmæling ─────────
     { t: "hluti", afast: true, jafnt: true,
