@@ -151,7 +151,7 @@ const sida = {
       vinstri: [
         { t: "h2", texti: "Stóru mótin taka heila daga" },
         { t: "p", texti: "Á Hvaleyri fóru **3.944 rástímar** undir mót sem tóku rástíma frá, 6,0% allra rástíma í boði. Þeir dreifðust á aðeins **16 daga**, því stór mót loka heilum degi eða stærstum hluta hans. Föstudagar og laugardagar vega þyngst, með 56% allra mótaráshópa ársins." },
-        { t: "p", texti: "Mótaraðir félagsins, svo sem Kvennamótaröðin, GH-mótaröðin, Bleiku bytturnar og mótaröð 65+, bóka venjulega rástíma og teljast því með almennu spili. Á Sveinskoti fóru aðeins 368 rástímar undir mót, á þremur dögum." }],
+        { t: "p", texti: "Á Sveinskoti fóru aðeins 368 rástímar undir mót, á þremur dögum." }],
       haegri: [
         { t: "topplisti", snid: "hlutfall", titill: "Hlutfall ráshópa sem fór undir mót á Hvaleyri, eftir vikudegi", atridi: [
           { heiti: "Laugardagar", gildi: "14,0", birta: "14,0%" },

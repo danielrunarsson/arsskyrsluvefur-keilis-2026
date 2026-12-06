@@ -2540,6 +2540,15 @@ html.hreyfing [data-vaxa].synilegt .b-sulur__sula {
   flex-direction: column;
   gap: 4px;
 }
+/* Oddatala korta: síðasta kortið fyllir röðina í síma svo ekkert autt hólf verði eftir */
+.f-tolukort__kort:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+@media (min-width: 900px) {
+  .f-tolukort__kort:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+}
 .f-tolukort dd {
   margin: 0;
 }

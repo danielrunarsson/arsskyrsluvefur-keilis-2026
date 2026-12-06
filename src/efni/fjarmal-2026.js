@@ -120,11 +120,11 @@ const sidur = [
   // ───────── Yfirlit – sama uppbygging og skjalið „Fjármál Keilis 2026“ ─────────
   {
     slug: "yfirlit", kafli: "fjarmal", heiti: "Yfirlit", snid: "heilsida",
-    fyrirsogn: "Hagnaðurinn rúmlega ", fyrirsognSkaletrun: "tvöfaldaðist", kicker: "Ársskýrsla Keilis 2026 · Fjármál",
+    fyrirsogn: "Sterk afkoma leggur grunn að ", fyrirsognSkaletrun: "umfangsmiklum framkvæmdum", kicker: "Ársskýrsla Keilis 2026 · Fjármál",
     blokkir: [
       { t: "hluti", snid: "hetja",
         vinstri: [
-          { t: "p", texti: "Rekstrarárið 1. nóvember 2025 til 31. október 2026 skilaði Golfklúbburinn Keilir **63,1 milljónar króna hagnaði**, samanborið við 25,9 milljónir árið áður. Tekjur jukust um 11% en gjöldin aðeins um 4%, og þar liggur munurinn." },
+          { t: "p", texti: "Rekstrarárið 1. nóvember 2025 til 31. október 2026 skilaði Golfklúbburinn Keilir **63,1 milljónar króna hagnaði**, samanborið við 25,9 milljónir árið áður. Tekjur jukust um 11%, en gjöldin um 4%." },
           { t: "p", texti: "Á sama tíma fjárfesti klúbburinn fyrir 86 milljónir í vélum, velli og húsnæði, greiddi upp yfirdráttinn og lauk árinu með 31 milljón í handbæru fé." }],
         haegri: [
           { t: "flogg", titill: "Hagnaður ársins, m.kr.", atridi: [{ ar: "2025", gildi: "25,9" }, { ar: "2026", gildi: "63,1" }] }] },
@@ -136,15 +136,14 @@ const sidur = [
           { heiti: "Rekstrargjöld", tala: "547,7", breyting: "+4,3%", texti: "frá 2025" },
           { heiti: "EBITDA", tala: "84,7", breyting: "+91,5%", texti: "frá 2025" },
           { heiti: "Hagnaður ársins", tala: "63,1", breyting: "+143,4%", texti: "frá 2025" },
-          { heiti: "Handbært fé í árslok", tala: "31,3", texti: "var 1,6 í fyrra" },
-          { heiti: "Eiginfjárhlutfall", tala: "88,0%", texti: "var 86,9%" }] },
+          { heiti: "Handbært fé í árslok", tala: "31,3", texti: "var 1,6 í fyrra" }] },
         { t: "p", texti: "Allar fjárhæðir í milljónum króna (m.kr.). Breyting miðast við rekstrarárið 2025. EBITDA = hagnaður fyrir fjármagnsliði og afskriftir." }] },
 
       { t: "hluti", afast: true,
         vinstri: [
           { t: "h2", texti: "Tekjurnar: Hraunkot og Hvaleyrarvöllur slógu í gegn" },
-          { t: "p", texti: "Heildartekjur námu 632,4 m.kr. og hækkuðu um 63 milljónir. Félagsgjöld eru sem fyrr burðarásinn, um 41% teknanna, og hækkuðu um 12,5%. Í lok október voru félagar 2.367." },
-          { t: "p", texti: "Mesta stökkið var á æfingasvæðinu: tekjur Hraunkots jukust um 27%, og boltaleigan ein um 29%, úr 43,9 í 56,6 m.kr. Flatargjöld gesta á völlum Keilis hækkuðu um 31%, úr 31,9 í 41,7 m.kr. Íslandsmótið í golfi 2025 reyndist góð auglýsing fyrir Hvaleyrarvöll og fleiri kylfingar vildu spila völlinn í sumar." },
+          { t: "p", texti: "Heildartekjur námu 632,4 m.kr. og hækkuðu um 63 milljónir. Félagsgjöld eru sem fyrr um 40% tekna og hækkuðu um 12,5%, að mestu vegna fjölgunar á Sveinskotsvelli. Í lok október voru félagar 2.367." },
+          { t: "p", texti: "Mesta stökkið var á æfingasvæðinu: tekjur Hraunkots jukust um 27%, eða um 15 milljónir, og boltasalan ein stendur fyrir um 13 milljónum af aukningunni. Fleiri gestir og hærra verð skiluðu um 31% aukningu í flatargjöldum. Íslandsmótið í golfi 2025 reyndist góð auglýsing fyrir Hvaleyrarvöll og fleiri kylfingar vildu spila völlinn í sumar." },
           { t: "mynd", src: M + "islandsmot-ahorfendur.jpg", alt: "Fjöldi áhorfenda fylgist með kylfingi á flöt fyrir framan golfskálann á Íslandsmótinu 2025; sjórinn í baksýn.", texti: "Íslandsmótið í golfi 2025 dró fjölda áhorfenda á Hvaleyrarvöll" },
           { t: "p", texti: "Lestu töfluna eins og skorkort: hver tekjuliður er hola. Gyllta súlan sýnir 2026, lóðrétta strikið stöðuna 2025." }],
         haegri: [SKOR_TEKJUR] },
@@ -153,7 +152,7 @@ const sidur = [
         vinstri: [
           { t: "h2", texti: "Gjöldin: haldið fast um taumana" },
           { t: "p", texti: "Rekstrargjöld námu 547,7 m.kr. og hækkuðu um 4,3%, minna en verðlag. Stærsti liðurinn er viðhald og rekstur vallanna, 113,9 m.kr., og hækkaði hann aðeins um 3%." },
-          { t: "p", texti: "Ársverk voru um 28 og heildarlaunagreiðslur um 240 milljónir, sem er um 38% af tekjum. Veitingasalan veltir 105,8 m.kr. og stóð nánast nákvæmlega á núlli." },
+          { t: "p", texti: "Ársverk voru um 28 og heildarlaunagreiðslur um 240 milljónir, sem er um 38% af tekjum. Tekjur og gjöld veitingasölu voru á pari, eins og undanfarin ár." },
           STADREYNDIR_GJOLD],
         haegri: [SKOR_GJOLD] },
 
@@ -233,8 +232,8 @@ const sidur = [
       { t: "hluti", afast: true,
         vinstri: [
           { t: "h2", texti: "Tekjurnar: Hraunkot og Hvaleyrarvöllur slógu í gegn" },
-          { t: "p", texti: "Heildartekjur námu 632,4 m.kr. og hækkuðu um 63 milljónir. Félagsgjöld eru sem fyrr burðarásinn, um 41% teknanna, og hækkuðu um 12,5%. Í lok október voru félagar 2.367." },
-          { t: "p", texti: "Mesta stökkið var á æfingasvæðinu: tekjur Hraunkots jukust um 27%, og boltaleigan ein um 29%, úr 43,9 í 56,6 m.kr. Flatargjöld gesta á völlum Keilis hækkuðu um 31%, úr 31,9 í 41,7 m.kr. Íslandsmótið í golfi 2025 reyndist góð auglýsing fyrir Hvaleyrarvöll og fleiri kylfingar vildu spila völlinn í sumar." },
+          { t: "p", texti: "Heildartekjur námu 632,4 m.kr. og hækkuðu um 63 milljónir. Félagsgjöld eru sem fyrr um 40% tekna og hækkuðu um 12,5%, að mestu vegna fjölgunar á Sveinskotsvelli. Í lok október voru félagar 2.367." },
+          { t: "p", texti: "Mesta stökkið var á æfingasvæðinu: tekjur Hraunkots jukust um 27%, eða um 15 milljónir, og boltasalan ein stendur fyrir um 13 milljónum af aukningunni. Fleiri gestir og hærra verð skiluðu um 31% aukningu í flatargjöldum. Íslandsmótið í golfi 2025 reyndist góð auglýsing fyrir Hvaleyrarvöll og fleiri kylfingar vildu spila völlinn í sumar." },
           { t: "mynd", src: M + "islandsmot-ahorfendur.jpg", alt: "Fjöldi áhorfenda fylgist með kylfingi á flöt fyrir framan golfskálann á Íslandsmótinu 2025; sjórinn í baksýn.", texti: "Íslandsmótið í golfi 2025 dró fjölda áhorfenda á Hvaleyrarvöll" }],
         haegri: [SKOR_TEKJUR] },
 
@@ -242,7 +241,7 @@ const sidur = [
         vinstri: [
           { t: "h2", texti: "Gjöldin: haldið fast um taumana" },
           { t: "p", texti: "Rekstrargjöld námu 547,7 m.kr. og hækkuðu um 4,3%, minna en verðlag. Stærsti liðurinn er viðhald og rekstur vallanna, 113,9 m.kr., og hækkaði hann aðeins um 3%." },
-          { t: "p", texti: "Ársverk voru um 28 og heildarlaunagreiðslur um 240 milljónir, sem er um 38% af tekjum. Veitingasalan veltir 105,8 m.kr. og stóð nánast nákvæmlega á núlli." },
+          { t: "p", texti: "Ársverk voru um 28 og heildarlaunagreiðslur um 240 milljónir, sem er um 38% af tekjum. Tekjur og gjöld veitingasölu voru á pari, eins og undanfarin ár." },
           STADREYNDIR_GJOLD],
         haegri: [SKOR_GJOLD] },
 
