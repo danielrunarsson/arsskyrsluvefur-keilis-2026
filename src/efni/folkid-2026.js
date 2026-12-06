@@ -14,7 +14,7 @@ const sida = {
     // ───────── Haus ─────────
     { t: "hluti", snid: "hetja",
       vinstri: [
-        { t: "p", texti: "Golfklúbburinn Keilir er fyrst og fremst fólkið sem í honum starfar: stjórn, starfsfólk, þjálfarar, nefndarfólk og sjálfboðaliðar. Hér er sagt frá því hverjir héldu starfinu gangandi á starfsárinu 2026." },
+        { t: "p", texti: "Golfklúbburinn Keilir snýst fyrst og fremst um félagana og starfið, en starfsfólk og sjálfboðaliðar spila lykilhlutverk. Hér er sagt frá því hverjir héldu starfinu gangandi á starfsárinu 2026." },
         { t: "p", texti: "Félögum fjölgaði um **148** á árinu og voru **2.340** í lok starfsársins. Nær öll fjölgunin var á Sveinskotsvelli. Fyrir framlag allra sem lögðu hönd á plóg er klúbburinn þakklátur." }],
       haegri: [
         { t: "stigatafla", yfirskrift: "Keilir 2026", titill: "Fólkið í tölum, starfsárið 2026. Rauðu tölurnar sýna fjölgun á árinu, eins og skor undir pari; 415 bættust við á biðlistann.",
