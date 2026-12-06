@@ -528,12 +528,21 @@ const sidur = [
 
       { t: "hluti", blokkir: [
         { t: "h2", texti: "Keppnisferðir með landsliðum Íslands 2026" },
-        { t: "tafla", snid: "texti", titill: "Keppnisferðir með landsliðum Íslands 2026", dalkar: ["Mót", "Staður og tími", "Keilisfólk og árangur"], radir: [
-          ["Evrópumót pilta", "Spánn, 7.–11. júlí", "Óliver Elí Björnsson. Liðið varð í 10. sæti, einn besti árangur íslensks piltalandsliðs frá upphafi."],
-          ["Evrópumót stúlkna", "Sviss, 7.–11. júlí", "Guðrún Brá Björgvinsdóttir var þjálfari liðsins."],
-          ["European Young Masters", "Valencia, júlí", "Elva María (jafnt í 10. sæti), Halldór (41.) og Máni Freyr (54.). Þrír af fjórum keppendum Íslands komu úr Keili."],
-          ["Evrópumót einstaklinga 50+", "Kýpur, 11.–13. júní", "Þórdís Geirsdóttir og Ragnheiður Sigurðardóttir."],
-          ["Evrópumót kvennalandsliða 50+", "Búlgaría, september", "Þórdís Geirsdóttir og Ragnheiður Sigurðardóttir. Ísland varð í 16. sæti og Þórdís lék best í liðinu í höggleiknum."]] },
+        { t: "sveitir", samantekt: false, atridi: [
+          { flokkur: "Unglingalandslið", keppni: "Evrópumót pilta", stadur: "Spánn", dags: "7.–11. júlí", sveitir: [
+            { heiti: "Óliver Elí Björnsson", saeti: 10, merki: "Lið Íslands í 10. sæti", texti: "Einn besti árangur íslensks piltalandsliðs frá upphafi." }] },
+          { flokkur: "Unglingalandslið", keppni: "Evrópumót stúlkna", stadur: "Sviss", dags: "7.–11. júlí", sveitir: [
+            { heiti: "Guðrún Brá Björgvinsdóttir", merki: "Þjálfari liðsins" }] },
+          { flokkur: "Unglingalandslið", keppni: "European Young Masters", stadur: "Valencia", dags: "júlí", texti: "Þrír af fjórum keppendum Íslands komu úr Keili.", sveitir: [
+            { heiti: "Elva María Jónsdóttir", saeti: 10, merki: "Jöfn í 10. sæti" },
+            { heiti: "Halldór Jóhannsson", saeti: 41 },
+            { heiti: "Máni Freyr Vigfússon", saeti: 54 }] },
+          { flokkur: "Landslið 50 ára og eldri", keppni: "Evrópumót einstaklinga 50+", stadur: "Kýpur", dags: "11.–13. júní", sveitir: [
+            { heiti: "Þórdís Geirsdóttir" },
+            { heiti: "Ragnheiður Sigurðardóttir" }] },
+          { flokkur: "Landslið 50 ára og eldri", keppni: "Evrópumót kvennalandsliða 50+", stadur: "Búlgaría", dags: "september", texti: "Ísland varð í 16. sæti.", sveitir: [
+            { heiti: "Þórdís Geirsdóttir", texti: "Lék best í íslenska liðinu í höggleiknum." },
+            { heiti: "Ragnheiður Sigurðardóttir" }] }] },
         { t: "p", texti: "Óliver Elí lék auk þess fyrir lið meginlands Evrópu í Jacques Léglise Trophy (sjá Viðurkenningar og Íþróttafólk Hafnarfjarðar)." }] },
 
       { t: "hluti", snid: "dokkt", yfirmerking: "Háskólagolf",
@@ -573,37 +582,106 @@ const sidur = [
       { t: "hluti", blokkir: [
         { t: "h2", texti: "Hvaleyrarvöllur" },
         { t: "p", texti: "Heildarskor í höggum; þar sem skor var jafnt réðust sætin samkvæmt keppnisskilmálum, í umspili eða bráðabana." },
-        { t: "tafla", snid: "texti", titill: "Meistaramót Keilis 2026 á Hvaleyrarvelli", dalkar: ["Flokkur", "Keppendur", "1. sæti", "2. sæti", "3. sæti"], radir: [
-          ["Meistaraflokkur karla", "25", "Axel Bóasson 287", "Birgir Björn Magnússon 291", "Halldór Jóhannsson 293"],
-          ["Meistaraflokkur kvenna", "9", "Guðrún Birna Snæþórsdóttir 315", "Þórdís Geirsdóttir 315", "Tinna Alexía Harðardóttir 318"],
-          ["1. flokkur karla", "20", "Arnar Sigþórsson 315", "Haukur Ólafsson 319", "Haukur Jónsson 323"],
-          ["1. flokkur kvenna", "7", "Anna Snædís Sigmarsdóttir 329", "Margrét Berg Theodórsdóttir 346", "Lilja Guðríður Karlsdóttir 354"],
-          ["2. flokkur karla", "39", "Lárus Long 321", "Ármann Guðjón Valsson 327", "Hjalti Jóhannsson 334"],
-          ["2. flokkur kvenna", "15", "Þorbjörg Albertsdóttir 361", "Eva Harpa Loftsdóttir 369", "Margrét Sigmundsdóttir 373"],
-          ["3. flokkur karla", "32", "Aron Kristján Sigurjónsson 352", "Sigurgeir Hlíðar Sigurjónsson 353", "Guðmundur Ingi Karlsson 362"],
-          ["3. flokkur kvenna", "34", "Berglind Guðmundsdóttir 390", "Elísa Vigfúsdóttir 394", "Sólveig Kristjánsdóttir 394"],
-          ["4. flokkur karla", "28", "Logi Karlsson 282", "Rósant Már Torfason 283", "Gísli Vagn Jónsson 287"],
-          ["4. flokkur kvenna", "19", "Emílía Borgþórsdóttir 332", "Helga Huld Bjarnadóttir 333", "Svanhildur Karlsdóttir 337"],
-          ["50–64 ára karlar", "16", "Helgi Anton Eiríksson 308", "Halldór Ásgrímur Ingólfsson 315", "Björn Knútsson 316"],
-          ["65–74 ára karlar", "30", "Guðlaugur Georgsson 240", "Kristján V. Kristjánsson 244", "Jakob Már Böðvarsson 251"],
-          ["65–74 ára konur", "4", "Edda Jónasdóttir 319", "Edda Arnbjörnsdóttir 342", "Guðrún Bjarnadóttir 365"],
-          ["75 ára og eldri karlar", "16", "Arnór K. Guðmundsson 245", "Jóhannes Jón Gunnarsson 246", "Guðmundur Ágúst Guðmundsson 257"],
-          ["16–18 ára strákar", "3", "Viktor Tumi Valdimarsson 330", "Hákon Kemp 345", "–"],
-          ["16–18 ára stelpur", "2", "Kristín María Valsdóttir 322", "Fjóla Huld Daðadóttir 346", "–"],
-          ["13–15 ára strákar", "13", "Jón Ómar Sveinsson 314", "Arnar Freyr Jóhannsson 335", "Jakob Daði Gunnlaugsson 336"],
-          ["13–15 ára stelpur", "4", "Ester Ýr Ásgeirsdóttir 356", "Sólveig Arnardóttir 374", "Hrefna Líf Steinsdóttir 378"],
-          ["12 ára og yngri strákar", "5", "Sindri Freyr Eyþórsson 258", "Örvar Ingi Theodórsson 268", "Birkir Már Andrason 272"]] }] },
+        { t: "sveitir", snid: "thett", samantekt: false, atridi: [
+          { flokkur: "Meistaraflokkar", keppni: "Meistaraflokkur karla", stadur: "25 keppendur", sveitir: [
+            { heiti: "Axel Bóasson", saeti: 1, merki: "287 högg" },
+            { heiti: "Birgir Björn Magnússon", saeti: 2, merki: "291 högg" },
+            { heiti: "Halldór Jóhannsson", saeti: 3, merki: "293 högg" }] },
+          { flokkur: "Meistaraflokkar", keppni: "Meistaraflokkur kvenna", stadur: "9 keppendur", texti: "Guðrún Birna vann Þórdísi í þriggja holu umspili.", sveitir: [
+            { heiti: "Guðrún Birna Snæþórsdóttir", saeti: 1, merki: "315 högg" },
+            { heiti: "Þórdís Geirsdóttir", saeti: 2, merki: "315 högg" },
+            { heiti: "Tinna Alexía Harðardóttir", saeti: 3, merki: "318 högg" }] },
+          { flokkur: "Forgjafarflokkar", keppni: "1. flokkur karla", stadur: "20 keppendur", sveitir: [
+            { heiti: "Arnar Sigþórsson", saeti: 1, merki: "315 högg" },
+            { heiti: "Haukur Ólafsson", saeti: 2, merki: "319 högg" },
+            { heiti: "Haukur Jónsson", saeti: 3, merki: "323 högg" }] },
+          { flokkur: "Forgjafarflokkar", keppni: "1. flokkur kvenna", stadur: "7 keppendur", sveitir: [
+            { heiti: "Anna Snædís Sigmarsdóttir", saeti: 1, merki: "329 högg" },
+            { heiti: "Margrét Berg Theodórsdóttir", saeti: 2, merki: "346 högg" },
+            { heiti: "Lilja Guðríður Karlsdóttir", saeti: 3, merki: "354 högg" }] },
+          { flokkur: "Forgjafarflokkar", keppni: "2. flokkur karla", stadur: "39 keppendur", sveitir: [
+            { heiti: "Lárus Long", saeti: 1, merki: "321 högg" },
+            { heiti: "Ármann Guðjón Valsson", saeti: 2, merki: "327 högg" },
+            { heiti: "Hjalti Jóhannsson", saeti: 3, merki: "334 högg" }] },
+          { flokkur: "Forgjafarflokkar", keppni: "2. flokkur kvenna", stadur: "15 keppendur", sveitir: [
+            { heiti: "Þorbjörg Albertsdóttir", saeti: 1, merki: "361 högg" },
+            { heiti: "Eva Harpa Loftsdóttir", saeti: 2, merki: "369 högg" },
+            { heiti: "Margrét Sigmundsdóttir", saeti: 3, merki: "373 högg" }] },
+          { flokkur: "Forgjafarflokkar", keppni: "3. flokkur karla", stadur: "32 keppendur", sveitir: [
+            { heiti: "Aron Kristján Sigurjónsson", saeti: 1, merki: "352 högg" },
+            { heiti: "Sigurgeir Hlíðar Sigurjónsson", saeti: 2, merki: "353 högg" },
+            { heiti: "Guðmundur Ingi Karlsson", saeti: 3, merki: "362 högg" }] },
+          { flokkur: "Forgjafarflokkar", keppni: "3. flokkur kvenna", stadur: "34 keppendur", sveitir: [
+            { heiti: "Berglind Guðmundsdóttir", saeti: 1, merki: "390 högg" },
+            { heiti: "Elísa Vigfúsdóttir", saeti: 2, merki: "394 högg" },
+            { heiti: "Sólveig Kristjánsdóttir", saeti: 3, merki: "394 högg" }] },
+          { flokkur: "Forgjafarflokkar", keppni: "4. flokkur karla", stadur: "28 keppendur", sveitir: [
+            { heiti: "Logi Karlsson", saeti: 1, merki: "282 högg" },
+            { heiti: "Rósant Már Torfason", saeti: 2, merki: "283 högg" },
+            { heiti: "Gísli Vagn Jónsson", saeti: 3, merki: "287 högg" }] },
+          { flokkur: "Forgjafarflokkar", keppni: "4. flokkur kvenna", stadur: "19 keppendur", sveitir: [
+            { heiti: "Emílía Borgþórsdóttir", saeti: 1, merki: "332 högg" },
+            { heiti: "Helga Huld Bjarnadóttir", saeti: 2, merki: "333 högg" },
+            { heiti: "Svanhildur Karlsdóttir", saeti: 3, merki: "337 högg" }] },
+          { flokkur: "Eldri kylfingar", keppni: "50–64 ára karlar", stadur: "16 keppendur", sveitir: [
+            { heiti: "Helgi Anton Eiríksson", saeti: 1, merki: "308 högg" },
+            { heiti: "Halldór Ásgrímur Ingólfsson", saeti: 2, merki: "315 högg" },
+            { heiti: "Björn Knútsson", saeti: 3, merki: "316 högg" }] },
+          { flokkur: "Eldri kylfingar", keppni: "65–74 ára karlar", stadur: "30 keppendur", sveitir: [
+            { heiti: "Guðlaugur Georgsson", saeti: 1, merki: "240 högg" },
+            { heiti: "Kristján V. Kristjánsson", saeti: 2, merki: "244 högg" },
+            { heiti: "Jakob Már Böðvarsson", saeti: 3, merki: "251 högg" }] },
+          { flokkur: "Eldri kylfingar", keppni: "65–74 ára konur", stadur: "4 keppendur", sveitir: [
+            { heiti: "Edda Jónasdóttir", saeti: 1, merki: "319 högg" },
+            { heiti: "Edda Arnbjörnsdóttir", saeti: 2, merki: "342 högg" },
+            { heiti: "Guðrún Bjarnadóttir", saeti: 3, merki: "365 högg" }] },
+          { flokkur: "Eldri kylfingar", keppni: "75 ára og eldri karlar", stadur: "16 keppendur", sveitir: [
+            { heiti: "Arnór K. Guðmundsson", saeti: 1, merki: "245 högg" },
+            { heiti: "Jóhannes Jón Gunnarsson", saeti: 2, merki: "246 högg" },
+            { heiti: "Guðmundur Ágúst Guðmundsson", saeti: 3, merki: "257 högg" }] },
+          { flokkur: "Börn og unglingar", keppni: "16–18 ára strákar", stadur: "3 keppendur", sveitir: [
+            { heiti: "Viktor Tumi Valdimarsson", saeti: 1, merki: "330 högg" },
+            { heiti: "Hákon Kemp", saeti: 2, merki: "345 högg" }] },
+          { flokkur: "Börn og unglingar", keppni: "16–18 ára stelpur", stadur: "2 keppendur", sveitir: [
+            { heiti: "Kristín María Valsdóttir", saeti: 1, merki: "322 högg" },
+            { heiti: "Fjóla Huld Daðadóttir", saeti: 2, merki: "346 högg" }] },
+          { flokkur: "Börn og unglingar", keppni: "13–15 ára strákar", stadur: "13 keppendur", sveitir: [
+            { heiti: "Jón Ómar Sveinsson", saeti: 1, merki: "314 högg" },
+            { heiti: "Arnar Freyr Jóhannsson", saeti: 2, merki: "335 högg" },
+            { heiti: "Jakob Daði Gunnlaugsson", saeti: 3, merki: "336 högg" }] },
+          { flokkur: "Börn og unglingar", keppni: "13–15 ára stelpur", stadur: "4 keppendur", sveitir: [
+            { heiti: "Ester Ýr Ásgeirsdóttir", saeti: 1, merki: "356 högg" },
+            { heiti: "Sólveig Arnardóttir", saeti: 2, merki: "374 högg" },
+            { heiti: "Hrefna Líf Steinsdóttir", saeti: 3, merki: "378 högg" }] },
+          { flokkur: "Börn og unglingar", keppni: "12 ára og yngri strákar", stadur: "5 keppendur", sveitir: [
+            { heiti: "Sindri Freyr Eyþórsson", saeti: 1, merki: "258 högg" },
+            { heiti: "Örvar Ingi Theodórsson", saeti: 2, merki: "268 högg" },
+            { heiti: "Birkir Már Andrason", saeti: 3, merki: "272 högg" }] }] }] },
 
-      { t: "hluti", snid: "kort",
+      { t: "hluti",
         blokkir: [
           { t: "h2", texti: "Sveinskotsvöllur" },
-          { t: "tafla", snid: "texti", titill: "Meistaramót Keilis og Meistaramót barna 2026 á Sveinskotsvelli", dalkar: ["Mót og flokkur", "Keppendur", "1. sæti", "2. sæti", "3. sæti"], radir: [
-          ["Meistaramót barna – strákar 12 ára og yngri", "13", "Óttar Elí Friðbjörnsson 110", "Björn Ari Sigurðarson 116", "Hrólfur Bragi Sveinsson 116"],
-          ["Meistaramót barna – stelpur 12 ára og yngri", "4", "Þórunn Emma McGinley 118", "Kamilla Líf Guðjónsdóttir 133", "Snæfríður Ísold Baldursdóttir 140"],
-          ["Meistaramót barna – stelpur 13–15 ára", "1", "Viktóría Mörk Theodórsdóttir 128", "–", "–"],
-          ["Karlar, forgjöf 0–25", "1", "Guðjón Frímann Þórunnarson 125", "–", "–"],
-          ["Karlar, forgjöf 25,1–54", "3", "Sveinn Björnsson 129", "Hreiðar Gíslason 137", "Þorsteinn Ragnar Ingólfsson 156"],
-          ["Konur, forgjöf 25,1–54", "3", "Klara Jónsdóttir 144", "Elísa Ösp Hjálmarsdóttir 144", "Vigdís Edda Jónsdóttir 162"]] },
+          { t: "sveitir", snid: "thett", samantekt: false, atridi: [
+          { flokkur: "Meistaramót barna, 5.–7. júlí", keppni: "Strákar 12 ára og yngri", stadur: "13 keppendur", sveitir: [
+            { heiti: "Óttar Elí Friðbjörnsson", saeti: 1, merki: "110 högg" },
+            { heiti: "Björn Ari Sigurðarson", saeti: 2, merki: "116 högg" },
+            { heiti: "Hrólfur Bragi Sveinsson", saeti: 3, merki: "116 högg" }] },
+          { flokkur: "Meistaramót barna, 5.–7. júlí", keppni: "Stelpur 12 ára og yngri", stadur: "4 keppendur", sveitir: [
+            { heiti: "Þórunn Emma McGinley", saeti: 1, merki: "118 högg" },
+            { heiti: "Kamilla Líf Guðjónsdóttir", saeti: 2, merki: "133 högg" },
+            { heiti: "Snæfríður Ísold Baldursdóttir", saeti: 3, merki: "140 högg" }] },
+          { flokkur: "Meistaramót barna, 5.–7. júlí", keppni: "Stelpur 13–15 ára", stadur: "1 keppandi", sveitir: [
+            { heiti: "Viktóría Mörk Theodórsdóttir", saeti: 1, merki: "128 högg" }] },
+          { flokkur: "Meistaramót Keilis á Sveinskotsvelli, 9.–11. júlí", keppni: "Karlar, forgjöf 0–25", stadur: "1 keppandi", sveitir: [
+            { heiti: "Guðjón Frímann Þórunnarson", saeti: 1, merki: "125 högg" }] },
+          { flokkur: "Meistaramót Keilis á Sveinskotsvelli, 9.–11. júlí", keppni: "Karlar, forgjöf 25,1–54", stadur: "3 keppendur", sveitir: [
+            { heiti: "Sveinn Björnsson", saeti: 1, merki: "129 högg" },
+            { heiti: "Hreiðar Gíslason", saeti: 2, merki: "137 högg" },
+            { heiti: "Þorsteinn Ragnar Ingólfsson", saeti: 3, merki: "156 högg" }] },
+          { flokkur: "Meistaramót Keilis á Sveinskotsvelli, 9.–11. júlí", keppni: "Konur, forgjöf 25,1–54", stadur: "3 keppendur", sveitir: [
+            { heiti: "Klara Jónsdóttir", saeti: 1, merki: "144 högg" },
+            { heiti: "Elísa Ösp Hjálmarsdóttir", saeti: 2, merki: "144 högg" },
+            { heiti: "Vigdís Edda Jónsdóttir", saeti: 3, merki: "162 högg" }] }] },
           { t: "p", texti: "Enginn keppti í flokkum 50–64 ára kvenna og 75 ára og eldri kvenna. Eini keppandinn í flokki 12 ára og yngri stelpna á Hvaleyrarvelli hætti leik." }] },
 
       fotur(),
@@ -626,20 +704,22 @@ const sidur = [
 
       { t: "hluti", blokkir: [
         { t: "h2", texti: "Þjálfarateymið" },
-        { t: "tafla", snid: "texti", titill: "Þjálfarateymi Keilis 2026", dalkar: ["Nafn", "Hlutverk", "Menntun"], radir: [
-          ["Birgir Björn Magnússon", "Íþróttastjóri", "Þjálfaranámskeið ÍSÍ 2. stig, meistarapróf í hagfræði"],
-          ["Axel Bóasson", "Afreks- og yfirþjálfari", "PGA golfkennari"],
-          ["Karen Sævarsdóttir", "Golfkennari", "LPGA golfkennari"],
-          ["Gunnar Geir Gústafsson", "Golfkennari", "PGA golfkennari"],
-          ["Ísak Jasonarson", "Golfkennari", "PGA golfkennari"],
-          ["Helga Lind Þóreyjardóttir", "Leiðbeinandi", "PGA leiðbeinandi"],
-          ["Hjalti Jóhannsson", "Aðstoðarþjálfari", "Þjálfaranámskeið ÍSÍ 2. stig"],
-          ["Svanberg Addi Stefánsson", "Þjálfari", "Þjálfaranámskeið ÍSÍ 1. stig"],
-          ["Víkingur Óli Eyjólfsson", "Aðstoðarþjálfari", "Þjálfaranámskeið ÍSÍ 1. stig"],
-          ["Viktor Tumi Valdimarsson", "Aðstoðarþjálfari", "Þjálfaranámskeið ÍSÍ 1. stig"],
-          ["Sigurást Júlía Arnarsdóttir", "Aðstoðarþjálfari", "Meistaraflokkskylfingur"],
-          ["Kristín María Valsdóttir", "Leiðbeinandi", "Afrekskylfingur"]] },
+        { t: "folk", snid: "spjold", titill: "Þjálfarateymi Keilis 2026", atridi: [
+          { nafn: "Birgir Björn Magnússon", hlutverk: "Íþróttastjóri", texti: "Þjálfaranámskeið ÍSÍ 2. stig, meistarapróf í hagfræði" },
+          { nafn: "Axel Bóasson", hlutverk: "Afreks- og yfirþjálfari", texti: "PGA golfkennari" },
+          { nafn: "Karen Sævarsdóttir", hlutverk: "Golfkennari", texti: "LPGA golfkennari" },
+          { nafn: "Gunnar Geir Gústafsson", hlutverk: "Golfkennari", texti: "PGA golfkennari" },
+          { nafn: "Ísak Jasonarson", hlutverk: "Golfkennari", texti: "PGA golfkennari" },
+          { nafn: "Helga Lind Þóreyjardóttir", hlutverk: "Leiðbeinandi", texti: "PGA leiðbeinandi" },
+          { nafn: "Hjalti Jóhannsson", hlutverk: "Aðstoðarþjálfari", texti: "Þjálfaranámskeið ÍSÍ 2. stig" },
+          { nafn: "Svanberg Addi Stefánsson", hlutverk: "Þjálfari", texti: "Þjálfaranámskeið ÍSÍ 1. stig" },
+          { nafn: "Víkingur Óli Eyjólfsson", hlutverk: "Aðstoðarþjálfari", texti: "Þjálfaranámskeið ÍSÍ 1. stig" },
+          { nafn: "Viktor Tumi Valdimarsson", hlutverk: "Aðstoðarþjálfari", texti: "Þjálfaranámskeið ÍSÍ 1. stig" },
+          { nafn: "Sigurást Júlía Arnarsdóttir", hlutverk: "Aðstoðarþjálfari", texti: "Meistaraflokkskylfingur" },
+          { nafn: "Kristín María Valsdóttir", hlutverk: "Leiðbeinandi", texti: "Afrekskylfingur" }] },
         { t: "p", texti: "Tíu af tólf í þjálfarateyminu eru með PGA- eða ÍSÍ-menntun (83%). Markmiðið er að allir í teyminu ljúki að minnsta kosti Þjálfaranámskeiði ÍSÍ 1. stigi." }] },
+
+      { t: "mynd", breidd: "full", stada: "center 60%", src: M + "aefing-a-vellinum.jpg", alt: "Börn með golfkylfur og poka á æfingu á grasi undir skýjuðum himni; þjálfari í dökkum fötum gengur á milli þeirra og Hafnarfjörður er í baksýn.", texti: "Æfing hjá börnum í Keili; Hafnarfjörður í baksýn. Mynd: Keilir" },
 
       { t: "hluti", snid: "dokkt", yfirmerking: "Forvarnir",
         blokkir: [
@@ -661,20 +741,22 @@ const sidur = [
             "Hefur foreldraráð undir sér: formaður foreldraráðs situr nefndarfundi, fundargerðir ráðsins berast nefndinni og þangað fer endurgjöf frá æfingahópum.",
             "Fjallar um tillögur um aukin útgjöld í íþróttastarfinu."] }],
         haegri: [
-          { t: "tafla", snid: "texti", titill: "Íþróttanefnd Keilis 2026", dalkar: ["Nefndarmaður", "Hlutverk", "Situr 2026"], radir: [
-          ["Lilja G. Karlsdóttir", "Stjórnarmaður, formaður nefndarinnar", "Já, formaður"],
-          ["Birgir Björn Magnússon", "Íþróttastjóri Keilis", "Já"],
-          ["Ólafur Þór Ágústsson", "Framkvæmdastjóri Keilis", "Já"],
-          ["Sveinn Sigurbergsson", "Stjórnarmaður", "Já"],
-          ["Karen Ósk Lárusdóttir", "Tengiliður foreldraráðs", "Já, fulltrúi foreldraráðs"],
-          ["Svanberg Addi Stefánsson", "Forsvarsmaður iðkenda 19–25 ára", "Já, tengiliður meistaraflokks, 1. flokks og þjálfara"]] }] },
+          { t: "folk", snid: "spjold", titill: "Íþróttanefnd Keilis 2026", atridi: [
+            { nafn: "Lilja G. Karlsdóttir", hlutverk: "Stjórnarmaður", merki: "Formaður" },
+            { nafn: "Birgir Björn Magnússon", hlutverk: "Íþróttastjóri Keilis" },
+            { nafn: "Ólafur Þór Ágústsson", hlutverk: "Framkvæmdastjóri Keilis" },
+            { nafn: "Sveinn Sigurbergsson", hlutverk: "Stjórnarmaður" },
+            { nafn: "Karen Ósk Lárusdóttir", hlutverk: "Fulltrúi foreldraráðs" },
+            { nafn: "Svanberg Addi Stefánsson", hlutverk: "Forsvarsmaður iðkenda 19–25 ára", texti: "Tengiliður meistaraflokks, 1. flokks og þjálfara" }] }] },
 
-      { t: "hluti", snid: "kort",
-        blokkir: [
+      { t: "hluti", afast: true, jafnt: true,
+        vinstri: [
           { t: "h2", texti: "Foreldraráð" },
           { t: "p", texti: "Foreldraráð Keilis 2026: Birgir Björn Magnússon íþróttastjóri og ritari, Karen Ósk Lárusdóttir (formaður 2026–2027), Ingibjörg Sveinsdóttir, Guðvarður Björgvin Ólafsson, Guðmundur Valgeir Gunnarsson, Gunnar Þór Sigurjónsson, Elva Rut Sigmarsdóttir og Símon Örn Birgisson. Elva Rut og Símon Örn komu ný inn í ráðið í haust." },
           { t: "p", texti: "Fyrsti fundur nýs foreldraráðs var haldinn 10. nóvember í Sælakoti. Ráðið fundar sex sinnum yfir tímabilið, í Sælakoti eða á Teams, og stærstu verkefni vetrarins eru happdrætti í janúar, æfingaferðin til Spánar, hópefli í apríl og sveitakeppnirnar. Æfingahópar fengu tengiliði úr foreldraráðinu og foreldrar skiptu með sér fjáröflunum: happdrætti, kúlutínslu, tiltekt í Hraunkoti og sölu á Norðanfiski fyrir jól." },
-          { t: "p", texti: "Í mati á síðasta tímabili voru foreldrar ánægðir með mótaskrár, hópefli og fyrirkomulag keppnisferða, en óskuðu eftir skýrari viðmiðum um val í sveitakeppnir og bentu á að hópeflið hefði mátt vera fyrr á tímabilinu." }] },
+          { t: "p", texti: "Í mati á síðasta tímabili voru foreldrar ánægðir með mótaskrár, hópefli og fyrirkomulag keppnisferða, en óskuðu eftir skýrari viðmiðum um val í sveitakeppnir og bentu á að hópeflið hefði mátt vera fyrr á tímabilinu." }],
+        haegri: [
+          { t: "mynd", src: M + "thjalfari-med-bornum.jpg", alt: "Þjálfari í svartri úlpu beygir sig yfir borð og afhendir tveimur ungum börnum gjafir innanhúss á gervigrasi; fleiri krakkar bíða við vegginn og sitja á gólfinu.", texti: "Ungir iðkendur fá glaðning frá þjálfurum á viðburði í barna- og unglingastarfinu. Mynd: Keilir" }] },
 
       fotur(),
     ]
