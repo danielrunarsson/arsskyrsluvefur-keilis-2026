@@ -92,7 +92,7 @@ const sida = {
         { t: "p", texti: "Fyrsta skóflustungan að stækkun golfskálans var tekin 30. september, en samningur um framkvæmdina við Hafnarfjarðarbæ var undirritaður síðastliðið vor. Á aðalfundi í fyrra veittu félagar stjórninni umboð til að halda viðræðunum áfram, og nú er verkið hafið. Jarðvegsframkvæmdum er lokið og nýlega var skrifað undir verksamning við VEH ehf. um uppsteypuna, sem verður skilað í maí á næsta ári." },
         { t: "p", texti: "Kostnaðaráætlun er 583 milljónir króna. Bærinn greiðir 80%, og hlutur Keilis er 20%, eða um 117 milljónir. Framlag bæjarins dreifist á árin fram til 2029 en í millitíðinni þarf Keilir að fjármagna verkefnið, þar sem reiknað er með að því ljúki vorið 2028." }],
       haegri: [
-        { t: "mynd", src: I + "framkvaemdir-golfskali.jpg", alt: "Loftmynd af golfskála Keilis og bílastæði; grafa og jarðrask við skálann þar sem stækkunin hefst.", texti: "Framkvæmdir við stækkun golfskálans hafnar, 6. október. Mynd: keilir.is" }],
+        { t: "myndband", src: "/myndbond/staekkun-golfskala.mp4", poster: "/myndbond/staekkun-golfskala.webp", texti: "Stækkun golfskálans: hvaðan við komum, hvert við stefnum og hvenær. Myndbandið er án hljóðs; textinn birtist á skjánum." }],
       eftir: [
         { t: "skref", atridi: [
           { tala: "Samningur", texti: "við Hafnarfjarðarbæ undirritaður vorið 2026", lokid: true },
