@@ -2,7 +2,8 @@
 // leiknir hringir, félagsstarf, skýrsla vallarstjóra, viðhorfskönnun, leikhraði).
 // Sér skrá svo forsíðan rekist ekki á aðrar breytingar í efnisskránni; hún er flutt inn í efni-2025.js
 // (`forsida: forsida2026`). Sama líkan og áður – sjá README „Hvar efnið býr“.
-// Tölur: hagnaður 63,1 (25,9) og tekjur 632,4 (569,3) m.kr. úr fjarmal-2026.js; félagar 2.340 (2.192) úr
+// Rekstrartölur (hagnaður, tekjur) eru vísvitandi ekki á forsíðunni – þær eru í ársreikningnum.
+// Tölur: iðkendur 246 og einkunn 4,3 úr avarp-2026.js; félagar 2.340 (2.192) úr
 // avarp-2026.js; hringir úr hringir-2026.js (Hvaleyri 31.939 til 10. nóv., Sveinskot 17.435 til 25. nóv.).
 // Stuðningsaðilar: listinn frá 2025 þar til listi fyrir 2026 berst.
 
@@ -14,20 +15,20 @@ export default {
   efnisar: "2026",
   fyrirsogn: "Ár|",
   fyrirsognSkaletrun: "metanna",
-  inngangur: "Besta rekstrarniðurstaða í sögu Keilis, sex Íslandsmeistaratitlar, sigur á einu sterkasta unglingamóti heims og hæsta einkunn Hvaleyrarvallar frá upphafi. Og framkvæmdir við stækkun golfskálans eru hafnar.",
+  inngangur: "Sex Íslandsmeistaratitlar, sigur á einu sterkasta unglingamóti heims, fleiri félagar en nokkru sinni og hæsta einkunn Hvaleyrarvallar frá upphafi. Og framkvæmdir við stækkun golfskálans eru hafnar.",
   mynd: F + "hvaleyrin-ur-lofti.jpg",
   myndAlt: "Hvaleyrin úr lofti: völlurinn á nesinu umkringdur sjó og byggð Hafnarfjarðar fyrir ofan.",
   myndatexti: "Hvaleyrarvöllur úr lofti. Völlurinn var opinn í 177 daga, frá 18. maí til 10. nóvember.",
   lykiltolur: [
-    { tala: "63,1", texti: "mkr. hagnaður ársins", breyting: "+144% milli ára" },
-    { tala: "632,4", texti: "mkr. í tekjur", breyting: "+11% milli ára" },
+    { tala: "6", texti: "Íslandsmeistaratitlar", breyting: "í einstaklingskeppni" },
     { tala: "31.939", texti: "hringir á Hvaleyrarvelli", breyting: "og 17.435 á Sveinskotsvelli" },
     { tala: "2.340", texti: "félagar í árslok", breyting: "+148 á árinu" },
-    { tala: "6", texti: "Íslandsmeistaratitlar", breyting: "í einstaklingskeppni" }
+    { tala: "246", texti: "iðkendur á æfingum", breyting: "+16 á árinu" },
+    { tala: "4,3", texti: "einkunn Hvaleyrarvallar", breyting: "af 5, sú hæsta frá upphafi" },
   ],
   greinar: [
     { kicker: "Íþróttastarf", titill: "Fyrstur Íslendinga til að vinna Boys' Amateur", texti: "Óliver Elí Björnsson vann R&A Boys' Amateur Championship á Gailes Links á 37. holu, fyrstur Íslendinga í sögu mótsins sem hefur verið haldið frá 1921. Viku síðar lék hann fyrir lið meginlands Evrópu.", mynd: I + "oliver-eli-bikar.jpg", alt: "Óliver Elí Björnsson í rauðri pólóskyrtu krýpur á golfvelli við hlið stórs silfurbikars.", slug: "arangur" },
-    { kicker: "Framkvæmdir", titill: "Golfskálinn stækkar", texti: "Fyrsta skóflustungan var tekin 30. september. Kostnaðaráætlun er 583 milljónir króna; Hafnarfjarðarbær greiðir 80% og Keilir 20%. Áætlað er að verkinu ljúki vorið 2028.", mynd: I + "framkvaemdir-golfskali.jpg", alt: "Loftmynd af golfskála Keilis og bílastæði; grafa og jarðrask við skálann þar sem stækkunin hefst.", slug: "avarp" },
+    { kicker: "Framkvæmdir", titill: "Golfskálinn stækkar", texti: "Fyrsta skóflustungan var tekin 30. september og stækkaður golfskáli á að vera tilbúinn vorið 2028. Verkið er unnið í samstarfi við Hafnarfjarðarbæ, sem ber stærstan hluta kostnaðarins.", mynd: I + "framkvaemdir-golfskali.jpg", alt: "Loftmynd af golfskála Keilis og bílastæði; grafa og jarðrask við skálann þar sem stækkunin hefst.", slug: "avarp" },
     { kicker: "Vellirnir", titill: "Hvaleyrarvöllur aldrei fengið betri einkunn", texti: "Félagsmenn gáfu Hvaleyrarvelli 4,3 af 5 og flötunum 4,7, hæstu einkunnir frá upphafi. TagMarshal veitti Keili jafnframt gullviðurkenningu fyrir leikhraða og skipulag á vellinum.", mynd: F + "hraunbrautir-ur-lofti.jpg", alt: "Loftmynd af brautum og flötum sem liðast um mosavaxið hraun meðfram ströndinni; Hafnarfjörður í baksýn.", slug: "vidhorfskannanir" }
   ],
   // Tímalína golfársins á forsíðu (dags, titill, texti, valkvætt: tala + taliTexti, mynd + alt, slug).
