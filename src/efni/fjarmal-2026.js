@@ -89,6 +89,23 @@ const AAETLUN_2027 = { t: "tafla", titill: "Raun 2026 og áætlun 2027, m.kr.", 
 const ARASULUR = {
   vinstri: [
     { t: "h3", texti: "Tekjur, m.kr." },
+    { t: "arasulur", titill: "Tekjur 2016–2026, m.kr.", skyring: false, atridi: [
+      { ar: "2016", gildi: "208,1" }, { ar: "2017", gildi: "217,8" }, { ar: "2018", gildi: "217,1" }, { ar: "2019", gildi: "247,0" },
+      { ar: "2020", gildi: "264,7" }, { ar: "2021", gildi: "293,2" }, { ar: "2022", gildi: "324,6" }, { ar: "2023", gildi: "408,9" },
+      { ar: "2024", gildi: "474,8" }, { ar: "2025", gildi: "569,3" }, { ar: "2026", gildi: "632,4", aherslu: true }] }],
+  haegri: [
+    { t: "h3", texti: "Hagnaður ársins, m.kr." },
+    { t: "arasulur", titill: "Hagnaður 2016–2026, m.kr.", skyring: false, atridi: [
+      { ar: "2016", gildi: "4,3" }, { ar: "2017", gildi: "0,4" }, { ar: "2018", gildi: "−5,8" }, { ar: "2019", gildi: "2,3" },
+      { ar: "2020", gildi: "12,1" }, { ar: "2021", gildi: "8,1" }, { ar: "2022", gildi: "17,5" }, { ar: "2023", gildi: "8,9" },
+      { ar: "2024", gildi: "10,4" }, { ar: "2025", gildi: "25,9" }, { ar: "2026", gildi: "63,1", aherslu: true }] }],
+  eftir: [{ t: "skyring", atridi: [{ heiti: "Fyrri ár", gerd: "fyrri" }, { heiti: "2026", gerd: "sula" }] }],
+};
+
+// Sama graf með áætlun 2027, aðeins á áætlunarsíðunni
+const ARASULUR_AAETLUN = {
+  vinstri: [
+    { t: "h3", texti: "Tekjur, m.kr." },
     { t: "arasulur", titill: "Tekjur 2016–2026 og áætlun 2027, m.kr.", skyring: false, atridi: [
       { ar: "2016", gildi: "208,1" }, { ar: "2017", gildi: "217,8" }, { ar: "2018", gildi: "217,1" }, { ar: "2019", gildi: "247,0" },
       { ar: "2020", gildi: "264,7" }, { ar: "2021", gildi: "293,2" }, { ar: "2022", gildi: "324,6" }, { ar: "2023", gildi: "408,9" },
@@ -139,6 +156,13 @@ const sidur = [
           { heiti: "Handbært fé í árslok", tala: "31,3", texti: "var 1,6 í fyrra" }] },
         { t: "p", texti: "Allar fjárhæðir í milljónum króna (m.kr.). Breyting miðast við rekstrarárið 2025. EBITDA = hagnaður fyrir fjármagnsliði og afskriftir." }] },
 
+      { t: "hluti", afast: true, kort: true,
+        vinstri: [
+          { t: "h2", texti: "Betur en áætlað" },
+          { t: "p", texti: "Fjárhagsáætlun ársins gerði ráð fyrir 37,8 m.kr. hagnaði. Niðurstaðan varð 25,3 milljónum betri. Tekjurnar urðu 23,6 m.kr. hærri en áætlað var, einkum félagsgjöld, flatargjöld og Hraunkot, en gjöldin 4,4 m.kr. lægri." },
+          { t: "p", texti: "EBITDA-hlutfallið, sem sýnir hve stór hluti teknanna verður eftir þegar daglegur rekstur hefur verið greiddur, fór úr 7,8% í 13,4%." }],
+        haegri: [AAETLUN_RAUN] },
+
       { t: "hluti", afast: true,
         vinstri: [
           { t: "h2", texti: "Tekjurnar: Hraunkot og Hvaleyrarvöllur slógu í gegn" },
@@ -174,13 +198,6 @@ const sidur = [
           { t: "h3", texti: "Langtímalán" },
           LAN] },
 
-      { t: "hluti", afast: true, kort: true,
-        vinstri: [
-          { t: "h2", texti: "Betur en áætlað" },
-          { t: "p", texti: "Fjárhagsáætlun ársins gerði ráð fyrir 37,8 m.kr. hagnaði. Niðurstaðan varð 25,3 milljónum betri. Tekjurnar urðu 23,6 m.kr. hærri en áætlað var, einkum félagsgjöld, flatargjöld og Hraunkot, en gjöldin 4,4 m.kr. lægri." },
-          { t: "p", texti: "EBITDA-hlutfallið, sem sýnir hve stór hluti teknanna verður eftir þegar daglegur rekstur hefur verið greiddur, fór úr 7,8% í 13,4%." }],
-        haegri: [AAETLUN_RAUN] },
-
       { t: "myndir", snid: "threnna", atridi: [
         { src: M + "glompuhogg.jpg", alt: "Kylfingur slær úr glompu svo sandurinn þyrlast upp." },
         { src: M + "ahorfendur-vid-grjotgard.jpg", alt: "Áhorfendur fylgja kylfingum eftir braut við grjótgarðinn á Íslandsmótinu 2025, séð úr lofti." },
@@ -192,15 +209,6 @@ const sidur = [
           { t: "p", texti: "Frá 2016 hafa tekjur Keilis þrefaldast, úr 208 í 632 m.kr., samhliða fjölgun félaga, veitingasölunnar sem kom inn í rekstur klúbbsins 2023 og vexti Hraunkots. EBITDA ársins, 84,7 m.kr., er sú hæsta í krónum talið í yfirliti klúbbsins sem nær aftur til 2004." }],
         ...ARASULUR },
 
-      { t: "hluti", kort: true,
-        vinstri: [
-          { t: "h2", texti: "Áætlun 2027: varfærnari vöxtur" },
-          { t: "p", texti: "Fjárhagsáætlun næsta árs gerir ráð fyrir 669,2 m.kr. tekjum, 5,8% aukningu, og að gjöldin hækki um 7,2% í 586,9 m.kr. Áætlaður hagnaður er 55,6 m.kr." },
-          { t: "p", texti: "Félagsgjöld eiga að skila 284,2 m.kr. Á gjaldahliðinni vegur þyngst að viðhald og rekstur vallanna hækkar um 15,5% í 131,5 m.kr. Vaxtagjöld hækka úr 9,5 í 14,7 m.kr. vegna nýrra lána, og mótatekjur eru áætlaðar varlega, 15,8 m.kr." },
-          { t: "p", texti: "Sjóðsstaðan verður þrengst í desember 2026, áður en 150 m.kr. greiðsla Hafnarfjarðarbæjar vegna golfskálans berst í febrúar 2027. Yfirdráttarheimildir duga til að brúa það bil. Fjárfestingaráætlun 2027 er enn í vinnslu." }],
-        haegri: [AAETLUN_2027] },
-
-      GOLFSKALI,
       { t: "mynd", breidd: "full", stada: "center 40%", src: M + "hraun-og-sjor.jpg", alt: "Flöt með glompu handan við grýtt hraun á Hvaleyrarvelli undir heiðum himni." },
       FOTUR
     ]
@@ -228,22 +236,6 @@ const sidur = [
           { heiti: "Hagnaður ársins", tala: "63,1", breyting: "+143,4%", texti: "frá 2025" },
           { heiti: "EBITDA-hlutfall", tala: "13,4%", texti: "var 7,8%" }] },
         { t: "p", texti: "Allar fjárhæðir í milljónum króna (m.kr.). Breyting miðast við rekstrarárið 2025." }] },
-
-      { t: "hluti", afast: true,
-        vinstri: [
-          { t: "h2", texti: "Tekjurnar: Hraunkot og Hvaleyrarvöllur slógu í gegn" },
-          { t: "p", texti: "Heildartekjur námu 632,4 m.kr. og hækkuðu um 63 milljónir. Félagsgjöld eru sem fyrr um 40% tekna og hækkuðu um 12,5%, að mestu vegna fjölgunar á Sveinskotsvelli. Í lok október voru félagar 2.367." },
-          { t: "p", texti: "Mesta stökkið var á æfingasvæðinu: tekjur Hraunkots jukust um 27%, eða um 15 milljónir, og boltasalan ein stendur fyrir um 13 milljónum af aukningunni. Fleiri gestir og hærra verð skiluðu um 31% aukningu í flatargjöldum. Íslandsmótið í golfi 2025 reyndist góð auglýsing fyrir Hvaleyrarvöll og fleiri kylfingar vildu spila völlinn í sumar." },
-          { t: "mynd", src: M + "islandsmot-flot-tjorn.jpg", alt: "Kylfingar á flöt fyrir framan golfskálann á Íslandsmótinu 2025; fjöldi áhorfenda í brekkunni og tjörn í forgrunni.", texti: "Íslandsmótið í golfi 2025 dró fjölda áhorfenda á Hvaleyrarvöll" }],
-        haegri: [SKOR_TEKJUR] },
-
-      { t: "hluti", afast: true,
-        vinstri: [
-          { t: "h2", texti: "Gjöldin: haldið fast um taumana" },
-          { t: "p", texti: "Rekstrargjöld námu 547,7 m.kr. og hækkuðu um 4,3%, minna en verðlag. Stærsti liðurinn er viðhald og rekstur vallanna, 113,9 m.kr., og hækkaði hann aðeins um 3%." },
-          { t: "p", texti: "Ársverk voru um 28 og heildarlaunagreiðslur um 240 milljónir, sem er um 38% af tekjum. Tekjur og gjöld veitingasölu voru á pari, eins og undanfarin ár." },
-          STADREYNDIR_GJOLD],
-        haegri: [SKOR_GJOLD] },
 
       { t: "mynd", breidd: "full", src: M + "16-hola-kvold.jpg", stada: "center 40%", alt: "Braut og glompa á Hvaleyrarvelli í kvöldsól; sjórinn við sjóndeildarhring." },
 
@@ -448,7 +440,7 @@ const sidur = [
         blokkir: [
           { t: "h2", texti: "Áætlunin í samhengi" },
           { t: "p", texti: "Tekjur Keilis hafa þrefaldast frá 2016. Áætlun 2027 gerir ráð fyrir áframhaldandi vexti teknanna, en hagnaðurinn verður nokkru minni en metárið 2026." }],
-        ...ARASULUR },
+        ...ARASULUR_AAETLUN },
 
       GOLFSKALI,
       { t: "mynd", breidd: "full", stada: "center 40%", src: M + "flot-vid-solsetur.jpg", alt: "Flöt á Hvaleyrarvelli við sólsetur undir dramatískum skýjum." },
