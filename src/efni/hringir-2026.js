@@ -108,7 +108,7 @@ const sida = {
     // ───────── Ráshóparnir ─────────
     { t: "hluti", afast: true,
       vinstri: [
-        { t: "h2", texti: "Hvaleyrin óbókuð, Sveinskot hálftómt" },
+        { t: "h2", texti: "Fullir ráshópar á Hvaleyri, fámennir á Sveinskoti" },
         { t: "p", texti: "Vellirnir tveir hafa hvor sitt verkefni. Á Hvaleyri fer bókaður ráshópur að jafnaði út með **3,25 kylfinga** og aðeins fjórðungur ráshópa fer með einn eða tvo. Svigrúmið þar liggur í ráshópum sem enginn bókaði, aðallega snemma morguns og seint á kvöldin." },
         { t: "p", texti: "Á Sveinskoti fara **62% bókaðra ráshópa** út með einn eða tvo kylfinga og meðaltalið er 2,33 af fjórum. Það hefur samt batnað mikið, því árið 2024 var hlutfallið 80%. Virka daga er Sveinskot kvöldvöllur, en um helgar fyllist hann á morgnana." },
         { t: "p", texti: "Ef kylfingarnir á Sveinskoti í sumar hefðu farið út þrír saman hefðu **1.646 ráshópar** losnað án þess að nokkur spilaði minna." }],
