@@ -73,18 +73,42 @@ const AAETLUN_RAUN = { t: "tafla", titill: "Áætlun og niðurstaða 2026, m.kr.
   ["Afskriftir og fjármagnsliðir", "19,0", "21,6", "+2,6"],
   { c: ["Hagnaður ársins", "37,8", "63,1", "+25,3"], samtala: true }] };
 
-const AAETLUN_2027 = { t: "tafla", titill: "Raun 2026 og áætlun 2027, m.kr.", dalkar: ["m.kr.", "Raun 2026", "Áætlun 2027", "Br."], radir: [
-  ["Félagsgjöld", "256,5", "284,2", "+10,8%"],
-  ["Veitingasala, tekjur", "105,8", "113,2", "+7,0%"],
-  ["Æfingasvæði, tekjur", "70,2", "71,2", "+1,4%"],
-  ["Mótatekjur", "23,1", "15,8", "−31,6%"],
-  { c: ["Tekjur samtals", "632,4", "669,2", "+5,8%"], feitt: true },
-  ["Viðhald og rekstur valla", "113,9", "131,5", "+15,5%"],
-  ["Stjórnunarkostnaður", "64,1", "69,6", "+8,6%"],
-  { c: ["Gjöld samtals", "547,7", "586,9", "+7,2%"], feitt: true },
-  ["EBITDA", "84,7", "82,3", "−2,8%"],
-  ["Vaxtagjöld", "9,5", "14,7", "+54,7%"],
-  { c: ["Hagnaður ársins", "63,1", "55,6", "−11,9%"], samtala: true }] };
+// Áætlun 2027 með sömu uppstillingu og rekstrarreikningurinn í krónum (heimild: stjórnarfundur 18. nóv. 2026, bls. 27, 32–33).
+// Raun 2026 úr ársreikningi; mismunur eins og í áætluninni nema þar sem raun 2026 víkur frá (styrkir og þjálfun, verslun).
+const AAETLUN_DALKAR = ["m.kr.", "Áætlun 2027", "Raun 2026", "Mismunur", "%"];
+const AAETLUN_2027 = { t: "tafla", titill: "Samantekinn rekstur: áætlun 2027 og raun 2026, m.kr.", dalkar: AAETLUN_DALKAR, radir: [
+  ["Rekstrartekjur samtals", "669,2", "632,4", "+36,7", "6%"],
+  ["Rekstrargjöld samtals", "586,9", "547,7", "+39,2", "7%"],
+  { c: ["Hagnaður fyrir afskriftir og fjármagnsliði", "82,3", "84,7", "−2,4", "−3%"], feitt: true },
+  ["Afskriftir og fjármagnsliðir samtals", "−26,8", "−21,6", "−5,1", "−24%"],
+  { c: ["Hagnaður ársins", "55,6", "63,1", "−7,6", "−12%"], samtala: true }] };
+
+const AAETLUN_2027_TEKJUR = { t: "tafla", titill: "Rekstrartekjur: áætlun 2027 og raun 2026, m.kr.", dalkar: AAETLUN_DALKAR, radir: [
+  ["Félagsgjöld", "284,2", "256,5", "+27,8", "11%"],
+  ["Flatargjöld", "43,2", "41,7", "+1,5", "3%"],
+  ["Mótatekjur", "15,8", "23,1", "−7,3", "−32%"],
+  ["Styrkir og framlög", "42,6", "40,9", "+1,8", "4%"],
+  ["Tekjur æfingasvæðis", "71,2", "70,2", "+1,0", "1%"],
+  ["Tekjur verslunar / þjónustuver", "16,7", "15,1", "+1,5", "10%"],
+  ["Tekjur veitingasölu", "113,2", "105,8", "+7,4", "7%"],
+  ["Seld þjónusta", "49,2", "47,8", "+1,4", "3%"],
+  ["Aðrar tekjur", "33,1", "31,4", "+1,7", "5%"],
+  { c: ["Rekstrartekjur samtals", "669,2", "632,4", "+36,7", "6%"], samtala: true }] };
+
+const AAETLUN_2027_GJOLD = { t: "tafla", titill: "Rekstrargjöld: áætlun 2027 og raun 2026, m.kr.", dalkar: AAETLUN_DALKAR, radir: [
+  ["Félagaskattur GSÍ", "15,1", "14,7", "+0,4", "3%"],
+  ["Mótagjöld", "7,1", "9,5", "−2,4", "−25%"],
+  ["Styrkir og þjálfunarkostnaður", "61,5", "56,7", "+4,8", "8%"],
+  ["Rekstur æfingasvæðis", "37,4", "41,1", "−3,7", "−9%"],
+  ["Viðhald og rekstur valla", "131,5", "113,9", "+17,6", "15%"],
+  ["Viðhald og rekstur véla", "38,3", "35,6", "+2,8", "8%"],
+  ["Rekstur fasteigna", "25,5", "22,9", "+2,6", "11%"],
+  ["Stjórnunarkostnaður", "69,6", "64,1", "+5,5", "9%"],
+  ["Rekstur verslunar / þjónustuvers", "24,7", "23,9", "+0,8", "3%"],
+  ["Rekstur veitingasölu", "109,1", "105,7", "+3,4", "3%"],
+  ["Rekstur útseldrar þjónustu", "48,0", "46,1", "+1,9", "4%"],
+  ["Annar kostnaður", "19,2", "13,6", "+5,5", "41%"],
+  { c: ["Rekstrargjöld samtals", "586,9", "547,7", "+39,2", "7%"], samtala: true }] };
 
 const ARASULUR = {
   vinstri: [
@@ -184,7 +208,7 @@ const sidur = [
 
       { t: "hluti", snid: "kort", blokkir: [
         { t: "h2", texti: "Hvert fóru peningarnir?" },
-        { t: "p", texti: "Reksturinn skilaði 74,9 m.kr. í handbæru fé. Klúbburinn fjárfesti nettó fyrir 86,1 m.kr.: 51,8 í vélum og tækjum (7,3 fengust fyrir seldar vélar) og 41,6 í endurbótum á velli og húsnæði. Mismuninn brúuðu nýtt 33 m.kr. lán og 33 m.kr. framlag Hafnarfjarðarbæjar, og yfirdrátturinn, 18,2 m.kr., var greiddur upp." },
+        { t: "p", texti: "Reksturinn skilaði 74,9 m.kr. í handbæru fé. Klúbburinn fjárfesti nettó fyrir 86,1 m.kr.: 51,8 í vélum og tækjum (7,3 fengust fyrir seldar vélar) og 41,6 í endurbótum á velli og húsnæði. Mismuninn brúuðu nýtt 33 m.kr. lán og 33 m.kr. framlag Hafnarfjarðarbæjar vegna öryggismála í Hraunkoti og verkloka við áhaldahús, og yfirdrátturinn, 18,2 m.kr., var greiddur upp." },
         FOSS] },
 
       { t: "hluti", kort: true,
@@ -239,45 +263,43 @@ const sidur = [
 
       { t: "mynd", breidd: "full", src: M + "16-hola-kvold.jpg", stada: "center 40%", alt: "Braut og glompa á Hvaleyrarvelli í kvöldsól; sjórinn við sjóndeildarhring." },
 
-      { t: "hluti", snid: "kort", jafnt: true,
+      { t: "hluti", snid: "kort",
         blokkir: [
           { t: "h2", texti: "Rekstrarreikningur í krónum" },
-          { t: "p", texti: "Rekstrarreikningurinn í heild, í krónum, með samanburði við rekstrarárið 2025 og breytingu í prósentum." },
-          { t: "tafla", titill: "Samantekinn rekstur í krónum", dalkar: ["", "2026", "2025", "%"], radir: [
-            ["Rekstrartekjur samtals", "632.446.308", "569.304.451", "11%"],
-            ["Rekstrargjöld samtals", "547.696.785", "525.042.850", "4%"],
-            { c: ["Hagnaður fyrir afskriftir og fjármagnsliði", "84.749.523", "44.261.601", "91%"], feitt: true },
-            ["Afskriftir og fjármagnsliðir samtals", "−21.644.048", "−18.340.066", "18%"],
-            { c: ["Hagnaður ársins", "63.105.475", "25.921.535", "143%"], samtala: true }] }],
-        vinstri: [
+          { t: "p", texti: "Rekstrarreikningurinn í heild, í krónum, með samanburði við rekstrarárið 2025, mismun í krónum og breytingu í prósentum." },
+          { t: "tafla", titill: "Samantekinn rekstur í krónum", dalkar: ["", "2026", "2025", "Mismunur", "%"], radir: [
+            ["Rekstrartekjur samtals", "632.446.308", "569.304.451", "+63.141.857", "11%"],
+            ["Rekstrargjöld samtals", "547.696.785", "525.042.850", "+22.653.935", "4%"],
+            { c: ["Hagnaður fyrir afskriftir og fjármagnsliði", "84.749.523", "44.261.601", "+40.487.922", "91%"], feitt: true },
+            ["Afskriftir og fjármagnsliðir samtals", "−21.644.048", "−18.340.066", "−3.303.982", "18%"],
+            { c: ["Hagnaður ársins", "63.105.475", "25.921.535", "+37.183.940", "143%"], samtala: true }] },
           { t: "h3", texti: "Rekstrartekjur" },
-          { t: "tafla", titill: "Rekstrartekjur í krónum", dalkar: ["", "2026", "2025", "%"], radir: [
-            ["Félagsgjöld", "256.464.241", "227.977.987", "12%"],
-            ["Flatargjöld", "41.742.635", "31.895.382", "31%"],
-            ["Mótatekjur", "23.093.829", "23.030.300", "0%"],
-            ["Styrkir og framlög", "40.861.346", "40.630.835", "1%"],
-            ["Tekjur æfingasvæðis", "70.178.324", "55.207.391", "27%"],
-            ["Tekjur verslunar / þjónustuver", "15.115.537", "15.137.483", "0%"],
-            ["Tekjur veitingasölu", "105.754.500", "102.829.939", "3%"],
-            ["Seld þjónusta", "47.803.028", "42.885.501", "11%"],
-            ["Aðrar tekjur", "31.432.868", "29.709.633", "6%"],
-            { c: ["Rekstrartekjur samtals", "632.446.308", "569.304.451", "11%"], samtala: true }] }],
-        haegri: [
+          { t: "tafla", titill: "Rekstrartekjur í krónum", dalkar: ["", "2026", "2025", "Mismunur", "%"], radir: [
+            ["Félagsgjöld", "256.464.241", "227.977.987", "+28.486.254", "12%"],
+            ["Flatargjöld", "41.742.635", "31.895.382", "+9.847.253", "31%"],
+            ["Mótatekjur", "23.093.829", "23.030.300", "+63.529", "0%"],
+            ["Styrkir og framlög", "40.861.346", "40.630.835", "+230.511", "1%"],
+            ["Tekjur æfingasvæðis", "70.178.324", "55.207.391", "+14.970.933", "27%"],
+            ["Tekjur verslunar / þjónustuver", "15.115.537", "15.137.483", "−21.946", "0%"],
+            ["Tekjur veitingasölu", "105.754.500", "102.829.939", "+2.924.561", "3%"],
+            ["Seld þjónusta", "47.803.028", "42.885.501", "+4.917.527", "11%"],
+            ["Aðrar tekjur", "31.432.868", "29.709.633", "+1.723.235", "6%"],
+            { c: ["Rekstrartekjur samtals", "632.446.308", "569.304.451", "+63.141.857", "11%"], samtala: true }] },
           { t: "h3", texti: "Rekstrargjöld" },
-          { t: "tafla", titill: "Rekstrargjöld í krónum", dalkar: ["", "2026", "2025", "%"], radir: [
-            ["Félagaskattur GSÍ", "14.665.500", "12.474.000", "18%"],
-            ["Mótagjöld", "9.483.031", "11.786.487", "−20%"],
-            ["Styrkir og þjálfunarkostnaður", "56.741.033", "55.630.018", "2%"],
-            ["Rekstur æfingasvæðis", "41.103.465", "34.261.442", "20%"],
-            ["Viðhald og rekstur valla", "113.875.717", "110.656.893", "3%"],
-            ["Viðhald og rekstur véla", "35.556.679", "36.206.434", "−2%"],
-            ["Rekstur fasteigna", "22.869.615", "24.341.945", "−6%"],
-            ["Stjórnunarkostnaður", "64.055.808", "60.306.883", "6%"],
-            ["Rekstur verslunar / þjónustuvers", "23.925.917", "23.832.179", "0%"],
-            ["Rekstur veitingasölu", "105.738.642", "101.107.994", "5%"],
-            ["Rekstur útseldrar þjónustu", "46.063.291", "40.904.630", "13%"],
-            ["Annar kostnaður", "13.618.087", "13.533.945", "1%"],
-            { c: ["Rekstrargjöld samtals", "547.696.785", "525.042.850", "4%"], samtala: true }] }] },
+          { t: "tafla", titill: "Rekstrargjöld í krónum", dalkar: ["", "2026", "2025", "Mismunur", "%"], radir: [
+            ["Félagaskattur GSÍ", "14.665.500", "12.474.000", "+2.191.500", "18%"],
+            ["Mótagjöld", "9.483.031", "11.786.487", "−2.303.456", "−20%"],
+            ["Styrkir og þjálfunarkostnaður", "56.741.033", "55.630.018", "+1.111.015", "2%"],
+            ["Rekstur æfingasvæðis", "41.103.465", "34.261.442", "+6.842.023", "20%"],
+            ["Viðhald og rekstur valla", "113.875.717", "110.656.893", "+3.218.824", "3%"],
+            ["Viðhald og rekstur véla", "35.556.679", "36.206.434", "−649.755", "−2%"],
+            ["Rekstur fasteigna", "22.869.615", "24.341.945", "−1.472.330", "−6%"],
+            ["Stjórnunarkostnaður", "64.055.808", "60.306.883", "+3.748.925", "6%"],
+            ["Rekstur verslunar / þjónustuvers", "23.925.917", "23.832.179", "+93.738", "0%"],
+            ["Rekstur veitingasölu", "105.738.642", "101.107.994", "+4.630.648", "5%"],
+            ["Rekstur útseldrar þjónustu", "46.063.291", "40.904.630", "+5.158.661", "13%"],
+            ["Annar kostnaður", "13.618.087", "13.533.945", "+84.142", "1%"],
+            { c: ["Rekstrargjöld samtals", "547.696.785", "525.042.850", "+22.653.935", "4%"], samtala: true }] }] },
 
       { t: "hluti", kort: true,
         vinstri: [
@@ -292,7 +314,7 @@ const sidur = [
   // ───────── Efnahagsreikningur ─────────
   {
     slug: "efnahagur", kafli: "fjarmal", heiti: "Efnahagsreikningur", snid: "heilsida",
-    fyrirsogn: "Efnahagurinn: nærri ", fyrirsognSkaletrun: "90% eigið fé", kicker: "Ársreikningur 2026 · Efnahagsreikningur",
+    fyrirsogn: "Sterkur efnahagur er ", fyrirsognSkaletrun: "grunnur að uppbyggingu", kicker: "Ársreikningur 2026 · Efnahagsreikningur",
     blokkir: [
       { t: "hluti", snid: "hetja",
         vinstri: [
@@ -348,7 +370,7 @@ const sidur = [
       { t: "hluti", kort: true,
         vinstri: [
           { t: "h2", texti: "Langtímalán" },
-          { t: "p", texti: "Vaxtaberandi skuldir eru 88,8 m.kr. í fjórum lánum, þar af nýtt 33 m.kr. óverðtryggt lán hjá Landsbankanum sem tekið var á árinu." },
+          { t: "p", texti: "Vaxtaberandi skuldir eru 88,8 m.kr. í fjórum lánum, þar af nýtt 33 m.kr. óverðtryggt lán hjá Landsbankanum sem tekið var á árinu til þriggja ára." },
           { t: "p", texti: "Eldri lánasamningar við Hafnarfjarðarbæ vegna vélageymslu og öryggismála í Hraunkoti voru greiddir upp að fullu." }],
         haegri: [LAN] },
 
@@ -364,7 +386,7 @@ const sidur = [
       { t: "hluti", snid: "hetja",
         vinstri: [
           { t: "p", texti: "Reksturinn skilaði **74,9 m.kr.** í handbæru fé. Klúbburinn fjárfesti nettó fyrir 86,1 m.kr. í vélum, velli og húsnæði, greiddi upp yfirdráttinn og lauk árinu með 31,3 m.kr. í handbæru fé." },
-          { t: "p", texti: "Mismuninn brúuðu nýtt 33 m.kr. lán og 33 m.kr. framlag Hafnarfjarðarbæjar." }],
+          { t: "p", texti: "Mismuninn brúuðu nýtt 33 m.kr. lán og 33 m.kr. framlag Hafnarfjarðarbæjar vegna öryggismála í Hraunkoti og verkloka við áhaldahús." }],
         haegri: [
           { t: "flogg", titill: "Handbært fé, m.kr.", atridi: [{ ar: "1. nóv. 2025", gildi: "1,6" }, { ar: "31. okt. 2026", gildi: "31,3" }] }] },
       { t: "mynd", breidd: "full", stada: "center 45%", src: M + "3-braut-hraunid.jpg", alt: "Flöt og flagg handan við grýtta hraunklöpp á 3. braut Hvaleyrarvallar." },
@@ -429,17 +451,21 @@ const sidur = [
           { heiti: "Vaxtagjöld", tala: "14,7", texti: "voru 9,5 árið 2026" }] },
         { t: "p", texti: "Allar fjárhæðir í milljónum króna (m.kr.). Breyting miðast við niðurstöðu rekstrarársins 2026." }] },
 
-      { t: "hluti", afast: true, kort: true,
-        vinstri: [
+      { t: "hluti", snid: "kort",
+        blokkir: [
           { t: "h2", texti: "Tekjur og gjöld 2027" },
-          { t: "p", texti: "Félagsgjöld eiga að skila 284,2 m.kr. Á gjaldahliðinni vegur þyngst að viðhald og rekstur vallanna hækkar um 15,5% í 131,5 m.kr. Vaxtagjöld hækka úr 9,5 í 14,7 m.kr. vegna nýrra lána, og mótatekjur eru áætlaðar varlega, 15,8 m.kr." },
-          { t: "p", texti: "Sjóðsstaðan verður þrengst í desember 2026, áður en 150 m.kr. greiðsla Hafnarfjarðarbæjar vegna golfskálans berst í febrúar 2027. Yfirdráttarheimildir duga til að brúa það bil. Fjárfestingaráætlun 2027 er enn í vinnslu." }],
-        haegri: [AAETLUN_2027] },
+          { t: "p", texti: "Félagsgjöld verða 284,2 m.kr. en hækkunin byggir á fjölgun greiðandi félaga á Sveinskotsvelli og fullgreiðandi flokki á Hvaleyrarvelli. Síðustu sjö ár hefur útreikningur fullgreiðandi félagsgjalds byggt á 50/50 blöndu af launavísitölu og neysluverðsvísitölu, sem í ár skilar hækkun upp á 5,8%." },
+          { t: "p", texti: "Á gjaldahliðinni vegur þyngst að viðhald og rekstur vallanna hækkar um 15,5% í 131,5 m.kr. Vaxtagjöld hækka úr 9,5 í 14,7 m.kr. vegna nýrra lána." },
+          AAETLUN_2027,
+          { t: "h3", texti: "Rekstrartekjur" },
+          AAETLUN_2027_TEKJUR,
+          { t: "h3", texti: "Rekstrargjöld" },
+          AAETLUN_2027_GJOLD] },
 
       { t: "hluti", snid: "kort", jafnt: true,
         blokkir: [
           { t: "h2", texti: "Áætlunin í samhengi" },
-          { t: "p", texti: "Tekjur Keilis hafa þrefaldast frá 2016. Áætlun 2027 gerir ráð fyrir áframhaldandi vexti teknanna, en hagnaðurinn verður nokkru minni en metárið 2026." }],
+          { t: "p", texti: "Áætlun 2027 gerir ráð fyrir minni hagnaði en 2026 og varfærnum vexti. Stjórnin leggur mikla áherslu á að yfirstandandi framkvæmdir kollvarpi ekki rekstrinum, heldur er lögð til raunhæf áætlun sem byggir nauðsynlegan grunn fyrir uppbygginguna á komandi árum." }],
         ...ARASULUR_AAETLUN },
 
       GOLFSKALI,
