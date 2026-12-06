@@ -13,8 +13,8 @@ const V = "myndir/vallarstjori-2026/";
 
 export default {
   efnisar: "2026",
-  fyrirsogn: "Ár|",
-  fyrirsognSkaletrun: "metanna",
+  fyrirsogn: "Á réttri|",
+  fyrirsognSkaletrun: "braut",
   inngangur: "Sex Íslandsmeistaratitlar, sigur á einu sterkasta unglingamóti heims, fleiri félagar en nokkru sinni og hæsta einkunn Hvaleyrarvallar frá upphafi. Og framkvæmdir við stækkun golfskálans eru hafnar.",
   mynd: F + "hvaleyrin-ur-lofti.jpg",
   myndAlt: "Hvaleyrin úr lofti: völlurinn á nesinu umkringdur sjó og byggð Hafnarfjarðar fyrir ofan.",
