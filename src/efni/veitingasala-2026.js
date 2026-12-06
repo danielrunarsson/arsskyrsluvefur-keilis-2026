@@ -7,7 +7,7 @@
 // Kvittunin og topplistarnir eru í src/components/Veitingagraf.astro.
 
 const M = "myndir/veitingasala-2026/";
-const F = "myndir/fjarmal-2026/"; // Hvaleyrin úr lofti, sama mynd og í fjármálakaflanum
+const F = "myndir/fjarmal-2026/"; // vallarmyndir í sömu möppu og fjármálakaflinn
 
 const sida = {
   slug: "veitingasala", kafli: "stjorn", heiti: "Veitingasala", snid: "heilsida",
@@ -170,7 +170,7 @@ const sida = {
           { tala: "4,7", texti: "einkunn félagsmanna fyrir viðmót starfsfólks, var 4,4 í fyrra" },
           { tala: "98%", texti: "einkunn huldugesta fyrir golfskálann, hæsta einkunnin í mælingunni" },
           { tala: "2×", texti: "sala í hópum og veislum tvöfaldaðist milli ára" }] }] },
-    { t: "mynd", breidd: "full", stada: "center 40%", src: F + "hvaleyri-sjovarnargardur.jpg", alt: "Hvaleyrarvöllur úr lofti: brautir og flatir á sjávarbakkanum, grjótgarður meðfram sjónum og áhorfendur á vellinum." },
+    { t: "mynd", breidd: "full", stada: "center 40%", src: F + "rosir-vid-skalann.jpg", alt: "Blómstrandi rósarunnar við ræsishúsið; brautir Hvaleyrarvallar og sjórinn í baksýn." },
 
     { t: "hluti", snid: "fotur", blokkir: [
       { t: "p", texti: "Heimildir: Kassakerfi veitingasölunnar nóv. 2025 – okt. 2026; Viðhorfskönnun Keilis 2026 og Better Business, Mystery Golfers 2026. Vöruflokkar eru flokkaðir eftir heiti vöru." }] },
