@@ -177,7 +177,7 @@ const sidur = [
         blokkir: [
           { t: "h2", texti: "Áfram Keilir!" },
           { t: "p", texti: "Við höfum aldrei verið fleiri og árangurinn hefur sjaldan verið betri. Nú er verkefnið að tryggja að allir finni sér stað í starfinu og að við vöxum án þess að gefa eftir í gæðum." },
-          { t: "undirskrift", nafn: "Birgir Björn Magnússon", titill: "Íþróttastjóri Keilis" }] },
+          { t: "undirskrift", nafn: "Birgir Björn Magnússon", titill: "Íþróttastjóri Keilis", mynd: "myndir/portrett/birgir-bjorn-magnusson.jpg", alt: "Birgir Björn Magnússon brosandi í hvítri Keilispeysu." }] },
 
       fotur(),
     ]

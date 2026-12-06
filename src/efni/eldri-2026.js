@@ -112,7 +112,7 @@ const sida = {
 
     { t: "hluti", snid: "fotur", blokkir: [
       { t: "p", texti: "Takk fyrir sumarið, og sjáumst á Hvaleyrinni næsta sumar." },
-      { t: "undirskrift", nafn: "Már Sveinbjörnsson", titill: "Fyrir hönd allra Keiliskylfinga 65 ára og eldri" }] },
+      { t: "undirskrift", nafn: "Már Sveinbjörnsson", titill: "Fyrir hönd allra Keiliskylfinga 65 ára og eldri", mynd: "myndir/portrett/mar-sveinbjornsson.jpg", alt: "Már Sveinbjörnsson brosandi í dökkum jakka." }] },
   ],
 };
 

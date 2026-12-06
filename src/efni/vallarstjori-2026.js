@@ -159,7 +159,7 @@ const sida = {
       haegri: [
         { t: "p", texti: "Ég vil þakka öllu starfsfólki, jafnt sumarstarfsfólki sem fastráðnum, fyrir ómetanlegt framlag og jákvætt viðhorf. Einnig þakka ég kylfingum fyrir þolinmæðina á meðan framkvæmdir stóðu yfir." },
         { t: "p", texti: "Við horfum björtum augum til ársins 2027, með áframhaldandi uppbyggingu á Sveinskotsvelli, nýju salerni á seinni níu og vandaðri umhirðu." },
-        { t: "undirskrift", nafn: "Haukur Jónsson", titill: "Yfirvallarstjóri Keilis, f.h. vallarstarfsmanna" }] },
+        { t: "undirskrift", nafn: "Haukur Jónsson", titill: "Yfirvallarstjóri Keilis, f.h. vallarstarfsmanna", mynd: "myndir/portrett/haukur-jonsson.jpg", alt: "Haukur Jónsson brosandi í dökkri Keilispeysu." }] },
   ],
 };
 
