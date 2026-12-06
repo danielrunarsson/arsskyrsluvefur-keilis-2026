@@ -16,7 +16,7 @@ const sida = {
     // ───────── Haus ─────────
     { t: "hluti", snid: "hetja",
       vinstri: [
-        { t: "p", texti: "Mótahald er stór hluti af starfi Keilis. Mótin skapa félagslíf, laða gesti á Hvaleyrarvöll og skila klúbbnum umtalsverðum tekjum. En hvert mót tekur líka rástíma frá félagsmönnum, og þeir tímar eru verðmætastir um helgar yfir hásumarið." },
+        { t: "p", texti: "Mótahald er stór hluti af starfi Keilis. Mótin skapa félagslíf, laða gesti á Hvaleyrarvöll og skila klúbbnum umtalsverðum tekjum. En hvert mót tekur líka rástíma frá félagsmönnum, og þeir tímar eru eftirsóknarverðastir um helgar yfir hásumarið." },
         { t: "p", texti: "Árið 2026 léku **1.752 kylfingar** í þeim mótum mótaskrárinnar sem tölur liggja fyrir um, 122 fleiri en áætlað var." },
         { t: "p", texti: "Í mótaskrá ársins 2027 er stigið skref í átt að því að **forgangsraða félagsmönnum**: mótum fækkar úr 15 í 12 og nýjar reglur gilda um hvenær boðsmót fyrirtækja mega hefjast." }],
       haegri: [
@@ -68,7 +68,7 @@ const sida = {
       vinstri: [
         { t: "h2", texti: "Þátttakan hefur haldist há" },
         { t: "p", texti: "Þátttaka í mótum Keilis jókst töluvert eftir 2020 og hefur síðan haldist há." },
-        { t: "p", texti: "Á sama tíma hefur mótagjald hækkað verulega. Þátttökugjald í Opna 66° Norður og Opna kvennamótinu fór til dæmis úr 5.500 krónum árið 2021 í 11.000 krónur árið 2026. Tekjur af hverju móti hafa því aukist þótt keppendum hafi ekki fjölgað." },
+        { t: "p", texti: "Á sama tíma hefur mótagjald hækkað verulega. Þátttökugjald í Opna kvennamótinu fór til dæmis úr 5.500 krónum árið 2021 í 11.000 krónur árið 2026. Tekjur af hverju móti hafa því aukist þótt keppendum hafi ekki fjölgað." },
         { t: "p", texti: "Fyrirtækjakeppnin sker sig úr: liðum fækkaði úr 86 árið 2020 í 42 árið 2024, en hærra verð á lið hefur að mestu vegið upp á móti." }],
       haegri: [
         { t: "h3", texti: "Þátttakendur í mótum Keilis" },
