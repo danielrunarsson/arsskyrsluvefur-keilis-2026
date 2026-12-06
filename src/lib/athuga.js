@@ -285,7 +285,7 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
           break;
         case 'sveitir': {
           const KEPPNI = ['keppni', 'flokkur', 'stadur', 'dags', 'texti', 'sveitir'];
-          const SVEIT = ['heiti', 'saeti', 'af', 'texti', 'leikmenn'];
+          const SVEIT = ['heiti', 'saeti', 'af', 'merki', 'texti', 'leikmenn'];
           atr.forEach((k, j) => {
             if (!k?.keppni) v(bs, `keppni ${j + 1}: keppni (heiti) vantar`);
             Object.keys(LIKLEG(k)).filter((s) => !KEPPNI.includes(s)).forEach((s) => v(bs, `keppni ${j + 1}: óþekkt svið „${s}“${uppastunga(s, KEPPNI)}`));

@@ -197,13 +197,17 @@ const sidur = [
 
       { t: "hluti", blokkir: [
         { t: "h2", texti: "Íslandsmeistarar Keilis 2026" },
-        { t: "tafla", snid: "texti", titill: "Íslandsmeistarar Keilis 2026", dalkar: ["Íslandsmeistari", "Mót", "Flokkur", "Athugasemd"], radir: [
-          ["Guðrún Brá Björgvinsdóttir", "Íslandsmótið í holukeppni, 19.–21. júní", "Meistaraflokkur kvenna", "Efst eftir höggleikshlutann; vann Heiðu Rakel Rafnsdóttur (GM) í úrslitum; þriðji titillinn (2017, 2021, 2026)"],
-          ["Birgir Björn Magnússon", "Íslandsmótið í holukeppni, 19.–21. júní", "Meistaraflokkur karla", "Úrslitaleikur á Hólmsvelli í Leiru, jafn eftir 18 holur; vann Guðmund Ágúst Kristjánsson (GR) með fugli á fyrstu holu bráðabana; fyrsti titill hans"],
-          ["Þórdís Geirsdóttir", "Íslandsmót eldri kylfinga, Kiðjaberg, 16.–18. júlí", "Konur 50+", "Varði titilinn; 249 högg (81-86-82), vann með 3 höggum; Ragnheiður Sigurðardóttir (GK) önnur"],
-          ["Guðrún Brá Björgvinsdóttir", "Íslandsmótið í golfi, Korpúlfsstaðir, 6.–9. ágúst", "Meistaraflokkur kvenna", "283 högg, 1 undir pari, vann með 5 höggum; fimmti titillinn í höggleik (2018, 2019, 2020, 2025, 2026); fór fram úr föður sínum, Björgvini Sigurbergssyni, og er næstsigursælasta konan í sögu mótsins"],
-          ["Halldór Jóhannsson", "Íslandsmót unglinga í höggleik, Hvaleyrarvöllur, 20.–22. ágúst", "Piltar 15–16 ára", "Vann með einu höggi á 223 höggum; lék 67 högg á Íslandsmótinu í golfi, aðeins 15 ára"],
-          ["Elva María Jónsdóttir", "Íslandsmót unglinga í höggleik, Hvaleyrarvöllur, 20.–22. ágúst", "Stúlkur 15–16 ára", "229 högg (76-75-78), vann með 18 höggum; einnig stigameistari ársins"]] }] },
+        { t: "sveitir", samantekt: false, atridi: [
+          { keppni: "Íslandsmótið í holukeppni", stadur: "Hólmsvöllur í Leiru", dags: "19.–21. júní", sveitir: [
+            { heiti: "Guðrún Brá Björgvinsdóttir", saeti: 1, merki: "Meistaraflokkur kvenna", texti: "Efst eftir höggleikshlutann og vann Heiðu Rakel Rafnsdóttur (GM) í úrslitum. Þriðji titillinn (2017, 2021, 2026)." },
+            { heiti: "Birgir Björn Magnússon", saeti: 1, merki: "Meistaraflokkur karla", texti: "Jafnt eftir 18 holur í úrslitaleiknum; vann Guðmund Ágúst Kristjánsson (GR) með fugli á fyrstu holu bráðabana. Fyrsti titill hans." }] },
+          { keppni: "Íslandsmótið í golfi", stadur: "Korpúlfsstaðir", dags: "6.–9. ágúst", sveitir: [
+            { heiti: "Guðrún Brá Björgvinsdóttir", saeti: 1, merki: "Meistaraflokkur kvenna", texti: "283 högg, 1 undir pari, og vann með 5 höggum. Fimmti titillinn í höggleik (2018, 2019, 2020, 2025, 2026); fór fram úr föður sínum, Björgvini Sigurbergssyni, og er næstsigursælasta konan í sögu mótsins." }] },
+          { keppni: "Íslandsmót eldri kylfinga", stadur: "Kiðjaberg", dags: "16.–18. júlí", sveitir: [
+            { heiti: "Þórdís Geirsdóttir", saeti: 1, merki: "Konur 50+", texti: "Varði titilinn á 249 höggum (81-86-82) og vann með 3 höggum. Ragnheiður Sigurðardóttir (GK) varð önnur." }] },
+          { keppni: "Íslandsmót unglinga í höggleik", stadur: "Hvaleyrarvöllur", dags: "20.–22. ágúst", sveitir: [
+            { heiti: "Halldór Jóhannsson", saeti: 1, merki: "Piltar 15–16 ára", texti: "Vann með einu höggi á 223 höggum. Lék 67 högg á Íslandsmótinu í golfi, aðeins 15 ára." },
+            { heiti: "Elva María Jónsdóttir", saeti: 1, merki: "Stúlkur 15–16 ára", texti: "229 högg (76-75-78) og vann með 18 höggum. Einnig stigameistari ársins." }] }] }] },
 
       { t: "hluti", afast: true, jafnt: true,
         vinstri: [
