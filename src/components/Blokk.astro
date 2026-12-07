@@ -15,6 +15,7 @@ import Vidurkenning from './Vidurkenning.astro';
 import Stigatafla from './Stigatafla.astro';
 import Staflar from './Staflar.astro';
 import Timabil from './Timabil.astro';
+import Motaskrar from './Motaskrar.astro';
 import Rastimaskra from './Rastimaskra.astro';
 import Texti from './Texti.astro';
 import { slod } from '../lib/skyrsla.js';
@@ -251,6 +252,7 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
 {b.t === 'stigatafla' && <Stigatafla b={b} />}
 {b.t === 'staflar' && <Staflar b={b} />}
 {b.t === 'timabil' && <Timabil b={b} />}
+{b.t === 'motaskrar' && <Motaskrar b={b} />}
 
 {
   /* Band (`hluti`) á heilsíðu: full breidd, efni í miðjuðum ramma. Röð: yfirmerking, blokkir, dálkar
