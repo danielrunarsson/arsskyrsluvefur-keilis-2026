@@ -11,9 +11,9 @@ Ef stuðningsaðili sendir opinbera merkjaskrá er best að skipta henni út hé
 | 66-nordur | 66north.com (66N-logo.svg) |
 | adallagnir | adallagnir.is |
 | altis | altis.is |
-| armar | armar.is |
 | b-og-l | bl.is |
 | bilaleiga-akureyrar | holdur.is |
+| core-heildsala | core.is (merki í haus, 7.12.2026) |
 | cowi | Wikimedia Commons: Logo COWI.svg |
 | ergo | ergo.is (merki í haus) |
 | fasteignasalan-as | as.is |
@@ -34,7 +34,6 @@ Ef stuðningsaðili sendir opinbera merkjaskrá er best að skipta henni út hé
 | islandsbanki | islandsbanki.is (merki í haus) |
 | jonar-transport | jonar.is |
 | kfc | Wikimedia Commons: KFC logo.svg |
-| klettur | klettur.is |
 | landsbankinn | landsbankinn.is (merki í haus) |
 | merking | merking.is |
 | myndform | Fengið beint frá verkefnisstjóra (23.11.2026) |
@@ -52,6 +51,7 @@ Ef stuðningsaðili sendir opinbera merkjaskrá er best að skipta henni út hé
 | steypustodin | steypustodin.is |
 | thelamork | thelamork.com (Þelamörk raflagnir) |
 | versus | versus.is |
+| williams-halls | williamshalls.com (merki í haus, 7.12.2026) |
 | olgerdin-egill-skallagrimsson | olgerdin.is |
 
 Öll 45 merki eru komin. Stuðningsaðili án merkis birtist sem nafn.
