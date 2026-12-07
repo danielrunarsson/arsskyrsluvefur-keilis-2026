@@ -233,6 +233,13 @@ const sidur = [
           { t: "p", texti: "Frá 2016 hafa tekjur Keilis þrefaldast, úr 208 í 632 m.kr., samhliða fjölgun félaga, veitingasölunnar sem kom inn í rekstur klúbbsins 2023 og vexti Hraunkots. EBITDA ársins, 84,7 m.kr., er sú hæsta í krónum talið í yfirliti klúbbsins sem nær aftur til 2004." }],
         ...ARASULUR },
 
+      { t: "hluti", jafnt: true,
+        vinstri: [
+          { t: "h2", texti: "Ársreikningurinn í heild" },
+          { t: "p", texti: "Ársreikningur Golfklúbbsins Keilis fyrir rekstrarárið 1. nóvember 2025 til 31. október 2026, undirritaður rafrænt af stjórn og framkvæmdastjóra." }],
+        haegri: [
+          { t: "pdf", titill: "Ársreikningur 2026 (undirritaður)", src: "/skjol/arsreikningur_2026_undirritadur.pdf" }] },
+
       { t: "mynd", breidd: "full", stada: "center 40%", src: M + "hraun-og-sjor.jpg", alt: "Flöt með glompu handan við grýtt hraun á Hvaleyrarvelli undir heiðum himni." },
       FOTUR
     ]
