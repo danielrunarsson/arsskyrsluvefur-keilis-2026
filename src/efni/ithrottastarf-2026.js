@@ -243,7 +243,7 @@ const sidur = [
         vinstri: [
           { t: "mynd", src: M + "lexus-bikarinn.jpg", alt: "Tveir verðlaunahafar með bikara, blómvendi og verðlaunaskjöl fyrir framan auglýsingaskilti Lexus-bikarsins.", texti: "Verðlaunahafar á Lexus-bikarnum hjá GKG. Daníel Ísak Steinarsson vann þar sinn fyrsta sigur á mótaröð þeirra bestu. Mynd: keilir.is" }],
         haegri: [
-          { t: "mynd", src: M + "golf14-sveinskot.jpg", alt: "Fjögur börn með verðlaunapeninga um hálsinn standa saman innandyra.", texti: "Verðlaunahafar á Golf 14 Sveinskotsmótinu 14. júlí. Mynd: keilir.is" }] },
+          { t: "mynd", stada: "center 0%", src: M + "golf14-sveinskot.jpg", alt: "Þrjú börn með verðlaunapeninga um hálsinn standa saman innandyra og ungur maður í derhúfu við hlið þeirra.", texti: "Verðlaunahafar á Golf 14 Sveinskotsmótinu 14. júlí. Mynd: keilir.is" }] },
 
       { t: "hluti", blokkir: [
         { t: "h2", texti: "Öll verðlaunasæti Keilisfólks 2026" },
