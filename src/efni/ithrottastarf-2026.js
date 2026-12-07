@@ -739,24 +739,24 @@ const sidur = [
           { t: "p", texti: "Allir iðkendur í barna- og unglingastarfi æfa tvisvar í viku á almennum æfingum í Hraunkoti, þar sem 6–12 iðkendur eru á hvern þjálfara. Iðkendur eldri en 10 ára geta bætt við sig tveimur æfingum í viku í afreksþjálfun og einni styrktaræfingu í viku." }],
         haegri: [
           { t: "hopur", tala: "12", fyrra: "2", synaTala: "10", dalkar: 6, texti: "af 12 í þjálfarateyminu eru með PGA- eða ÍSÍ-menntun",
-            skyringFast: "2 afrekskylfingar í teyminu", skyringMunur: "10 með PGA- eða ÍSÍ-menntun",
+            skyringFast: "", skyringMunur: "10 með PGA- eða ÍSÍ-menntun",
             lysing: "Tíu af tólf í þjálfarateymi Keilis eru með PGA- eða ÍSÍ-menntun (83%). Hver þjálfari er sýndur sem golfkúla og þeir menntuðu gylltir." }] },
 
       { t: "hluti", blokkir: [
         { t: "h2", texti: "Þjálfarateymið" },
         { t: "folk", snid: "spjold", titill: "Þjálfarateymi Keilis 2026", atridi: [
-          { nafn: "Birgir Björn Magnússon", hlutverk: "Íþróttastjóri", texti: "Þjálfaranámskeið ÍSÍ 2. stig, meistarapróf í hagfræði" },
+          { nafn: "Birgir Björn Magnússon", hlutverk: "Íþróttastjóri", texti: "Þjálfaranámskeið ÍSÍ 2. stig, MSc í hagfræði" },
           { nafn: "Axel Bóasson", hlutverk: "Afreks- og yfirþjálfari", texti: "PGA golfkennari" },
-          { nafn: "Karen Sævarsdóttir", hlutverk: "Golfkennari", texti: "LPGA golfkennari" },
-          { nafn: "Gunnar Geir Gústafsson", hlutverk: "Golfkennari", texti: "PGA golfkennari" },
-          { nafn: "Ísak Jasonarson", hlutverk: "Golfkennari", texti: "PGA golfkennari" },
-          { nafn: "Helga Lind Þóreyjardóttir", hlutverk: "Leiðbeinandi", texti: "PGA leiðbeinandi" },
+          { nafn: "Karen Sævarsdóttir", hlutverk: "Þjálfari", texti: "LPGA golfkennari" },
+          { nafn: "Gunnar Geir Gústafsson", hlutverk: "Þjálfari", texti: "PGA golfkennari" },
+          { nafn: "Ísak Jasonarson", hlutverk: "Þjálfari", texti: "PGA golfkennari" },
+          { nafn: "Helga Lind Þóreyjardóttir", hlutverk: "Þjálfari", texti: "PGA leiðbeinandi" },
           { nafn: "Hjalti Jóhannsson", hlutverk: "Aðstoðarþjálfari", texti: "Þjálfaranámskeið ÍSÍ 2. stig" },
-          { nafn: "Svanberg Addi Stefánsson", hlutverk: "Þjálfari", texti: "Þjálfaranámskeið ÍSÍ 1. stig" },
+          { nafn: "Svanberg Addi Stefánsson", hlutverk: "Aðstoðarþjálfari", texti: "Þjálfaranámskeið ÍSÍ 1. stig" },
           { nafn: "Víkingur Óli Eyjólfsson", hlutverk: "Aðstoðarþjálfari", texti: "Þjálfaranámskeið ÍSÍ 1. stig" },
           { nafn: "Viktor Tumi Valdimarsson", hlutverk: "Aðstoðarþjálfari", texti: "Þjálfaranámskeið ÍSÍ 1. stig" },
-          { nafn: "Sigurást Júlía Arnarsdóttir", hlutverk: "Aðstoðarþjálfari", texti: "Meistaraflokkskylfingur" },
-          { nafn: "Kristín María Valsdóttir", hlutverk: "Leiðbeinandi", texti: "Afrekskylfingur" }] },
+          { nafn: "Sigurást Júlía Arnarsdóttir", hlutverk: "Aðstoðarþjálfari" },
+          { nafn: "Kristín María Valsdóttir", hlutverk: "Aðstoðarþjálfari" }] },
         { t: "p", texti: "Tíu af tólf í þjálfarateyminu eru með PGA- eða ÍSÍ-menntun (83%). Markmiðið er að allir í teyminu ljúki að minnsta kosti Þjálfaranámskeiði ÍSÍ 1. stigi." }] },
 
       { t: "mynd", breidd: "full", stada: "center 60%", src: M + "aefing-a-vellinum.jpg", alt: "Börn með golfkylfur og poka á æfingu á grasi undir skýjuðum himni; þjálfari í dökkum fötum gengur á milli þeirra og Hafnarfjörður er í baksýn.", texti: "Æfing hjá börnum í Keili; Hafnarfjörður í baksýn. Mynd: Keilir" },
