@@ -16,7 +16,7 @@ export default {
   efnisar: "2026",
   fyrirsogn: "Á réttri|",
   fyrirsognSkaletrun: "braut",
-  inngangur: "Sex Íslandsmeistaratitlar, sigur á einu sterkasta unglingamóti heims og hæsta einkunn Hvaleyrarvallar frá upphafi. Og framkvæmdir við stækkun golfskálans eru hafnar.",
+  inngangur: "Sex Íslandsmeistaratitlar, sigur á einu sterkasta unglingamóti heims og hæsta einkunn Hvaleyrarvallar frá upphafi. Framkvæmdir við stækkun golfskálans eru hafnar.",
   mynd: F + "hvaleyrin-ur-lofti.jpg",
   myndAlt: "Hvaleyrin úr lofti: völlurinn á nesinu umkringdur sjó og byggð Hafnarfjarðar fyrir ofan.",
   myndatexti: "Hvaleyrarvöllur úr lofti. Völlurinn var opinn í 177 daga, frá 18. maí til 10. nóvember.",
