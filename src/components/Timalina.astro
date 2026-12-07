@@ -44,10 +44,10 @@ const atridi = (efni.forsida.timalina ?? []).map((a: any) => ({ ...a, href: a.sl
                     <span class="timalina__tala-texti">{a.taliTexti}</span>
                   </p>
                 )}
-                {a.mynd && (
-                  <Mynd src={a.mynd} alt={a.alt} class="timalina__mynd" sizes="(min-width: 900px) 328px, 236px" widths={[240, 330, 480, 660]} />
-                )}
               </div>
+              {a.mynd && (
+                <div class="timalina__myndrammi"><Mynd src={a.mynd} alt={a.alt} class="timalina__mynd" sizes="(min-width: 900px) 328px, 236px" widths={[240, 330, 480, 660]} /></div>
+              )}
             </li>
           ))}
         </ol>
@@ -151,8 +151,13 @@ const atridi = (efni.forsida.timalina ?? []).map((a: any) => ({ ...a, href: a.sl
   .timalina__skrun.dregur a {
     pointer-events: none;
   }
+  /* Allar færslur deila sömu röðum (subgrid): dagsetning, punktur, texti og mynd. Þannig standa allar
+     myndir í sömu hæð, sama hve langur textinn er. */
   .timalina__listi {
-    display: flex;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    grid-template-rows: auto auto auto auto;
     width: max-content;
   }
   .timalina__atridi {
@@ -160,9 +165,10 @@ const atridi = (efni.forsida.timalina ?? []).map((a: any) => ({ ...a, href: a.sl
     width: var(--breidd);
     padding-right: 32px;
     display: grid;
-    grid-template-areas: 'dags' 'punktur' 'efni';
+    grid-row: span 4;
+    grid-template-rows: subgrid;
+    grid-template-areas: 'dags' 'punktur' 'efni' 'mynd';
     row-gap: 14px;
-    align-content: start;
   }
   .timalina__atridi:last-child {
     width: calc(var(--breidd) - 32px);
@@ -233,11 +239,17 @@ const atridi = (efni.forsida.timalina ?? []).map((a: any) => ({ ...a, href: a.sl
     font: 500 14px var(--sans);
     color: var(--aukatexti);
   }
+  .timalina__myndrammi {
+    grid-area: mynd;
+  }
+  .timalina__myndrammi picture {
+    display: block;
+  }
   .timalina__mynd {
+    display: block;
     width: 100%;
     height: 160px;
     object-fit: cover;
-    margin-top: 6px;
     background: var(--myndgrunnur);
     -webkit-user-drag: none;
   }
