@@ -196,6 +196,7 @@ npm run pdf-forskodun -- --allt # teiknar allar aftur
 ```
 
 Myndirnar (600 px breiðar) eru vistaðar í git; skriftan keyrir ekki í byggingu.
+Skönnuð skjöl (JBIG2/JPEG 2000) teiknast með wasm-afkóðurum pdf.js úr `node_modules/pdfjs-dist/wasm`.
 
 ## Textatöflur (`tafla` með `snid: "texti"`)
 

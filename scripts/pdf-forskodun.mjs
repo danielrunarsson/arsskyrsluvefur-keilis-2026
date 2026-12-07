@@ -7,7 +7,7 @@
 import { mkdir, mkdtemp, readFile, rm, writeFile, access } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { getDocument } from 'pdfjs-dist/legacy/build/pdf.mjs';
 import { createCanvas } from '@napi-rs/canvas';
 import sharp from 'sharp';
@@ -16,6 +16,8 @@ import efni from '../src/efni/index.js';
 const rot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const uttak = path.join(rot, 'src/assets/pdf-forskodun');
 const BREIDD = 600;
+// Skönnuð skjöl (JBIG2/JPEG 2000) þurfa wasm-afkóðara pdf.js; slóðin verður að enda á „/“.
+const wasmUrl = pathToFileURL(path.join(rot, 'node_modules/pdfjs-dist/wasm')).href + '/';
 const allt = process.argv.includes('--allt');
 
 /** Finnur allar `pdf`-blokkir hvar sem er í efnisskránni. */
@@ -55,7 +57,7 @@ try {
     try {
       const gogn = await saekja(src);
       await writeFile(path.join(bradabirgda, skraarheiti), gogn);
-      const hledsla = getDocument({ data: gogn, verbosity: 0 });
+      const hledsla = getDocument({ data: gogn, verbosity: 0, wasmUrl });
       const skjal = await hledsla.promise;
       const sida = await skjal.getPage(1);
       const grunnur = sida.getViewport({ scale: 1 });
