@@ -33,7 +33,7 @@ const sida = {
 
     // ───────── Keppnisárið ─────────
     { t: "mynd", breidd: "full", stada: "center 8%", src: I + "oliver-eli-bikar.jpg", alt: "Óliver Elí Björnsson í rauðri pólóskyrtu krýpur á golfvelli við hlið stórs silfurbikars.", texti: "Óliver Elí Björnsson með bikarinn eftir sigurinn á R&A Boys' Amateur Championship á Gailes Links. Mynd: The R&A" },
-    { t: "hluti", afast: true, jafnt: true,
+    { t: "hluti", afast: true, jafnt: true, botn: true,
       vinstri: [
         { t: "h2", texti: "Keppnisár sem seint gleymist" },
         { t: "p", texti: "Einn af hápunktum ársins var sannarlega sigur **Ólivers Elís Björnssonar** á R&A Boys' Amateur Championship á Gailes Links. Hann varð fyrstur Íslendinga til að vinna mótið, sem hefur verið haldið frá 1921." },

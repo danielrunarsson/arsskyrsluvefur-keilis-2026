@@ -67,7 +67,7 @@ const BLOKKIR = {
   // Rástímaskrá (src/components/Rastimaskra.astro): vikudagar × klukkustundir, kylfingar í ráshópi (0–4).
   rastimaskra: ['*radir', 'fra', 'tala', 'texti', 'titill', 'lysing'],
   // Band á heilsíðu (snid: "heilsida" á síðu): blokkir, tveir dálkar (vinstri | haegri) og eftir.
-  hluti: ['snid', 'yfirmerking', 'afast', 'blokkir', 'vinstri', 'haegri', 'eftir', 'jafnt', 'midja', 'kort'],
+  hluti: ['snid', 'yfirmerking', 'afast', 'blokkir', 'vinstri', 'haegri', 'eftir', 'jafnt', 'midja', 'botn', 'kort'],
 };
 // Leyfð svið hverrar súlu í `sulur`. fyrra/fyrraPct = valkvæður samanburður við fyrra ár; hlutfall = texti í stað reiknaðs hlutfalls.
 const SULA = ['heiti', 'gildi', 'pct', 'hlutfall', 'aherslu', 'daufur', 'fyrra', 'fyrraPct'];
