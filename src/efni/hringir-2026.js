@@ -166,7 +166,7 @@ const sida = {
     { t: "hluti", snid: "dokkt", yfirmerking: "Framundan",
       blokkir: [
         { t: "h2", texti: "Rástímarnir nýtast best þegar við mætum" },
-        { t: "p", texti: "Í sumar var fylgst með mætingu í bókaða rástíma á Hvaleyri. Frá 18. maí til 21. ágúst voru **1.385 af 21.627** rástímum félaga óstaðfestir, það er bókaðir en enginn mætti. Hlutfallið fór úr 5,1% í maí í 8,7% í ágúst. Langflestir félagar mæta alltaf í þá tíma sem þeir bóka og tilvikin safnast á fáa: 40 félagar eiga 22% þeirra." },
+        { t: "p", texti: "Frá 18. maí til 21. ágúst voru **1.385 af 21.627** rástímum félaga á Hvaleyri óstaðfestir, það er bókaðir en enginn mætti. Hlutfallið fór úr 5,1% í maí í 8,7% í ágúst. Langflestir félagar mæta alltaf í þá tíma sem þeir bóka og tilvikin safnast á fáa: 40 félagar eiga 22% þeirra." },
         { t: "p", texti: "Mælingarnar sýna líka að um þriðjungur kylfinga hvers dags bókar sig inn á síðustu stundu, oft í pláss sem annar hefur losað. Áhuginn á að spila er því mikill, og því fyrr sem kylfingur afbókar tíma sem hann nýtir ekki, því meiri líkur eru á að annar félagi fái plássið. Það er einföld tillitssemi sem gagnast öllum." },
         { t: "skref", atridi: [
           { tala: "6,4%", texti: "rástíma félaga á Hvaleyri voru óstaðfestir í sumar" },
