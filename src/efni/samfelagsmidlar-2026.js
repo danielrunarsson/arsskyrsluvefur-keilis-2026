@@ -64,9 +64,9 @@ const sida = {
         { t: "h2", texti: "„Ekki vera þessi týpa“" },
         { t: "p", texti: "Í sumar gerðu grínistarnir **Sóli Hólm og Halli Mello** sex stutt myndbönd fyrir Keili um umgengni á vellinum: glompur, kylfuför, boltaför, lummur, rusl og að slá í átt að starfsfólki." },
         { t: "p", texti: "Í hverju myndbandi er einhver sem gerir það sem á ekki að gera, og alltaf kemur sama niðurstaðan: **„Ekki vera þessi týpa.“** Setningin varð að slagorði sumarsins og minnir á að við göngum vel um golfvellina okkar." },
-        { t: "p", texti: "Hér er samantekt úr öllum sex myndböndunum." }],
+        { t: "p", texti: "Hér má sjá myndböndin." }],
       haegri: [
-        { t: "myndband", src: "/myndbond/samfelagsmidlar-samantekt-2026.mp4", poster: "/myndbond/samfelagsmidlar-samantekt-2026.webp", texti: "Samantekt: „Ekki vera þessi týpa“ með Sóla Hólm og Halla Mello", lodrett: true }] },
+        { t: "myndband", src: "/myndbond/ekki-vera-thessi-typa.mp4", poster: "/myndbond/ekki-vera-thessi-typa.webp", texti: "„Ekki vera þessi týpa“ með Sóla Hólm og Halla Mello" }] },
 
     // ───────── Instagram ─────────
     { t: "hluti", afast: true, jafnt: true,
