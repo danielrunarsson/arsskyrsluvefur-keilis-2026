@@ -1,12 +1,12 @@
 // Ársreikningur Keilis 2026 – efni úr skjalinu „Fjármál Keilis 2026“ (byggt á ársreikningi fyrir rekstrarárið
-// 1.11.2025–31.10.2026, staðfestum 25. nóvember 2026, og skjalinu „Uppgjör 2026 og áætlun 2027“).
+// 1.11.2025–31.10.2026, staðfestum 1. desember 2026, og skjalinu „Uppgjör 2026 og áætlun 2027“).
 // Sér skrá svo kaflinn rekist ekki á aðrar breytingar í efnisskránni; hún er flutt inn í síðulistann í efni-2025.js.
 // Slóðirnar (yfirlit, rekstur, efnahagur, sjodstreymi, aaetlun) haldast óbreyttar milli ára.
 // Allar síðurnar eru heilsíður (snid: "heilsida") í böndum (`hluti`), sama útlit og skjalið. Gröf og töflur sem
 // birtast á fleiri en einni síðu eru skilgreind einu sinni hér að neðan svo tölurnar haldist eins.
 
 const M = "myndir/fjarmal-2026/";
-const HEIMILD = "Heimildir: Ársreikningur Golfklúbbsins Keilis fyrir rekstrarárið 1.11.2025–31.10.2026, staðfestur af stjórn og framkvæmdastjóra 25. nóvember 2026, og skjalið Uppgjör 2026 og áætlun 2027. Fjárhæðir í milljónum króna (m.kr.) eru námundaðar að næsta hundrað þúsundi.";
+const HEIMILD = "Heimildir: Ársreikningur Golfklúbbsins Keilis fyrir rekstrarárið 1.11.2025–31.10.2026, staðfestur af stjórn og framkvæmdastjóra 1. desember 2026, og skjalið Uppgjör 2026 og áætlun 2027. Fjárhæðir í milljónum króna (m.kr.) eru námundaðar að næsta hundrað þúsundi.";
 const TENGLAR = { t: "tenglar", atridi: [{ heiti: "Yfirlit", slug: "yfirlit" }, { heiti: "Rekstrarreikningur", slug: "rekstur" }, { heiti: "Efnahagsreikningur", slug: "efnahagur" }, { heiti: "Sjóðstreymi", slug: "sjodstreymi" }, { heiti: "Rekstraráætlun 2027", slug: "aaetlun" }] };
 const FOTUR = { t: "hluti", snid: "fotur", blokkir: [TENGLAR, { t: "p", texti: HEIMILD }] };
 
