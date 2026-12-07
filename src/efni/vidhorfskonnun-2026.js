@@ -72,7 +72,7 @@ const sida = {
         { t: "h2", texti: "Þjónusta, veitingar og æfingaaðstaða" },
         { t: "p", texti: "Umhverfi klúbbhússins (4,5) og þjónusta á skrifstofu (4,4) halda háum einkunnum sínum. Aðgengi að rástímum hefur batnað úr 3,0 í 3,4 á tveimur árum." },
         { t: "p", texti: "Veitingasalan og golfverslunin tóku stærsta stökkið í ár og hækka í öllum atriðum. Viðmót starfsfólks í veitingasölunni fær 4,7 og heildarupplifunin 4,4. Verðlagning í golfversluninni, sem lengi var lægsta einkunn könnunarinnar, fór úr 2,9 í 3,8." },
-        { t: "p", texti: "Æfingaaðstaðan í Hraunkoti er mikið notuð, en 84% svarenda nýttu hana á árinu. TrackMan Range fær 4,3, GolfNext sjálfsafgreiðslukerfið 4,1 og golfhermarnir hafa hækkað úr 3,0 í 3,7 frá 2023." }],
+        { t: "p", texti: "Æfingaaðstaðan í Hraunkoti er mikið notuð, en 84% svarenda nýttu hana á árinu. TrackMan Range heldur 4,3 frá fyrra ári, sjálfsafgreiðslukerfið hækkar úr 3,8 í 4,1 og golfhermarnir úr 3,5 í 3,7, en þeir fengu 3,0 árið 2023." }],
       haegri: [
         { t: "topplisti", titill: "Einkunnir þjónustu 2026 (1–5)", athugasemd: "Í ár gátu svarendur merkt við að þeir hefðu ekki nýtt sér þjónustuna, og þau svör eru ekki talin með.", atridi: [
           { heiti: "Viðmót í veitingasölu", gildi: "4,7" },
@@ -83,7 +83,16 @@ const sida = {
           { heiti: "GolfNext", gildi: "4,1" },
           { heiti: "Verð í golfverslun", gildi: "3,8" },
           { heiti: "Golfhermar", gildi: "3,7" },
-          { heiti: "Aðgengi að rástímum", gildi: "3,4" }] }] },
+          { heiti: "Aðgengi að rástímum", gildi: "3,4" }] }],
+      eftir: [
+        { t: "h3", texti: "Hraunkot 2025 og 2026" },
+        { t: "tafla", titill: "Einkunnir æfingaaðstöðunnar í Hraunkoti 2025 og 2026 (1–5)", dalkar: ["", "2025", "2026"], radir: [
+          ["TrackMan Range", "4,3", "4,3"],
+          ["Sjálfsafgreiðslukerfi", "3,8", "4,1"],
+          ["Golfhermaaðstaðan", "3,5", "3,7"],
+          ["Þrif og snyrtimennska", "3,7", "–"],
+          ["Æfingaaðstaðan í heild sinni", "4,0", "–"]] },
+        { t: "p", texti: "Einkunnir á kvarðanum 1–5. Sjálfsafgreiðslukerfið var GolfMore árið 2025 en GolfNext árið 2026. Þrif og æfingaaðstaðan í heild eru ekki í niðurstöðum 2026." }] },
     { t: "mynd", breidd: "full", stada: "center 45%", src: M + "golfskalinn.jpg", alt: "Golfskáli Keilis á Hvaleyri; áhorfendur og sjónvarpsmyndavél á palli við flötina fyrir framan skálann.", texti: "Golfskálinn á Hvaleyri" },
 
     // ───────── Hvað liggur félagsmönnum á hjarta ─────────

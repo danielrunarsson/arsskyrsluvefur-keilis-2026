@@ -90,13 +90,7 @@ const sida = {
           { heiti: "Sigurlaug Jóhannsdóttir", gildi: "36" },
           { heiti: "Fríða Rut Baldursdóttir", gildi: "36" }] }],
       eftir: [
-        { t: "p", texti: "**Keilisskvísan** í ár er Guðrún Benediktsdóttir, og lengsta teighöggið átti Heiðrún Jóhannsdóttir. Nándarverðlaun voru veitt á öllum fimm par 3 holum Hamarsvallar, og þar komst Karólína Helga Símonardóttir næst holu, aðeins 23 cm frá á 4. holu." },
-        { t: "tafla", snid: "texti", titill: "Nándarverðlaun á Hamarsvelli", dalkar: ["Hola", "Kylfingur", "Frá holu"], radir: [
-          ["1. hola", "Edda Jónasdóttir", "1,11 m"],
-          ["2. hola", "Bergþóra Pálína Björnsdóttir", "5,94 m"],
-          ["3. hola", "Svanhildur Karlsdóttir", "1,70 m"],
-          ["4. hola", "Karólína Helga Símonardóttir", "**23 cm**"],
-          ["5. hola", "Áslaug Hreiðarsdóttir", "2,19 m"]] }] },
+        { t: "p", texti: "**Keilisskvísan** í ár er Guðrún Benediktsdóttir, og lengsta teighöggið átti Heiðrún Jóhannsdóttir. Nándarverðlaun voru veitt á öllum fimm par 3 holum Hamarsvallar, og þar komst Karólína Helga Símonardóttir næst holu, aðeins 23 cm frá á 4. holu." }] },
 
     // ───────── Framundan ─────────
     { t: "hluti", snid: "dokkt", yfirmerking: "Framundan",
