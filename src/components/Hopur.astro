@@ -41,7 +41,7 @@ const lysing = b.lysing ?? `${b.titill ?? ''}: ${tala} ${eining}${b.fyrra !== un
   </svg>
   {b.fyrra !== undefined && munur !== 0 && (
     <p class="f-hopur__skyring" aria-hidden="true">
-      <span><i class="f-hopur__lykill f-hopur__lykill--fast" />{b.skyringFast ?? `${Math.min(tala, fyrra)} ${eining}`.trim()}</span>
+      {b.skyringFast !== '' && <span><i class="f-hopur__lykill f-hopur__lykill--fast" />{b.skyringFast ?? `${Math.min(tala, fyrra)} ${eining}`.trim()}</span>}
       <span><i class={`f-hopur__lykill f-hopur__lykill--${munur > 0 ? 'nytt' : 'farid'}`} />{b.skyringMunur ?? `${munur > 0 ? '+' : '−'}${Math.abs(munur)} frá ${b.fyrraAr ?? 'fyrra ári'}`}</span>
     </p>
   )}

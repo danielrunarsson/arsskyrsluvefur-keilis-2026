@@ -125,16 +125,16 @@ const sida = {
         { t: "folk", snid: "spjold", titill: "Þjálfarateymi Keilis 2026", atridi: [
           { nafn: "Birgir Björn Magnússon", hlutverk: "Íþróttastjóri" },
           { nafn: "Axel Bóasson", hlutverk: "Afreks- og yfirþjálfari" },
-          { nafn: "Karen Sævarsdóttir", hlutverk: "Golfkennari" },
-          { nafn: "Gunnar Geir Gústafsson", hlutverk: "Golfkennari" },
-          { nafn: "Ísak Jasonarson", hlutverk: "Golfkennari" },
-          { nafn: "Helga Lind Þóreyjardóttir", hlutverk: "Leiðbeinandi" },
+          { nafn: "Karen Sævarsdóttir", hlutverk: "Þjálfari" },
+          { nafn: "Gunnar Geir Gústafsson", hlutverk: "Þjálfari" },
+          { nafn: "Ísak Jasonarson", hlutverk: "Þjálfari" },
+          { nafn: "Helga Lind Þóreyjardóttir", hlutverk: "Þjálfari" },
           { nafn: "Hjalti Jóhannsson", hlutverk: "Aðstoðarþjálfari" },
-          { nafn: "Svanberg Addi Stefánsson", hlutverk: "Þjálfari" },
+          { nafn: "Svanberg Addi Stefánsson", hlutverk: "Aðstoðarþjálfari" },
           { nafn: "Víkingur Óli Eyjólfsson", hlutverk: "Aðstoðarþjálfari" },
           { nafn: "Viktor Tumi Valdimarsson", hlutverk: "Aðstoðarþjálfari" },
           { nafn: "Sigurást Júlía Arnarsdóttir", hlutverk: "Aðstoðarþjálfari" },
-          { nafn: "Kristín María Valsdóttir", hlutverk: "Leiðbeinandi" }] }] },
+          { nafn: "Kristín María Valsdóttir", hlutverk: "Aðstoðarþjálfari" }] }] },
 
     // ───────── Nefndir og ráð ─────────
     { t: "hluti", blokkir: [
