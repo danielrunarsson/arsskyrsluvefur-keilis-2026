@@ -372,7 +372,7 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
             if (!m?.manudur) v(bs, `röð ${j + 1}: manudur vantar`);
             for (const k of ['fyrra', 'seinna']) {
               if (m?.[k] !== undefined && !Array.isArray(m[k])) { v(bs, `röð ${j + 1}: ${k} á að vera listi`); continue; }
-              (m?.[k] ?? []).forEach((x, i) => { if (!x?.heiti) v(bs, `röð ${j + 1}, ${k} ${i + 1}: heiti vantar`); });
+              (m?.[k] ?? []).forEach((x, i) => { if (!x?.heiti) v(bs, `röð ${j + 1}, ${k} ${i + 1}: heiti vantar`); if (x?.logo) athugaMynd(bs, x.logo); });
             }
           });
           break;

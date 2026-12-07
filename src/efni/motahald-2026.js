@@ -5,6 +5,7 @@
 // Heilsíða (snid: "heilsida") í böndum (`hluti`), sama uppbygging og 65+ starfið og kvennastarfið.
 
 const M = "myndir/fjarmal-2026/"; // sömu myndir og í fjármálakaflanum
+const MK = "myndir/motahald-2026/merki/"; // merki styrktaraðila og Keilis í mótaskránum í haus
 
 const sida = {
   slug: "motahald", kafli: "felagsstarf", heiti: "Mótahald og skemmtanir", snid: "heilsida",
@@ -20,11 +21,11 @@ const sida = {
       haegri: [
         { t: "motaskrar", dalkar: ["Mótaskrá 2026", "Drög 2027"], athugasemd: "Drögin eru úr mótaáætlun 2027 sem kynnt var stjórn 18. nóvember 2026. Mótin eru aðeins sett á mánuð; dagsetningar verða ákveðnar þegar mótaskráin kemur út í vor. Fjarðarbikarinn er bikarkeppni Keilis.", atridi: [
           { manudur: "Maí", fyrra: [{ heiti: "Bikarkeppni Keilis", dags: "25.–31. maí" }], seinna: [{ heiti: "Fjarðarbikarinn" }] },
-          { manudur: "Júní", fyrra: [{ heiti: "Opna Kristals", dags: "13. júní" }, { heiti: "Jónsmessan", dags: "16. júní" }, { heiti: "Vinkvennamót GK & GO" }, { heiti: "Minningarmót GFS & KP", dags: "28. júní", fellur: true }], seinna: [{ heiti: "Jónsmessan" }, { heiti: "Vinkvennamót GK & GO" }, { heiti: "Opið mót" }] },
-          { manudur: "Júlí", fyrra: [{ heiti: "Meistaramótið", dags: "5.–11. júlí" }, { heiti: "Hvaleyrarbikarinn", dags: "17.–19. júlí" }], seinna: [{ heiti: "Meistaramótið" }, { heiti: "Hvaleyrarbikarinn" }] },
-          { manudur: "Ágúst", fyrra: [{ heiti: "Opna Icewear", dags: "1. ágúst" }, { heiti: "Opna kvennamótið", dags: "15. ágúst" }, { heiti: "Íslandsmót unglinga", dags: "20.–22. ágúst" }], seinna: [{ heiti: "Opna kvennamótið" }] },
-          { manudur: "Sept.", fyrra: [{ heiti: "Fyrirtækjakeppnin", dags: "5. sept." }, { heiti: "FH-mótið" }, { heiti: "Opna NOCCO", dags: "19. sept." }, { heiti: "Haukamótið", dags: "25. sept." }], seinna: [{ heiti: "Íslandsmót unglinga" }, { heiti: "Fyrirtækjakeppnin" }, { heiti: "Haukamótið" }, { heiti: "FH-mótið" }] },
-          { manudur: "Okt.", fyrra: [{ heiti: "Bændaglíman", dags: "10. okt." }], seinna: [{ heiti: "Bændaglíman" }] }] }] },
+          { manudur: "Júní", fyrra: [{ heiti: "Opna Kristals", dags: "13. júní", logo: MK + "kristall.png", logoAlt: "Merki Kristals" }, { heiti: "Jónsmessan", dags: "16. júní" }, { heiti: "Vinkvennamót GK & GO" }, { heiti: "Minningarmót GFS & KP", dags: "28. júní", fellur: true, logo: MK + "keilir.png" }], seinna: [{ heiti: "Jónsmessan" }, { heiti: "Vinkvennamót GK & GO" }, { heiti: "Opið mót" }] },
+          { manudur: "Júlí", fyrra: [{ heiti: "Meistaramótið", dags: "5.–11. júlí", logo: MK + "keilir.png" }, { heiti: "Hvaleyrarbikarinn", dags: "17.–19. júlí" }], seinna: [{ heiti: "Meistaramótið", logo: MK + "keilir.png" }, { heiti: "Hvaleyrarbikarinn" }] },
+          { manudur: "Ágúst", fyrra: [{ heiti: "Opna Icewear", dags: "1. ágúst", logo: MK + "icewear.png", logoAlt: "Merki Icewear" }, { heiti: "Opna kvennamótið", dags: "15. ágúst", logo: MK + "keilir.png" }, { heiti: "Íslandsmót unglinga", dags: "20.–22. ágúst" }], seinna: [{ heiti: "Opna kvennamótið", logo: MK + "keilir.png" }] },
+          { manudur: "Sept.", fyrra: [{ heiti: "Fyrirtækjakeppnin", dags: "5. sept.", logo: MK + "bmw.png", logoAlt: "Merki BMW" }, { heiti: "FH-mótið" }, { heiti: "Opna NOCCO", dags: "19. sept.", logo: MK + "nocco.png", logoAlt: "Merki NOCCO" }, { heiti: "Haukamótið", dags: "25. sept." }], seinna: [{ heiti: "Íslandsmót unglinga" }, { heiti: "Fyrirtækjakeppnin", logo: MK + "keilir.png" }, { heiti: "Haukamótið" }, { heiti: "FH-mótið" }] },
+          { manudur: "Okt.", fyrra: [{ heiti: "Bændaglíman", dags: "10. okt.", logo: MK + "keilir.png" }], seinna: [{ heiti: "Bændaglíman", logo: MK + "keilir.png" }] }] }] },
     { t: "mynd", breidd: "full", stada: "center 45%", src: M + "ahorfendur-vid-sjoinn.jpg", alt: "Áhorfendur fylgja kylfingum eftir braut á sjávarbakkanum, séð úr lofti.", texti: "Mót á Hvaleyrarvelli" },
 
     // ───────── Lykiltölur ─────────

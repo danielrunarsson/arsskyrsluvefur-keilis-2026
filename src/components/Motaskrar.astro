@@ -1,36 +1,50 @@
 ---
 // Mótaskrár (blokk `motaskrar`): tvær mótaskrár bornar saman eftir mánuðum, t.d. mótaskrá ársins og drög að
-// næsta ári. Ein röð á mánuð, einn dálkur á mótaskrá. Mót með `fellur: true` eru yfirstrikuð og merkt
-// „fellur niður“ (líka fyrir skjálesara). Hentar í haus síðu (dökkur grunnur) og í ljós bönd. Sjá README.
+// næsta ári. Ein röð á mánuð, einn dálkur á mótaskrá. Hvert mót fær merki (`logo`, t.d. styrktaraðila eða
+// Keilis) eða lítinn fána á flöt. Mót með `fellur: true` eru yfirstrikuð, dofin og merkt „fellur niður“
+// (líka fyrir skjálesara). Hentar í haus síðu (dökkur grunnur) og í ljós bönd. Sjá README.
+import Mynd from './Mynd.astro';
 const { b } = Astro.props as { b: any };
 const dalkar: string[] = b.dalkar ?? ['Fyrra ár', 'Seinna ár'];
-const fjoldi = (k: 'fyrra' | 'seinna') => b.atridi.reduce((s: number, m: any) => s + (m[k] ?? []).filter((x: any) => !x.fellur).length, 0);
-const samtals = [fjoldi('fyrra'), fjoldi('seinna')];
-const allsFyrra = b.atridi.reduce((s: number, m: any) => s + (m.fyrra ?? []).length, 0);
+const fjoldi = (k: 'fyrra' | 'seinna') => b.atridi.reduce((s: number, m: any) => s + (m[k] ?? []).length, 0);
 ---
 
 <figure class="motaskrar">
   {b.titill && <figcaption class="motaskrar__titill">{b.titill}</figcaption>}
-  <table class="motaskrar__tafla">
-    <thead>
-      <tr>
-        <th scope="col"><span class="sr-only">Mánuður</span></th>
-        <th scope="col">{dalkar[0]} <span class="motaskrar__fjoldi">{allsFyrra} mót</span></th>
-        <th scope="col">{dalkar[1]} <span class="motaskrar__fjoldi">{samtals[1]} mót</span></th>
+  <table class="motaskrar__tafla" role="table">
+    <thead role="rowgroup">
+      <tr role="row">
+        <th scope="col" role="columnheader"><span class="sr-only">Mánuður</span></th>
+        <th scope="col" role="columnheader">{dalkar[0]} <span class="motaskrar__fjoldi">{fjoldi('fyrra')} mót</span></th>
+        <th scope="col" role="columnheader">{dalkar[1]} <span class="motaskrar__fjoldi">{fjoldi('seinna')} mót</span></th>
       </tr>
     </thead>
-    <tbody>
+    <tbody role="rowgroup">
       {b.atridi.map((m: any) => (
-        <tr>
-          <th scope="row" class="motaskrar__manudur">{m.manudur}</th>
+        <tr role="row">
+          <th scope="row" role="rowheader" class="motaskrar__manudur">{m.manudur}</th>
           {(['fyrra', 'seinna'] as const).map((k) => (
-            <td>
+            <td role="cell">
               <ul class="motaskrar__listi">
                 {(m[k] ?? []).map((x: any) => (
                   <li class:list={['motaskrar__mot', { 'motaskrar__mot--fellur': x.fellur }]}>
-                    <span class="motaskrar__heiti">{x.heiti}</span>
-                    {x.dags && <span class="motaskrar__dags">{x.dags}</span>}
-                    {x.fellur && <span class="motaskrar__merki">fellur niður</span>}
+                    <span class="motaskrar__takn">
+                      {x.logo ? (
+                        <Mynd src={x.logo} alt={x.logoAlt ?? ''} skraut={!x.logoAlt} widths={[96, 192]} sizes="48px" />
+                      ) : (
+                        <svg viewBox="0 0 40 40" aria-hidden="true">
+                          <ellipse cx="20" cy="32" rx="15" ry="4.5" class="motaskrar__flot" />
+                          <ellipse cx="17" cy="32" rx="3" ry="1.2" class="motaskrar__hola" />
+                          {!x.fellur && <line x1="17" y1="32" x2="17" y2="7" class="motaskrar__stong" />}
+                          {!x.fellur && <path d="M18 7 L30 11 L18 15Z" class="motaskrar__flagg" />}
+                        </svg>
+                      )}
+                    </span>
+                    <span class="motaskrar__texti">
+                      <span class="motaskrar__heiti">{x.heiti}</span>
+                      {x.dags && <span class="motaskrar__dags">{x.dags}</span>}
+                      {x.fellur && <span class="motaskrar__merki">fellur niður</span>}
+                    </span>
                   </li>
                 ))}
               </ul>
