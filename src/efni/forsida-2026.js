@@ -34,7 +34,7 @@ export default {
   ],
   // Tímalína golfársins á forsíðu (dags, titill, texti, valkvætt: tala + taliTexti, mynd + alt, slug).
   timalina: [
-    { dags: "14. maí", titill: "Hreinsunardagurinn", texti: "Félagsmenn reittu lúpínu, fylltu í kylfuför og fengu kynningu á nýjum golfskála." },
+    { dags: "14. maí", titill: "Hreinsunardagurinn", texti: "Félagsmenn reittu lúpínu, fylltu í kylfuför og fengu kynningu á nýjum golfskála.", mynd: T + "timalina-hreinsunardagur.jpg", alt: "Starfsmaður gatar braut á Hvaleyrarvelli með Toro Procore-götunarvél; appelsínugul dráttarvél stendur á brautinni og íbúðarhús sjást í fjarska." },
     { dags: "18. maí", titill: "Vellirnir opna", texti: "Vellirnir komu vel undan vetri, þótt maí hafi verið 2,4 gráðum kaldari en árið áður.", mynd: T + "timalina-vellirnir-opna.jpg", alt: "Hraunið á Hvaleyrarvelli úr lofti: flatir og brautir milli hraunhóla, göngustígar og sjórinn til hægri." },
     { dags: "19.–21. júní", titill: "Tvöfalt í holukeppni", texti: "Guðrún Brá og Birgir Björn urðu Íslandsmeistarar í holukeppni. Keilisfólk vann síðast báða flokkana árið 2008.", mynd: T + "timalina-holukeppni.jpg", alt: "Tvær myndir hlið við hlið: Guðrún Brá Björgvinsdóttir og Birgir Björn Magnússon, hvort með sinn bikar og blómvönd á golfvelli." },
     { dags: "5.–11. júlí", titill: "Meistaramótið", texti: "Stærsta mót sumarsins hjá félagsmönnum.", tala: "347", taliTexti: "keppendur", mynd: T + "timalina-meistaramot.jpg", alt: "Guðrún Birna Snæþórsdóttir og Axel Bóasson, klúbbmeistarar Keilis, brosa með bikara og verðlaunapeninga." },
