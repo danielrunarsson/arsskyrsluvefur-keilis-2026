@@ -106,7 +106,8 @@ const sida = {
         { t: "listi", atridi: [
           "**Bændaglíman** laugardaginn 10. október var síðasta mót mótaskrárinnar. Skráning var mjög góð og félagsmenn léku tveir og tveir saman og slógu botninn í sumarið.",
           "**Keilisferð til Spánar.** Fimmtudaginn 22. október hélt tæplega 50 manna hópur Keilisfélaga til Fairplay á Spáni í samstarfi við Golfsögu. Hópnum var skipt í tvö lið sem kepptu alla ferðina, meðal annars í Texas, Irish Rumble og betri bolta. Stefnt er að nýrri ferð haustið 2027.",
-          "**Skötuveisla Keilis** á Þorláksmessu er orðin fastur liður í vetrarstarfinu. Síðast mættu 183 gestir í tveimur hollum, og allur ágóði rennur til barna- og unglingastarfs Keilis."] }] },
+          "**Skötuveisla Keilis** á Þorláksmessu er orðin fastur liður í vetrarstarfinu. Síðast mættu 183 gestir í tveimur hollum, og allur ágóði rennur til barna- og unglingastarfs Keilis."] },
+        { t: "mynd", stada: "center 57%", src: "myndir/motahald-2026/kylfingar-hopmynd.jpg", alt: "Fimm brosandi kylfingar í húfum og golfhönskum halla sér saman yfir myndavélina og teygja hendurnar að henni; heiðblár himinn í bakgrunni.", texti: "Félagsskapurinn skiptir ekki minna máli en skorið." }] },
 
     // ───────── Mótaskrá 2027 ─────────
     { t: "hluti", afast: true, jafnt: true,
