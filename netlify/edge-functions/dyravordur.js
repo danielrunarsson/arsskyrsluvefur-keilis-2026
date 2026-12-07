@@ -8,6 +8,10 @@
 // Gestur sem slær inn rétt lykilorð fær vafraköku sem gildir í 30 daga. Kakan er undirrituð
 // með lykilorðinu, svo ef lykilorðinu er breytt þurfa allir að skrá sig inn aftur.
 
+// VORN_VIRK: false = vefurinn opinn öllum, óháð VEF_LYKILORD. Setjið true til að læsa honum aftur.
+// Opnaður 7. desember 2026.
+const VORN_VIRK = false;
+
 const KAKA = 'keilir_adgangur';
 const SLOD = '/__innskraning';
 const GILDISTIMI = 60 * 60 * 24 * 30; // 30 dagar í sekúndum
@@ -102,7 +106,7 @@ function innskraningarsida(aftur, villa) {
 
 export default async (request, context) => {
   const lykilord = Netlify.env.get('VEF_LYKILORD');
-  if (!lykilord) return context.next(); // vörnin slökkt
+  if (!VORN_VIRK || !lykilord) return context.next(); // vörnin slökkt
 
   const rett = await undirskrift(lykilord);
   const url = new URL(request.url);
