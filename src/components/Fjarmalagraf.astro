@@ -1,5 +1,5 @@
 ---
-// Fjármálagröf (blokkir `flogg`, `skorkort`, `foss`, `skipting`, `arasulur`, `skref`, `tolukort`, `skyring`) – smíðuð eftir
+// Fjármálagröf (blokkir `flogg`, `skorkort`, `foss`, `skipting`, `arasulur`, `linurit`, `skref`, `tolukort`, `skyring`) – smíðuð eftir
 // uppbyggingu skjalsins „Fjármál Keilis 2026“, í útliti vefsins. Allt er reiknað við build; engin JavaScript
 // nema sameiginlega hreyfingin (tölur telja upp með data-telja, súlur vaxa með data-vaxa).
 // Sjá README „Fjármálagröf“.
@@ -87,6 +87,26 @@ if (b.t === 'flogg') {
     lysing: `${b.titill}: ` + b.atridi.map((a: any, i: number) => `${snida(vals[i], b.aukastafir ?? 1)} ${eining} (${a.ar})`).join(', ') + '.',
   };
 }
+// ── linurit: ein eða fleiri línur yfir ár á sama ás (t.d. hlutföll í %) ──
+// Línurnar eru SVG sem teygist á breiddina; punktar, merkingar og ás eru HTML svo letur haldist rétt á síma.
+let lina: any = null;
+if (b.t === 'linurit') {
+  const ar: string[] = b.ar.map(String);
+  const radir = b.radir.map((r: any, ri: number) => ({ heiti: r.heiti, ri, v: r.gildi.map((g: unknown) => lesa(g)) }));
+  const allt = radir.flatMap((r: any) => r.v);
+  const skref = Number(b.skref ?? 5);
+  const efst = Math.max(skref, Math.ceil(Math.max(...allt) / skref) * skref);
+  const x = (i: number) => (ar.length === 1 ? 50 : (i / (ar.length - 1)) * 100);
+  const y = (v: number) => 100 - (Math.max(0, v) / efst) * 100;
+  const lin: number[] = [];
+  for (let g = 0; g <= efst; g += skref) lin.push(g);
+  lina = {
+    ar, efst, lin, x, y,
+    radir: radir.map((r: any) => ({ ...r, punktar: r.v.map((v: number, i: number) => `${x(i).toFixed(2)},${y(v).toFixed(2)}`).join(' ') })),
+    bil: 100 / Math.max(1, ar.length - 1),
+  };
+}
+
 ---
 
 {
@@ -281,5 +301,51 @@ if (b.t === 'flogg') {
         <span><i class={`f-skyring__${a.gerd ?? 'sula'}`} />{a.heiti}</span>
       ))}
     </div>
+  )
+}
+{
+  b.t === 'linurit' && lina && (
+    <figure class="f-lina" data-vaxa>
+      {/* Sýnilegur titill kemur úr h3 á undan; þessi er fyrir skjálesara. */}
+      <figcaption class="sr-only">{b.titill}</figcaption>
+      <div class="f-lina__skyring" aria-hidden="true">
+        {lina.radir.map((r: any) => <span><i class={`f-lina__lykill f-lina__lykill--${r.ri}`} />{r.heiti}</span>)}
+      </div>
+      <div class="f-lina__graf" aria-hidden="true">
+        {lina.lin.map((g: number) => (
+          <span class="f-lina__grind" style={`top:${lina.y(g).toFixed(2)}%`}><span>{snida(g, 0)}{eining === '%' ? '%' : ''}</span></span>
+        ))}
+        <div class="f-lina__flotur">
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="f-lina__svg">
+            {lina.radir.map((r: any) => <polyline points={r.punktar} class={`f-lina__ferill f-lina__ferill--${r.ri}`} vector-effect="non-scaling-stroke" />)}
+          </svg>
+          {lina.radir.map((r: any) => r.v.map((v: number, i: number) => (
+            <span class={`f-lina__punktur f-lina__punktur--${r.ri}`} style={`left:${lina.x(i).toFixed(2)}%;top:${lina.y(v).toFixed(2)}%`}>
+              {i === r.v.length - 1 && <span class="f-lina__gildi">{snida(v, b.aukastafir ?? 1)}{eining === '%' ? '%' : ''}</span>}
+            </span>
+          )))}
+          {lina.ar.map((a: string, i: number) => (
+            <span class="f-lina__dalkur" style={`left:${(lina.x(i) - lina.bil / 2).toFixed(2)}%;width:${lina.bil.toFixed(2)}%`}>
+              <span class:list={['f-lina__abending', { 'f-lina__abending--haegri': i >= lina.ar.length - 3 }]}>
+                <strong>{a}</strong>
+                {lina.radir.map((r: any) => <span><i class={`f-lina__lykill f-lina__lykill--${r.ri}`} />{r.heiti}: {snida(r.v[i], b.aukastafir ?? 1)}{eining === '%' ? '%' : ' ' + eining}</span>)}
+              </span>
+            </span>
+          ))}
+        </div>
+        <div class="f-lina__arin">
+          {lina.ar.map((a: string, i: number) => <span style={`left:${lina.x(i).toFixed(2)}%`}><span class="f-lina__langt">{a}</span><span class="f-lina__stutt">’{a.slice(2)}</span></span>)}
+        </div>
+      </div>
+      <table class="sr-only">
+        <thead><tr><th scope="col">Ár</th>{lina.radir.map((r: any) => <th scope="col">{r.heiti}</th>)}</tr></thead>
+        <tbody>
+          {lina.ar.map((a: string, i: number) => (
+            <tr><th scope="row">{a}</th>{lina.radir.map((r: any) => <td>{snida(r.v[i], b.aukastafir ?? 1)} {eining}</td>)}</tr>
+          ))}
+        </tbody>
+      </table>
+      {b.athugasemd && <p class="f-lina__athugasemd">{b.athugasemd}</p>}
+    </figure>
   )
 }
