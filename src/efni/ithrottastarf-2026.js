@@ -80,13 +80,13 @@ const sidur = [
           { t: "p", texti: "Stúlkur hafa verið 28–32% barna í Golfleikjaskólanum frá 2022. Í barna- og unglingastarfinu er hlutfallið lægra: 49 af 213 iðkendum voru stúlkur árið 2026 (23%), og í Abler hefur það verið á bilinu 23–28% frá 2022." },
           { t: "p", texti: "Fjölgun stúlkna hefur ekki haldið í við fjölgun drengja: í Golfleikjaskólanum fjölgaði stúlkum úr 45 í 65 frá 2022 en drengjum úr 105 í 163. Markmið næsta árs er því að hækka hlutfall stúlkna." }],
         haegri: [
-          { t: "sulur", titill: "Börn í Golfleikjaskóla Keilis 2021–2026", eining: "börn", hlutfallAf: "börnum 2026", atridi: [
-            { heiti: "2021 · 39% stúlkur", gildi: "175", pct: 76.8 },
-            { heiti: "2022 · 30% stúlkur", gildi: "150", pct: 65.8 },
-            { heiti: "2023 · 32% stúlkur", gildi: "170", pct: 74.6 },
-            { heiti: "2024 · 28% stúlkur", gildi: "212", pct: 93 },
-            { heiti: "2025 · 29% stúlkur", gildi: "213", pct: 93.4 },
-            { heiti: "2026 · 29% stúlkur", gildi: "228", pct: 100, aherslu: true }] },
+          { t: "sulur", titill: "Börn í Golfleikjaskóla Keilis 2021–2026", eining: "börn", atridi: [
+            { heiti: "2021 · 39% stúlkur", gildi: "175", hlutfall: "39% stúlkur", pct: 76.8 },
+            { heiti: "2022 · 30% stúlkur", gildi: "150", hlutfall: "30% stúlkur", pct: 65.8 },
+            { heiti: "2023 · 32% stúlkur", gildi: "170", hlutfall: "32% stúlkur", pct: 74.6 },
+            { heiti: "2024 · 28% stúlkur", gildi: "212", hlutfall: "28% stúlkur", pct: 93 },
+            { heiti: "2025 · 29% stúlkur", gildi: "213", hlutfall: "29% stúlkur", pct: 93.4 },
+            { heiti: "2026 · 29% stúlkur", gildi: "228", hlutfall: "29% stúlkur", pct: 100, aherslu: true }] },
           { t: "p", texti: "Einstök börn eftir skráningarári samkvæmt Abler. Ársskýrsla 2025 taldi 210 börn það ár." }] },
 
       { t: "hluti", snid: "kort",
@@ -198,8 +198,9 @@ const sidur = [
       { t: "hluti", blokkir: [
         { t: "h2", texti: "Íslandsmeistarar Keilis 2026" },
         { t: "sveitir", samantekt: false, atridi: [
+          { keppni: "Íslandsmótið í holukeppni", stadur: "Urriðavöllur", dags: "19.–21. júní", sveitir: [
+            { heiti: "Guðrún Brá Björgvinsdóttir", saeti: 1, merki: "Meistaraflokkur kvenna", texti: "Efst eftir höggleikshlutann og vann Heiðu Rakel Rafnsdóttur (GM) í úrslitum. Þriðji titillinn (2017, 2021, 2026)." }] },
           { keppni: "Íslandsmótið í holukeppni", stadur: "Hólmsvöllur í Leiru", dags: "19.–21. júní", sveitir: [
-            { heiti: "Guðrún Brá Björgvinsdóttir", saeti: 1, merki: "Meistaraflokkur kvenna", texti: "Efst eftir höggleikshlutann og vann Heiðu Rakel Rafnsdóttur (GM) í úrslitum. Þriðji titillinn (2017, 2021, 2026)." },
             { heiti: "Birgir Björn Magnússon", saeti: 1, merki: "Meistaraflokkur karla", texti: "Jafnt eftir 18 holur í úrslitaleiknum; vann Guðmund Ágúst Kristjánsson (GR) með fugli á fyrstu holu bráðabana. Fyrsti titill hans." }] },
           { keppni: "Íslandsmótið í golfi", stadur: "Korpúlfsstaðir", dags: "6.–9. ágúst", sveitir: [
             { heiti: "Guðrún Brá Björgvinsdóttir", saeti: 1, merki: "Meistaraflokkur kvenna", texti: "283 högg, 1 undir pari, og vann með 5 höggum. Fimmti titillinn í höggleik (2018, 2019, 2020, 2025, 2026); fór fram úr föður sínum, Björgvini Sigurbergssyni, og er næstsigursælasta konan í sögu mótsins." }] },
@@ -568,7 +569,7 @@ const sidur = [
         { t: "h2", texti: "Keppnisferðir með landsliðum Íslands 2026" },
         { t: "sveitir", samantekt: false, atridi: [
           { flokkur: "Unglingalandslið", keppni: "Evrópumót pilta", stadur: "Spánn", dags: "7.–11. júlí", sveitir: [
-            { heiti: "Óliver Elí Björnsson", saeti: 10, merki: "Lið Íslands í 10. sæti", texti: "Einn besti árangur íslensks piltalandsliðs frá upphafi." }] },
+            { heiti: "Óliver Elí Björnsson", texti: "Lið Íslands í 10. sæti, einn besti árangur íslensks piltalandsliðs frá upphafi." }] },
           { flokkur: "Unglingalandslið", keppni: "Evrópumót stúlkna", stadur: "Sviss", dags: "7.–11. júlí", sveitir: [
             { heiti: "Guðrún Brá Björgvinsdóttir", merki: "Þjálfari liðsins" }] },
           { flokkur: "Unglingalandslið", keppni: "European Young Masters", stadur: "Valencia", dags: "júlí", texti: "Þrír af fjórum keppendum Íslands komu úr Keili.", sveitir: [
@@ -600,7 +601,8 @@ const sidur = [
       { t: "hluti", snid: "hetja",
         vinstri: [
           { t: "p", texti: "**Axel Bóasson** og **Guðrún Birna Snæþórsdóttir** urðu klúbbmeistarar Keilis 2026. Viktor Tumi Valdimarsson fór holu í höggi á 17. braut." },
-          { t: "p", texti: "Meistaramótið fór fram 5.–11. júlí. Alls léku **347 keppendur** í 26 flokkum: 322 í 20 flokkum á Hvaleyrarvelli, 7 á Meistaramóti Keilis á Sveinskotsvelli (9.–11. júlí) og 18 á Meistaramóti barna á Sveinskotsvelli (5.–7. júlí). Árið 2025 voru keppendur 365 í 27 flokkum." }],
+          { t: "p", texti: "Meistaramótið fór fram 5.–11. júlí. Alls léku **347 keppendur** í 26 flokkum: 322 í 20 flokkum á Hvaleyrarvelli, 7 á Meistaramóti Keilis á Sveinskotsvelli (9.–11. júlí) og 18 á Meistaramóti barna á Sveinskotsvelli (5.–7. júlí). Árið 2025 voru keppendur 365 í 27 flokkum." },
+          { t: "p", texti: "Leikinn var höggleikur án forgjafar, 72 holur í flestum flokkum og 54 holur í 4. flokki, 65–74 ára, 75 ára og eldri og 12 ára og yngri." }],
         haegri: [
           { t: "hopur", tala: "347", fyrra: "365", fyrraAr: "2025", eining: "keppendur", dalkar: 20, texti: "keppendur á Meistaramótinu, ein golfkúla á hvern",
             skyringFast: "347 keppendur í ár", skyringMunur: "18 færri en 2025",
@@ -614,7 +616,7 @@ const sidur = [
           { t: "mynd", stada: "center 10%", src: M + "klubbmeistarar.jpg", alt: "Guðrún Birna Snæþórsdóttir og Axel Bóasson brosa með gyllta bikara, verðlaunapeninga og blómvendi á Hvaleyrarvelli.", texti: "Klúbbmeistarar Keilis 2026, Guðrún Birna Snæþórsdóttir og Axel Bóasson. Mynd: kylfingur.is" }],
         haegri: [
           { t: "h3", texti: "Nýjungar ársins" },
-          { t: "p", texti: "Leikinn var höggleikur án forgjafar, 72 holur í flestum flokkum og 54 holur í 4. flokki, 65–74 ára, 75 ára og eldri og 12 ára og yngri. Hvergi var leikin punktakeppni heldur höggleikur í öllum flokkum, með hámarki á höggafjölda í fjórða flokki karla og kvenna og í öllum aldursflokkum." },
+          { t: "p", texti: "Hvergi var leikin punktakeppni heldur höggleikur í öllum flokkum, með hámarki á höggafjölda í fjórða flokki karla og kvenna og í öllum aldursflokkum." },
           { t: "p", texti: "Þá var forgjafarflokkunum breytt til að jafna keppnina innan flokka. Nokkrir flokkar réðust í bráðabana um verðlaunasæti, og veðrið var af öllu tagi." }] },
 
       { t: "hluti", blokkir: [

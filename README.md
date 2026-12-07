@@ -176,6 +176,7 @@ hinar dofna og kall sýnir fullt gildi og hlutfall af heild, t.d. „228,0 mkr. 
 | `hlutfallAf` | nei | „40% af …“ (sjálfgefið „heild“) |
 | `ar`, `fyrraAr` | nei | Merki í skýringu og kalli (sjálfgefið ár efnisskrár og árið á undan) |
 | `atridi[].heiti`, `gildi`, `pct` | já | Heiti, gildi (íslenskt snið) og lengd súlu 0–100 |
+| `atridi[].hlutfall` | nei | Texti í stað reiknaða hlutfallsins í kalli og fyrir skjálesara, t.d. „39% stúlkur“ |
 | `atridi[].aherslu` / `daufur` | nei | Gyllt súla / dauf súla (samanburður, utan heildar) |
 | `atridi[].fyrra` | nei | Gildi fyrra árs, t.d. `"202,4"`: mjó súla undir, skýring (2025/2024) og breyting í kalli („+12,6%“) |
 | `atridi[].fyrraPct` | nei | Lengd mjóu súlunnar 0–100; reiknuð úr `pct × fyrra / gildi` ef henni er sleppt |
