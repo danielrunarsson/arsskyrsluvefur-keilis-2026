@@ -32,7 +32,6 @@ const sida = {
             { heiti: "Vinsælasti borgarinn", gildi: "Með osti" }],
           athugasemd: "Algengasta breytingin:|„mínus tómatar“ – 24 sinnum",
           kvedja: "Takk fyrir komuna!" }] },
-    { t: "mynd", breidd: "full", stada: "center 60%", src: M + "jolahladbord-pate.jpg", alt: "Paté í smjördeigi með berjum og sultu á jólahlaðborði.", texti: "Af jólahlaðborðinu í golfskálanum" },
 
     // ───────── Lykiltölur ─────────
     { t: "hluti", blokkir: [
