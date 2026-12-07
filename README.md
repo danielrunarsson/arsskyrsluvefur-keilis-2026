@@ -453,6 +453,7 @@ Edge-fall sem læsir öllum vefnum á bak við einfalda innskráningarsíðu. **
 byggja vefinn aftur (*Deploys → Trigger deploy*).
 
 - Breytan ekki til eða tóm → vörnin er slökkt og vefurinn opinn öllum.
+- Fastinn `VORN_VIRK` efst í skránni slekkur líka á vörninni (`false`) án þess að snerta Netlify-stillingar. Vefurinn var opnaður þannig 7. desember 2026.
 - Rétt lykilorð gefur vafraköku sem gildir í 30 daga. Kakan er undirrituð með lykilorðinu, svo nýtt lykilorð skráir alla út.
 - Á meðan vörnin er á sjá leitarvélar og deilingarforskoðanir (Facebook o.fl.) aðeins innskráningarsíðuna.
 - Lighthouse í deployi prófar byggðu skrárnar beint og fer ekki í gegnum vörnina.
