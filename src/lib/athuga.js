@@ -36,6 +36,7 @@ const BLOKKIR = {
   foss: ['*titill', '*atridi', 'eining', 'deila'],
   skipting: ['titill', '*atridi', 'eining', 'deila', 'litir', 'merkiFra', 'aukastafir', 'lina'],
   arasulur: ['*titill', '*atridi', 'eining', 'deila', 'skyring', 'aukastafir', 'allarTolur'],
+  linurit: ['*titill', '*ar', '*radir', 'eining', 'aukastafir', 'skref', 'athugasemd'],
   tolukort: ['*atridi'],
   skyring: ['*atridi'],
   skref: ['*atridi'],
@@ -260,6 +261,15 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
             if (!ER_TALA(String(a?.gildi ?? '').replace(/^\+/, ''))) v(bs, `atriði ${j + 1}: gildi á að vera tala, t.d. "63,1" (er ${a?.gildi})`);
             if (b.t === 'skorkort' && !ER_TALA(a?.fyrra ?? '')) v(bs, `atriði ${j + 1}: fyrra á að vera tala (er ${a?.fyrra})`);
           });
+          break;
+        case 'linurit':
+          if (!Array.isArray(b.ar) || !b.ar.length) v(bs, 'ar á að vera listi af árum, t.d. ["2025", "2026"]');
+          (Array.isArray(b.radir) ? b.radir : []).forEach((r, j) => {
+            if (!r?.heiti) v(bs, `lína ${j + 1}: heiti vantar`);
+            if (!Array.isArray(r?.gildi) || r.gildi.length !== (b.ar?.length ?? 0)) v(bs, `lína ${j + 1}: gildi á að vera listi jafnlangur ar`);
+            else r.gildi.forEach((g, k) => { if (!ER_TALA(String(g))) v(bs, `lína ${j + 1}, gildi ${k + 1}: á að vera tala (er ${g})`); });
+          });
+          if ((b.radir?.length ?? 0) > 4) v(bs, 'mest fjórar línur í einu línuriti');
           break;
         case 'arshjol':
           atr.forEach((a, j) => {

@@ -114,13 +114,13 @@ const ARASULUR = {
   vinstri: [
     { t: "h3", texti: "Tekjur, m.kr." },
     { t: "arasulur", titill: "Tekjur 2016–2026, m.kr.", skyring: false, atridi: [
-      { ar: "2016", gildi: "208,1" }, { ar: "2017", gildi: "217,8" }, { ar: "2018", gildi: "217,1" }, { ar: "2019", gildi: "247,0" },
+      { ar: "2016", gildi: "208,1" }, { ar: "2017", gildi: "217,8" }, { ar: "2018", gildi: "242,7" }, { ar: "2019", gildi: "254,0" },
       { ar: "2020", gildi: "264,7" }, { ar: "2021", gildi: "293,2" }, { ar: "2022", gildi: "324,6" }, { ar: "2023", gildi: "408,9" },
       { ar: "2024", gildi: "474,8" }, { ar: "2025", gildi: "569,3" }, { ar: "2026", gildi: "632,4", aherslu: true }] }],
   haegri: [
     { t: "h3", texti: "Hagnaður ársins, m.kr." },
     { t: "arasulur", titill: "Hagnaður 2016–2026, m.kr.", skyring: false, atridi: [
-      { ar: "2016", gildi: "4,3" }, { ar: "2017", gildi: "0,4" }, { ar: "2018", gildi: "−5,8" }, { ar: "2019", gildi: "2,3" },
+      { ar: "2016", gildi: "4,3" }, { ar: "2017", gildi: "0,4" }, { ar: "2018", gildi: "8,0" }, { ar: "2019", gildi: "9,3" },
       { ar: "2020", gildi: "12,1" }, { ar: "2021", gildi: "8,1" }, { ar: "2022", gildi: "17,5" }, { ar: "2023", gildi: "8,9" },
       { ar: "2024", gildi: "10,4" }, { ar: "2025", gildi: "25,9" }, { ar: "2026", gildi: "63,1", aherslu: true }] }],
   eftir: [{ t: "skyring", atridi: [{ heiti: "Fyrri ár", gerd: "fyrri" }, { heiti: "2026", gerd: "sula" }] }],
@@ -131,13 +131,13 @@ const ARASULUR_AAETLUN = {
   vinstri: [
     { t: "h3", texti: "Tekjur, m.kr." },
     { t: "arasulur", titill: "Tekjur 2016–2026 og áætlun 2027, m.kr.", skyring: false, atridi: [
-      { ar: "2016", gildi: "208,1" }, { ar: "2017", gildi: "217,8" }, { ar: "2018", gildi: "217,1" }, { ar: "2019", gildi: "247,0" },
+      { ar: "2016", gildi: "208,1" }, { ar: "2017", gildi: "217,8" }, { ar: "2018", gildi: "242,7" }, { ar: "2019", gildi: "254,0" },
       { ar: "2020", gildi: "264,7" }, { ar: "2021", gildi: "293,2" }, { ar: "2022", gildi: "324,6" }, { ar: "2023", gildi: "408,9" },
       { ar: "2024", gildi: "474,8" }, { ar: "2025", gildi: "569,3" }, { ar: "2026", gildi: "632,4", aherslu: true }, { ar: "2027", gildi: "669,2", aaetlun: true }] }],
   haegri: [
     { t: "h3", texti: "Hagnaður ársins, m.kr." },
     { t: "arasulur", titill: "Hagnaður 2016–2026 og áætlun 2027, m.kr.", skyring: false, atridi: [
-      { ar: "2016", gildi: "4,3" }, { ar: "2017", gildi: "0,4" }, { ar: "2018", gildi: "−5,8" }, { ar: "2019", gildi: "2,3" },
+      { ar: "2016", gildi: "4,3" }, { ar: "2017", gildi: "0,4" }, { ar: "2018", gildi: "8,0" }, { ar: "2019", gildi: "9,3" },
       { ar: "2020", gildi: "12,1" }, { ar: "2021", gildi: "8,1" }, { ar: "2022", gildi: "17,5" }, { ar: "2023", gildi: "8,9" },
       { ar: "2024", gildi: "10,4" }, { ar: "2025", gildi: "25,9" }, { ar: "2026", gildi: "63,1", aherslu: true }, { ar: "2027", gildi: "55,6", aaetlun: true }] }],
   eftir: [{ t: "skyring", atridi: [{ heiti: "Fyrri ár", gerd: "fyrri" }, { heiti: "2026", gerd: "sula" }, { heiti: "Áætlun 2027", gerd: "aaetlun" }] }],
@@ -260,6 +260,21 @@ const sidur = [
           { heiti: "Hagnaður ársins", tala: "63,1", breyting: "+143,4%", texti: "frá 2025" },
           { heiti: "EBITDA-hlutfall", tala: "13,4%", texti: "var 7,8%" }] },
         { t: "p", texti: "Allar fjárhæðir í milljónum króna (m.kr.). Breyting miðast við rekstrarárið 2025." }] },
+      // ───────── Tíu ár: EBITDA- og hagnaðarhlutfall ─────────
+      { t: "hluti", afast: true, jafnt: true,
+        vinstri: [
+          { t: "h2", texti: "Hæstu hlutföll í tíu ár" },
+          { t: "p", texti: "EBITDA-hlutfallið sýnir hve stór hluti teknanna verður eftir þegar daglegur rekstur hefur verið greiddur. Hagnaðarhlutfallið sýnir hvað stendur eftir þegar afskriftir og fjármagnsliðir hafa líka verið greiddir." },
+          { t: "p", texti: "Árið 2026 voru bæði hlutföllin þau hæstu síðustu tíu ár: **EBITDA-hlutfallið 13,4%** og **hagnaðarhlutfallið 10,0%**. Hæst höfðu þau áður farið í 11,0% og 5,4% árið 2022." },
+          { t: "p", texti: "Árin 2023 og 2024 lækkuðu hlutföllin. Veitingasalan, sem kom inn í rekstur klúbbsins 2023 og stendur á pari, eykur tekjurnar en ekki afganginn, og skýrir það að hluta." }],
+        haegri: [
+          { t: "h3", texti: "Hlutfall af rekstrartekjum 2017–2026" },
+          { t: "linurit", titill: "EBITDA-hlutfall og hagnaðarhlutfall Keilis 2017–2026, hlutfall af rekstrartekjum", eining: "%", aukastafir: 1,
+            ar: ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"],
+            radir: [
+              { heiti: "EBITDA-hlutfall", gildi: ["8,2", "9,6", "10,4", "10,9", "8,4", "11,0", "6,4", "6,1", "7,8", "13,4"] },
+              { heiti: "Hagnaðarhlutfall", gildi: ["0,2", "3,3", "3,6", "4,6", "2,8", "5,4", "2,2", "2,2", "4,6", "10,0"] }],
+            athugasemd: "Heimild: ársreikningar Keilis 2017–2026. EBITDA 2022 eins og hún var endurflokkuð í ársreikningi 2023." }] },
 
       { t: "mynd", breidd: "full", src: M + "16-hola-kvold.jpg", stada: "center 40%", alt: "Braut og glompa á Hvaleyrarvelli í kvöldsól; sjórinn við sjóndeildarhring." },
 
