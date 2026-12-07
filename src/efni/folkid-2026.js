@@ -145,7 +145,7 @@ const sida = {
         { heiti: "Markaðsnefnd (markaðsmál og skemmtanir)", texti: "Guðríður Hjördís Baldursdóttir formaður, Bjarni Þór Gunnlaugsson, Silja Rún Gunnlaugsdóttir, Vikar Jónasson og Ólafur Þór Ágústsson." },
         { heiti: "Íþróttanefnd (íþrótta-, forgjafar- og nýliðamál)", texti: "Lilja Guðríður Karlsdóttir formaður, Sveinn Sigurbergsson, Birgir Björn Magnússon, Axel Bóasson og Ólafur Þór Ágústsson." },
         { heiti: "Mannvirkjanefnd (mannvirkja- og vallarmál)", texti: "Ólafur Ingi Tómasson formaður, Bjarni Þór Gunnlaugsson, Guðríður Hjördís Baldursdóttir, Lilja Guðríður Karlsdóttir, Sveinn Sigurbergsson, Ólafur Þór Ágústsson, Haukur Jónsson, Ingibergur Alex Elvarsson og Rúnar Geir Gunnarsson." },
-        { heiti: "Byggingarnefnd (stækkun golfskálans)", texti: "Tryggvi Jónsson, Guðmundur Örn Óskarsson, Lilja Guðríður Karlsdóttir, Snorri Steinn Þórðarsson arkitekt og Ólafur Þór Ágústsson." },
+        { heiti: "Byggingarnefnd (stækkun golfskálans)", texti: "Tryggvi Jónsson formaður, Guðmundur Örn Óskarsson, Lilja Guðríður Karlsdóttir, Snorri Steinn Þórðarsson arkitekt og Ólafur Þór Ágústsson." },
         { heiti: "Foreldraráð", texti: "Karen Ósk Lárusdóttir formaður, Birgir Björn Magnússon íþróttastjóri og ritari, Ingibjörg Sveinsdóttir, Guðvarður Björgvin Ólafsson, Guðmundur Valgeir Gunnarsson, Gunnar Þór Sigurjónsson, Elva Rut Sigmarsdóttir og Símon Örn Birgisson." },
         { heiti: "Öldunganefnd 65+", texti: "Már Sveinbjörnsson formaður, Lucinda Grímsdóttir, Björk Ingvarsdóttir, Erna Jónsdóttir, Gunnar Hjaltalín og Þórir Gíslason." },
         { heiti: "Kvennanefnd", texti: "Rósa Lyng Svavarsdóttir formaður, Kristín Geirsdóttir, Nína Edvardsdóttir, Rut Sigurvinsdóttir, Sigrún Einarsdóttir og Sigurlaug Jóhannsdóttir." },
