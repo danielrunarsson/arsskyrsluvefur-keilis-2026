@@ -149,7 +149,7 @@ const GOLFSKALI = { t: "hluti", snid: "dokkt", jafnt: true, midja: true, yfirmer
     { t: "p", texti: "Á árinu var undirritaður samningur við Hafnarfjarðarbæ um stækkun golfskálans. Kostnaðaráætlun er 583,4 m.kr. Bærinn greiðir 80%, eða 466,8 m.kr., og hlutur Keilis er 116,6 m.kr. Til að fjármagna framkvæmdina hefur klúbburinn aðgang að allt að 400 m.kr. lánalínu hjá Landsbankanum, og fyrstu 20 m.kr. af hlut Keilis eru áætlaðar í nóvember 2026." },
     { t: "skipting", litir: "bjart", merkiFra: 50, aukastafir: 1, atridi: [{ heiti: "Hafnarfjarðarbær", gildi: "466,8" }, { heiti: "Keilir", gildi: "116,6" }] }],
   haegri: [
-    { t: "mynd", src: M + "golfskalinn.jpg", alt: "Golfskáli Keilis á Hvaleyri; áhorfendur og sjónvarpsmyndavél á palli við flötina fyrir framan skálann.", texti: "Golfskálinn á Hvaleyri" }],
+    { t: "mynd", src: "myndir/ithrottir-2026/framkvaemdir-golfskali.jpg", alt: "Loftmynd af golfskála Keilis og bílastæði; grafa og jarðrask við skálann þar sem stækkunin hefst.", texti: "Framkvæmdir hafnar við golfskálann" }],
   eftir: [
     { t: "skref", atridi: [
       { dags: "Ágúst 2026", tala: "25,0", texti: "Fyrsta greiðsla, komin inn", lokid: true },
