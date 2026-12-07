@@ -10,6 +10,7 @@
 const F = "myndir/fjarmal-2026/";
 const I = "myndir/ithrottir-2026/";
 const V = "myndir/vallarstjori-2026/";
+const T = "myndir/forsida-2026/"; // myndir skornar til fyrir tímalínuna (breiðar, 2:1)
 
 export default {
   efnisar: "2026",
@@ -34,14 +35,14 @@ export default {
   // Tímalína golfársins á forsíðu (dags, titill, texti, valkvætt: tala + taliTexti, mynd + alt, slug).
   timalina: [
     { dags: "14. maí", titill: "Hreinsunardagurinn", texti: "Félagsmenn reittu lúpínu, fylltu í kylfuför og fengu kynningu á nýjum golfskála." },
-    { dags: "18. maí", titill: "Vellirnir opna", texti: "Vellirnir komu vel undan vetri, þótt maí hafi verið 2,4 gráðum kaldari en árið áður." },
-    { dags: "19.–21. júní", titill: "Keilir vinnur báða flokka í holukeppni", texti: "Guðrún Brá Björgvinsdóttir og Birgir Björn Magnússon urðu Íslandsmeistarar í holukeppni, í fyrsta sinn hjá Keilisfólki síðan 2008." },
-    { dags: "5.–11. júlí", titill: "Meistaramótið", texti: "Stærsta mót sumarsins hjá félagsmönnum.", tala: "347", taliTexti: "keppendur" },
+    { dags: "18. maí", titill: "Vellirnir opna", texti: "Vellirnir komu vel undan vetri, þótt maí hafi verið 2,4 gráðum kaldari en árið áður.", mynd: T + "timalina-vellirnir-opna.jpg", alt: "Hraunið á Hvaleyrarvelli úr lofti: flatir og brautir milli hraunhóla, göngustígar og sjórinn til hægri." },
+    { dags: "19.–21. júní", titill: "Keilir vinnur báða flokka í holukeppni", texti: "Guðrún Brá Björgvinsdóttir og Birgir Björn Magnússon urðu Íslandsmeistarar í holukeppni, í fyrsta sinn hjá Keilisfólki síðan 2008.", mynd: T + "timalina-holukeppni.jpg", alt: "Tvær myndir hlið við hlið: Guðrún Brá Björgvinsdóttir og Birgir Björn Magnússon, hvort með sinn bikar og blómvönd á golfvelli." },
+    { dags: "5.–11. júlí", titill: "Meistaramótið", texti: "Stærsta mót sumarsins hjá félagsmönnum.", tala: "347", taliTexti: "keppendur", mynd: T + "timalina-meistaramot.jpg", alt: "Guðrún Birna Snæþórsdóttir og Axel Bóasson, klúbbmeistarar Keilis, brosa með bikara og verðlaunapeninga." },
     { dags: "6.–9. ágúst", titill: "Guðrún Brá Íslandsmeistari í fimmta sinn", texti: "Hún vann Íslandsmótið í golfi með fimm höggum og er nú næstsigursælasta konan í sögu mótsins.", mynd: I + "gudrun-bra-islandsmeistari.jpg", alt: "Guðrún Brá Björgvinsdóttir brosir og lyftir Íslandsmeistarabikarnum hátt á loft á golfvelli." },
-    { dags: "18. ágúst", titill: "Fullt hús fyrir Óliver Elí", texti: "Félagar og fólk úr golfhreyfingunni tóku á móti sigurvegara Boys' Amateur í golfskálanum." },
-    { dags: "20.–22. ágúst", titill: "Íslandsmót unglinga á Hvaleyrarvelli", texti: "Allir 18 keppendur Keilis komust í gegnum niðurskurð og Elva María Jónsdóttir og Halldór Jóhannsson urðu Íslandsmeistarar 15–16 ára.", tala: "2", taliTexti: "Íslandsmeistaratitlar á heimavelli" },
+    { dags: "18. ágúst", titill: "Fullt hús fyrir Óliver Elí", texti: "Félagar og fólk úr golfhreyfingunni tóku á móti sigurvegara Boys' Amateur í golfskálanum.", mynd: T + "timalina-oliver-eli.jpg", alt: "Óliver Elí Björnsson í rauðri pólóskyrtu krýpur á golfvelli við hlið stórs silfurbikars." },
+    { dags: "20.–22. ágúst", titill: "Íslandsmót unglinga á Hvaleyrarvelli", texti: "Allir 18 keppendur Keilis komust í gegnum niðurskurð og Elva María Jónsdóttir og Halldór Jóhannsson urðu Íslandsmeistarar 15–16 ára.", tala: "2", taliTexti: "Íslandsmeistaratitlar á heimavelli", mynd: T + "timalina-islandsmot-unglinga.jpg", alt: "Fjórir ungir Íslandsmeistarar standa með bikara á Hvaleyrarvelli, þar á meðal Elva María Jónsdóttir og Halldór Jóhannsson." },
     { dags: "30. september", titill: "Fyrsta skóflustungan", texti: "Framkvæmdir við stækkun golfskálans hófust.", mynd: I + "skoflustunga-uti.jpg", alt: "Þrír menn stíga saman á skóflu á grasbala við golfskálann við fyrstu skóflustunguna; fánar Keilis og Hvaleyrarvöllur í baksýn." },
-    { dags: "10. október", titill: "Bændaglíman", texti: "Síðasta mót ársins.", tala: "90", taliTexti: "keppendur" },
+    { dags: "10. október", titill: "Bændaglíman", texti: "Síðasta mót ársins.", tala: "90", taliTexti: "keppendur", mynd: T + "timalina-baendagliman.jpg", alt: "Fjórir brosandi kylfingar í húfum skála í litlum glösum í skýli við völlinn á Bændaglímunni." },
     { dags: "10. nóvember", titill: "Hvaleyrarvöllur lokar", texti: "Tæpum þremur vikum síðar en árið áður.", tala: "177", taliTexti: "dagar opinn", mynd: V + "regnbogi.jpg", alt: "Tvöfaldur regnbogi yfir grænni braut og flaggi á Hvaleyrarvelli; hraun í forgrunni." },
     { dags: "8. desember", titill: "Aðalfundur", texti: "Stjórnin kynnir starfsárið og ársreikninginn fyrir félagsmönnum." }
   ],
