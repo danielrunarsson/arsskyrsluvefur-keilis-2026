@@ -2429,6 +2429,13 @@ html.hreyfing [data-vaxa].synilegt .b-sulur__sula {
   .b-tvidalka--midja {
     align-items: center;
   }
+  /* botn: síðasta blokk hvors dálks (t.d. mynd) nær niður að sömu línu */
+  .b-tvidalka--botn {
+    align-items: stretch;
+  }
+  .b-tvidalka--botn > .b-tvidalka__dalkur > :last-child {
+    margin-top: auto;
+  }
   .hluti--hetja .b-tvidalka {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
     align-items: center;

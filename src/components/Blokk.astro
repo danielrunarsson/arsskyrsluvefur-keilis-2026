@@ -263,7 +263,7 @@ const tenglar = (b.t === 'undirsidur' || b.t === 'tenglar' ? b.atridi : [])
         {b.yfirmerking && !b.vinstri && <div class="yfirmerking yfirmerking--gull">{b.yfirmerking}</div>}
         {(b.blokkir ?? []).map((x: any) => <Astro.self b={x} stig={3} samhengi={samhengi} />)}
         {(b.vinstri || b.haegri) && (
-          <div class:list={['b-tvidalka', { 'b-tvidalka--jafnt': b.jafnt, 'b-tvidalka--midja': b.midja }]}>
+          <div class:list={['b-tvidalka', { 'b-tvidalka--jafnt': b.jafnt, 'b-tvidalka--midja': b.midja, 'b-tvidalka--botn': b.botn }]}>
             <div class="b-tvidalka__dalkur">
               {b.yfirmerking && <div class="yfirmerking yfirmerking--gull">{b.yfirmerking}</div>}
               {(b.vinstri ?? []).map((x: any) => <Astro.self b={x} stig={3} samhengi={samhengi} />)}
