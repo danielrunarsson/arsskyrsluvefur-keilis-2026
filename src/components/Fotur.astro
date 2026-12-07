@@ -39,13 +39,15 @@ const { gerd } = Astro.props;
           ))}
         </div>
       )}
-      <div>
-        Kynning stjórnar á aðalfundi
-        <br />
-        <a class="undirstrikad" href={efni.kynningPdf} target="_blank" rel="noopener">
-          Sækja PDF
-        </a>
-      </div>
+      {efni.kynningPdf && (
+        <div>
+          Kynning stjórnar á aðalfundi
+          <br />
+          <a class="undirstrikad" href={efni.kynningPdf} target="_blank" rel="noopener">
+            Sækja PDF
+          </a>
+        </div>
+      )}
     </footer>
   ) : (
     <footer class="fotur fotur--litill">
