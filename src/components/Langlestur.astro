@@ -77,9 +77,9 @@ const yfirlysing = (t: string) => {
         </a>
       ))
     }
-    <a class="hnappur langlestur__pdf" href={efni.kynningPdf} target="_blank" rel="noopener">
+    {efni.kynningPdf && <a class="hnappur langlestur__pdf" href={efni.kynningPdf} target="_blank" rel="noopener">
       Kynning stjórnar (PDF) ↓
-    </a>
+    </a>}
   </nav>
 
   <article class="langlestur__texti">
