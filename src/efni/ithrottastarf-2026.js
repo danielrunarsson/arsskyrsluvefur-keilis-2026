@@ -881,7 +881,7 @@ const sidur = [
             "Hegðun hans á vellinum er til fyrirmyndar.",
             "Frábær liðsmaður.",
             "Fylgir leiðbeiningum og tilmælum samviskusamlega."] }] },
-      // Þrautseigjuverðlaunin 2026: Benedikt Jónasson (í töflunni; rökstuðningur ekki kominn).
+      // Þrautseigjuverðlaunin 2026: Benedikt Jónasson, aðeins í töflunni (enginn sérkafli).
 
       { t: "hluti", blokkir: [
         { t: "h3", texti: "Fyrri handhafar viðurkenninga" },
