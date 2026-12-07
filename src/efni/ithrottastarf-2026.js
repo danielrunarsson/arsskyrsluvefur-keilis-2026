@@ -146,7 +146,9 @@ const sidur = [
             "**Stúlkur í lægra hlutfalli.** Fjölgun stúlkna hefur ekki haldið í við fjölgun drengja. Stúlkur eru 49 af 213 iðkendum í barna- og unglingastarfi, eða 23%, og konum og stúlkum á mótaröðum GSÍ fækkaði úr 21 í 20 milli ára. Við þurfum sérstakt átak til að fá fleiri stúlkur í golfið og halda þeim.",
             "**Brottfall unglinga.** Alls hættu 17,2% iðkenda á aldrinum 13–16 ára milli ára. Markmið okkar er að lækka það í 10%.",
             "**Vöxturinn reynir á aðstöðu og þjálfara.** Iðkendum hefur fjölgað um 55% frá 2021 og á almennum æfingum eru allt að 12 iðkendur á hvern þjálfara. Aðstaðan í Hraunkoti og þjálfarateymið þurfa að vaxa með.",
-            "**Kostnaður fjölskyldna.** Keppnis- og landsliðsferðir erlendis eru dýrar fyrir fjölskyldur, og börnin missa úr skóla á meðan."] }] },
+            "**Kostnaður fjölskyldna.** Keppnis- og landsliðsferðir erlendis eru dýrar fyrir fjölskyldur, og börnin missa úr skóla á meðan.",
+            "**Óljós viðmið fyrir afreksstig.** Forgjöf er orðin ótraustur mælikvarði á getu afrekskylfinga. Almennum hringjum í forgjöf afreks- og meistaraflokkskylfinga hefur fjölgað. Þeir eru leiknir við ólíkar aðstæður og segja minna um getu í keppni. Viðmiðin sem við notum til að raða kylfingum í stig og hópa eru því illa skilgreind.",
+            "**Óskýr einstaklingsþjálfun.** Í afrekshópum og meistaraflokki er ekki nógu skýrt hvaða gögnum er safnað um hvern kylfing og hvaða mælingar eru gerðar. Það er heldur ekki skýrt hvernig niðurstöðurnar nýtast í þjálfun hans."] }] },
 
       { t: "hluti", afast: true, jafnt: true,
         blokkir: [
@@ -171,7 +173,9 @@ const sidur = [
             "**Hærra hlutfall stúlkna.** Fjölga stúlkum um 30%: í barna- og unglingastarfi úr 49 í 64 og konum og stúlkum á mótaröðum GSÍ úr 20 í 26. Þannig viljum við hækka hlutfall stúlkna, sem nú er 23% í barna- og unglingastarfi.",
             "**Minna brottfall.** Lækka brottfall 13–16 ára úr 17,2% í undir 15%, á leiðinni að 10%.",
             "**Þjálfun.** Allir í þjálfarateyminu ljúki að minnsta kosti Þjálfaranámskeiði ÍSÍ 1. stigi (tíu af tólf í ár).",
-            "**Halda áfram á unglingamótaröðinni.** Unglingarnir náðu lægsta meðalskori og flestum verðlaunasætum síðustu sex ára. Markmiðið er að halda því stigi þegar stór hópur færist upp í flokk 17–18 ára."] }] },
+            "**Halda áfram á unglingamótaröðinni.** Unglingarnir náðu lægsta meðalskori og flestum verðlaunasætum síðustu sex ára. Markmiðið er að halda því stigi þegar stór hópur færist upp í flokk 17–18 ára.",
+            "**Sanngjörn flokkun eftir getu.** Að finna sanngjarna leið til að flokka kylfinga eftir getu. Hún á að byggja á árangri við sömu leikaðstæður, t.d. skori á mótum og mótaröðum, frekar en á forgjöf einni saman.",
+            "**Skilgreind gögn og einstaklingsáætlanir.** Að skilgreina nákvæmlega hvaða gögnum við söfnum og hvaða mælingar við gerum á afreks- og meistaraflokkskylfingum. Hver kylfingur fær síðan áætlun um hvernig hann bætir þær mælingar."] }] },
 
       { t: "hluti", snid: "dokkt", yfirmerking: "Lokaorð",
         blokkir: [

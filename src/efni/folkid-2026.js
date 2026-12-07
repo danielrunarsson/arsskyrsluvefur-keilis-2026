@@ -8,7 +8,7 @@
 
 const sida = {
   slug: "folkid", kafli: "stjorn", heiti: "Fólkið", snid: "heilsida",
-  fyrirsogn: "Fólkið á bak við ", fyrirsognSkaletrun: "Keili", kicker: "Ársskýrsla Keilis 2026 · Fólkið",
+  fyrirsogn: "Lykilfólk ", fyrirsognSkaletrun: "Keilis", kicker: "Ársskýrsla Keilis 2026 · Fólkið",
   heimild: "https://2025.keilir.is/skyrsla-stjornar-folkid/",
   blokkir: [
     // ───────── Haus ─────────
