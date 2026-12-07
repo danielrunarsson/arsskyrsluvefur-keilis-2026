@@ -881,12 +881,12 @@ const sidur = [
             "Hegðun hans á vellinum er til fyrirmyndar.",
             "Frábær liðsmaður.",
             "Fylgir leiðbeiningum og tilmælum samviskusamlega."] }] },
-      // Þrautseigjuverðlaunin 2026: handhafi ekki kominn í skjal íþróttastjóra (bætt við þegar hann liggur fyrir).
+      // Þrautseigjuverðlaunin 2026: Benedikt Jónasson (í töflunni; rökstuðningur ekki kominn).
 
       { t: "hluti", blokkir: [
         { t: "h3", texti: "Fyrri handhafar viðurkenninga" },
         { t: "tafla", snid: "texti", titill: "Handhafar viðurkenninga Keilis 2012–2026", dalkar: ["Ár", "Bjartasta vonin", "Framfarabikar karla", "Framfarabikar kvenna", "Háttvísisbikarinn", "Þrautseigjuverðlaunin"], radir: [
-          ["2026", "Elva María Jónsdóttir", "Hilmir Ingvi Heimisson", "Tinna Alexía Harðardóttir", "Bjarki Hrafn Guðmundsson", "–"],
+          ["2026", "Elva María Jónsdóttir", "Hilmir Ingvi Heimisson", "Tinna Alexía Harðardóttir", "Bjarki Hrafn Guðmundsson", "Benedikt Jónasson"],
           ["2025", "Máni Freyr Vigfússon", "Viktor Tumi Valdimarsson", "Sigurást Júlía Arnarsdóttir", "Víkingur Óli Eyjólfsson", "Henning Á. Bjarnason"],
           ["2024", "Óliver Elí Björnsson", "Máni Freyr Vigfússon", "Elva María Jónsdóttir", "Skúli Gunnar Ágústsson", "Bjarni Jóhannsson"],
           ["2023", "Halldór Jóhannsson", "Óliver Elí Björnsson", "Guðrún Birna Snæþórsdóttir", "Jón Árni Kárason", "Þórdís Geirsdóttir"],
