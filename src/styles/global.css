@@ -2307,8 +2307,15 @@ html.hreyfing [data-vaxa].synilegt .b-sulur__sula {
 .hluti {
   padding: clamp(28px, 4vw, 64px) var(--gutter);
 }
-.hluti--afast {
+/* afast: band sem heldur áfram beint undir hvítu bandi fær ekkert bil að ofan. Á eftir mynd í fullri breidd,
+   lituðu bandi (kort) eða dökku bandi heldur það venjulegu bili svo textinn fari ekki ofan í það sem er fyrir ofan. */
+.hluti:not(.hluti--kort, .hluti--dokkt) + .hluti--afast {
   padding-top: 0;
+}
+/* Mynd í fullri breidd beint undir dökku bandi (ekki haus síðunnar) eða lituðu bandi: bil á milli */
+.hluti--dokkt:not(.hluti--hetja) + .b-mynd--full,
+.hluti--kort + .b-mynd--full {
+  margin-top: clamp(28px, 4vw, 64px);
 }
 .hluti__innra {
   max-width: 1240px;
