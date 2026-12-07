@@ -69,7 +69,7 @@ const sida = {
         { t: "tenglar", atridi: [{ heiti: "Samfélagsmiðlar", slug: "samfelagsmidlar" }] }] },
 
     // ───────── Sveinskotsvöllur ─────────
-    { t: "mynd", breidd: "full", stada: "center 55%", src: M + "teigar-9-sveinskot.jpg", alt: "Nýir, grænir teigar á Sveinskotsvelli með girðingarstaurum í kring; túnfíflar í forgrunni og sjór í baksýn.", texti: "Nýju teigarnir á 9. braut Sveinskotsvallar." },
+    { t: "mynd", breidd: "full", stada: "center 75%", src: M + "teigar-9-sveinskot.jpg", alt: "Nýslegnir, röndóttir teigar á 9. braut Sveinskotsvallar í sól; kylfingur gengur yfir teig, hundur og golfbíll á vellinum, sjór og Hafnarfjarðarhöfn í baksýn.", texti: "Nýju teigarnir á 9. braut Sveinskotsvallar." },
     { t: "hluti", afast: true, jafnt: true,
       vinstri: [
         { t: "h2", texti: "Sveinskotsvöllur, perla með endalausa möguleika" },
