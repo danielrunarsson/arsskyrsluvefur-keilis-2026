@@ -50,6 +50,7 @@ const BLOKKIR = {
   staflar: ['*flokkar', '*atridi', 'titill', 'athugasemd'],
   // Tímabil (src/components/Timabil.astro): opnunartími vallar borinn saman milli ára á mánaðaás.
   timabil: ['*atridi', 'titill', 'fraManudur', 'tilManudur', 'athugasemd'],
+  motaskrar: ['*atridi', 'dalkar', 'titill', 'athugasemd'],
   handlod: ['*flokkar', '*atridi', 'titill', 'fra', 'til', 'athugasemd'],
   vidurkenning: ['*bordi', '*lysing', 'efst', 'nedst', 'stjornur', 'texti'],
   // Mótadagatal (src/components/Motadagatal.astro).
@@ -363,6 +364,16 @@ export function athugaEfni(efni, { rot = process.cwd() } = {}) {
           atr.forEach((a, j) => {
             if (!a?.heiti || !Array.isArray(a?.gildi)) v(bs, `röð ${j + 1}: heiti og gildi (listi) verða að vera til`);
             else if (a.gildi.length !== (b.flokkar ?? []).length) v(bs, `röð ${j + 1}: jafnmörg gildi og flokkar`);
+          });
+          break;
+        case 'motaskrar':
+          if (b.dalkar !== undefined && (!Array.isArray(b.dalkar) || b.dalkar.length !== 2)) v(bs, 'dalkar á að vera tvö heiti, t.d. ["Mótaskrá 2026", "Drög 2027"]');
+          atr.forEach((m, j) => {
+            if (!m?.manudur) v(bs, `röð ${j + 1}: manudur vantar`);
+            for (const k of ['fyrra', 'seinna']) {
+              if (m?.[k] !== undefined && !Array.isArray(m[k])) { v(bs, `röð ${j + 1}: ${k} á að vera listi`); continue; }
+              (m?.[k] ?? []).forEach((x, i) => { if (!x?.heiti) v(bs, `röð ${j + 1}, ${k} ${i + 1}: heiti vantar`); });
+            }
           });
           break;
         case 'timabil': {

@@ -4984,3 +4984,107 @@ html.hreyfing [data-vaxa].synilegt .timabil__bil {
     font-size: 13px;
   }
 }
+
+/* Mótaskrár (motaskrar): tvær mótaskrár bornar saman eftir mánuðum */
+.motaskrar {
+  margin: 0;
+}
+.motaskrar__titill {
+  font: 600 12px/1.3 var(--sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gull-dokkt);
+  margin-bottom: 10px;
+}
+.motaskrar__tafla {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+.motaskrar__tafla th,
+.motaskrar__tafla td {
+  text-align: left;
+  vertical-align: top;
+  padding: 10px 10px 10px 0;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+}
+.motaskrar__tafla thead th {
+  font: 600 13px/1.3 var(--sans);
+  padding-bottom: 8px;
+  border-bottom-color: color-mix(in srgb, currentColor 45%, transparent);
+}
+.motaskrar__tafla thead th:first-child,
+.motaskrar__manudur {
+  width: 4.6em;
+}
+.motaskrar__fjoldi {
+  display: block;
+  font-weight: 400;
+  opacity: 0.75;
+}
+.motaskrar__manudur {
+  font: 600 11px/1.6 var(--sans);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gull-dokkt);
+}
+.motaskrar__listi {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.motaskrar__mot {
+  font: 400 14px/1.3 var(--sans);
+}
+.motaskrar__dags,
+.motaskrar__merki {
+  display: block;
+  font-size: 12px;
+  opacity: 0.75;
+}
+.motaskrar__mot--fellur .motaskrar__heiti {
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+.motaskrar__merki {
+  opacity: 1;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 10.5px;
+  color: var(--gull-dokkt);
+}
+.motaskrar__athugasemd {
+  margin-top: 12px;
+  font: 400 13px/1.45 var(--sans);
+  opacity: 0.8;
+}
+.hluti--dokkt .motaskrar__titill,
+.hluti--dokkt .motaskrar__manudur,
+.hluti--dokkt .motaskrar__merki {
+  color: #d2bd85;
+}
+@media (min-width: 900px) {
+  .motaskrar__mot {
+    font-size: 15px;
+  }
+  .motaskrar__dags {
+    display: inline;
+    margin-left: 0.45em;
+  }
+  .motaskrar__listi {
+    gap: 4px;
+  }
+  .motaskrar__tafla th,
+  .motaskrar__tafla td {
+    padding-top: 8px;
+    padding-bottom: 8px;
+  }
+  .motaskrar__tafla thead th:first-child,
+  .motaskrar__manudur {
+    width: 6em;
+  }
+}

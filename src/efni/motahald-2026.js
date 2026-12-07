@@ -5,7 +5,6 @@
 // Heilsíða (snid: "heilsida") í böndum (`hluti`), sama uppbygging og 65+ starfið og kvennastarfið.
 
 const M = "myndir/fjarmal-2026/"; // sömu myndir og í fjármálakaflanum
-const MK = "myndir/motahald-2026/merki/"; // merki styrktaraðila og Keilis í mótadagatalinu
 
 const sida = {
   slug: "motahald", kafli: "felagsstarf", heiti: "Mótahald og skemmtanir", snid: "heilsida",
@@ -19,49 +18,13 @@ const sida = {
         { t: "p", texti: "Árið 2026 léku **1.752 kylfingar** í þeim mótum mótaskrárinnar sem tölur liggja fyrir um, 122 fleiri en áætlað var." },
         { t: "p", texti: "Í mótaskrá ársins 2027 er stigið skref í átt að því að **forgangsraða félagsmönnum**: mótum fækkar úr 15 í 12 og nýjar reglur gilda um hvenær boðsmót fyrirtækja mega hefjast." }],
       haegri: [
-        { t: "tolur", snid: "stadreyndir", atridi: [
-          { tala: "3", texti: "helgarmót falla niður 2027" },
-          { tala: "4", texti: "opin mót haldin 2026" },
-          { tala: "12", texti: "mót á mótaskrá 2027, frá maí til október" }] }] },
-
-    // ───────── Mótaskrá 2026 og drög 2027 hlið við hlið ─────────
-    { t: "hluti", jafnt: true,
-      blokkir: [
-        { t: "h2", texti: "Mótaskráin 2026 og drög að 2027" },
-        { t: "p", texti: "Drögin eru úr mótaáætlun 2027 sem kynnt var stjórn 18. nóvember 2026. Þar eru mótin aðeins sett á mánuð; dagsetningar verða ákveðnar þegar mótaskráin er gefin út í vor. Fjarðarbikarinn er bikarkeppni Keilis." }],
-      vinstri: [
-        { t: "h3", texti: "Mótaskrá 2026: 15 mót" },
-        { t: "motadagatal", titill: "Mótaskrá Keilis 2026", samantekt: [{ stada: "haldid", texti: "haldið 2026" }, { stada: "laust", texti: "fellur niður 2027" }], atridi: [
-          { dags: "25.–31. maí", heiti: "Bikarkeppni Keilis" },
-          { dags: "13. júní", heiti: "Opna Kristals", logo: MK + "kristall.png", logoAlt: "Merki Kristals" },
-          { dags: "16. júní", heiti: "Jónsmessan" },
-          { dags: "júní", heiti: "Vinkvennamót GK & GO" },
-          { dags: "28. júní", heiti: "Minningarmót GFS & KP", stada: "laust" },
-          { dags: "5.–11. júlí", heiti: "Meistaramótið", logo: MK + "keilir.png" },
-          { dags: "17.–19. júlí", heiti: "Hvaleyrarbikarinn" },
-          { dags: "1. ágúst", heiti: "Opna Icewear", logo: MK + "icewear.png", logoAlt: "Merki Icewear" },
-          { dags: "15. ágúst", heiti: "Opna kvennamótið", logo: MK + "keilir.png" },
-          { dags: "20.–22. ágúst", heiti: "Íslandsmót unglinga" },
-          { dags: "5. sept.", heiti: "Fyrirtækja­keppnin", logo: MK + "bmw.png", logoAlt: "Merki BMW" },
-          { dags: "september", heiti: "FH-mótið" },
-          { dags: "19. sept.", heiti: "Opna NOCCO", logo: MK + "nocco.png", logoAlt: "Merki NOCCO" },
-          { dags: "25. sept.", heiti: "Haukamótið" },
-          { dags: "10. október", heiti: "Bændaglíman", logo: MK + "keilir.png" }] }],
-      haegri: [
-        { t: "h3", texti: "Drög að mótaskrá 2027: 12 mót" },
-        { t: "motadagatal", titill: "Drög að mótaskrá Keilis 2027", samantekt: [], atridi: [
-          { dags: "maí", heiti: "Fjarðarbikarinn" },
-          { dags: "júní", heiti: "Jónsmessan" },
-          { dags: "júní", heiti: "Vinkvennamót GK & GO" },
-          { dags: "júní", heiti: "Opið mót" },
-          { dags: "júlí", heiti: "Meistaramótið", logo: MK + "keilir.png" },
-          { dags: "júlí", heiti: "Hvaleyrarbikarinn" },
-          { dags: "ágúst", heiti: "Opna kvennamótið", logo: MK + "keilir.png" },
-          { dags: "september", heiti: "Íslandsmót unglinga" },
-          { dags: "september", heiti: "Fyrirtækja­keppnin" },
-          { dags: "september", heiti: "Haukamótið" },
-          { dags: "september", heiti: "FH-mótið" },
-          { dags: "október", heiti: "Bændaglíman", logo: MK + "keilir.png" }] }] },
+        { t: "motaskrar", dalkar: ["Mótaskrá 2026", "Drög 2027"], athugasemd: "Drögin eru úr mótaáætlun 2027 sem kynnt var stjórn 18. nóvember 2026. Mótin eru aðeins sett á mánuð; dagsetningar verða ákveðnar þegar mótaskráin kemur út í vor. Fjarðarbikarinn er bikarkeppni Keilis.", atridi: [
+          { manudur: "Maí", fyrra: [{ heiti: "Bikarkeppni Keilis", dags: "25.–31. maí" }], seinna: [{ heiti: "Fjarðarbikarinn" }] },
+          { manudur: "Júní", fyrra: [{ heiti: "Opna Kristals", dags: "13. júní" }, { heiti: "Jónsmessan", dags: "16. júní" }, { heiti: "Vinkvennamót GK & GO" }, { heiti: "Minningarmót GFS & KP", dags: "28. júní", fellur: true }], seinna: [{ heiti: "Jónsmessan" }, { heiti: "Vinkvennamót GK & GO" }, { heiti: "Opið mót" }] },
+          { manudur: "Júlí", fyrra: [{ heiti: "Meistaramótið", dags: "5.–11. júlí" }, { heiti: "Hvaleyrarbikarinn", dags: "17.–19. júlí" }], seinna: [{ heiti: "Meistaramótið" }, { heiti: "Hvaleyrarbikarinn" }] },
+          { manudur: "Ágúst", fyrra: [{ heiti: "Opna Icewear", dags: "1. ágúst" }, { heiti: "Opna kvennamótið", dags: "15. ágúst" }, { heiti: "Íslandsmót unglinga", dags: "20.–22. ágúst" }], seinna: [{ heiti: "Opna kvennamótið" }] },
+          { manudur: "Sept.", fyrra: [{ heiti: "Fyrirtækjakeppnin", dags: "5. sept." }, { heiti: "FH-mótið" }, { heiti: "Opna NOCCO", dags: "19. sept." }, { heiti: "Haukamótið", dags: "25. sept." }], seinna: [{ heiti: "Íslandsmót unglinga" }, { heiti: "Fyrirtækjakeppnin" }, { heiti: "Haukamótið" }, { heiti: "FH-mótið" }] },
+          { manudur: "Okt.", fyrra: [{ heiti: "Bændaglíman", dags: "10. okt." }], seinna: [{ heiti: "Bændaglíman" }] }] }] },
     { t: "mynd", breidd: "full", stada: "center 45%", src: M + "ahorfendur-vid-sjoinn.jpg", alt: "Áhorfendur fylgja kylfingum eftir braut á sjávarbakkanum, séð úr lofti.", texti: "Mót á Hvaleyrarvelli" },
 
     // ───────── Lykiltölur ─────────

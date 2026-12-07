@@ -1,0 +1,44 @@
+---
+// Mótaskrár (blokk `motaskrar`): tvær mótaskrár bornar saman eftir mánuðum, t.d. mótaskrá ársins og drög að
+// næsta ári. Ein röð á mánuð, einn dálkur á mótaskrá. Mót með `fellur: true` eru yfirstrikuð og merkt
+// „fellur niður“ (líka fyrir skjálesara). Hentar í haus síðu (dökkur grunnur) og í ljós bönd. Sjá README.
+const { b } = Astro.props as { b: any };
+const dalkar: string[] = b.dalkar ?? ['Fyrra ár', 'Seinna ár'];
+const fjoldi = (k: 'fyrra' | 'seinna') => b.atridi.reduce((s: number, m: any) => s + (m[k] ?? []).filter((x: any) => !x.fellur).length, 0);
+const samtals = [fjoldi('fyrra'), fjoldi('seinna')];
+const allsFyrra = b.atridi.reduce((s: number, m: any) => s + (m.fyrra ?? []).length, 0);
+---
+
+<figure class="motaskrar">
+  {b.titill && <figcaption class="motaskrar__titill">{b.titill}</figcaption>}
+  <table class="motaskrar__tafla">
+    <thead>
+      <tr>
+        <th scope="col"><span class="sr-only">Mánuður</span></th>
+        <th scope="col">{dalkar[0]} <span class="motaskrar__fjoldi">{allsFyrra} mót</span></th>
+        <th scope="col">{dalkar[1]} <span class="motaskrar__fjoldi">{samtals[1]} mót</span></th>
+      </tr>
+    </thead>
+    <tbody>
+      {b.atridi.map((m: any) => (
+        <tr>
+          <th scope="row" class="motaskrar__manudur">{m.manudur}</th>
+          {(['fyrra', 'seinna'] as const).map((k) => (
+            <td>
+              <ul class="motaskrar__listi">
+                {(m[k] ?? []).map((x: any) => (
+                  <li class:list={['motaskrar__mot', { 'motaskrar__mot--fellur': x.fellur }]}>
+                    <span class="motaskrar__heiti">{x.heiti}</span>
+                    {x.dags && <span class="motaskrar__dags">{x.dags}</span>}
+                    {x.fellur && <span class="motaskrar__merki">fellur niður</span>}
+                  </li>
+                ))}
+              </ul>
+            </td>
+          ))}
+        </tr>
+      ))}
+    </tbody>
+  </table>
+  {b.athugasemd && <p class="motaskrar__athugasemd">{b.athugasemd}</p>}
+</figure>
