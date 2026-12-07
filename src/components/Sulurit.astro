@@ -36,7 +36,8 @@ const sulurLitur = (a: any) => (a.aherslu ? 'aherslu' : a.daufur ? 'daufur' : ''
 const radir = b.atridi.map((a: any) => {
   const v = lesa(a.gildi);
   const f = a.fyrra !== undefined ? lesa(a.fyrra) : null;
-  const hlut = !a.daufur && v !== null && heild > 0 ? `${hlutfall((v / heild) * 100)}% af ${af}` : '';
+  // `hlutfall` á röð kemur í stað reiknaða hlutfallsins (t.d. „39% stúlkur“).
+  const hlut = a.hlutfall ?? (!a.daufur && v !== null && heild > 0 ? `${hlutfall((v / heild) * 100)}% af ${af}` : '');
   const fyrraPct =
     a.fyrra === undefined ? null : a.fyrraPct ?? (v && f !== null ? Math.min(100, (a.pct * f) / v) : 0);
   const breyting = v !== null && f ? ` (${snida(((v - f) / f) * 100, 1, true)}%)` : '';
