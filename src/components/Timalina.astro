@@ -128,6 +128,10 @@ const atridi = (efni.forsida.timalina ?? []).map((a: any) => ({ ...a, href: a.sl
 
   /* Rennan */
   .timalina__skrun {
+    /* position: relative heldur földum skjálesaratexta (.sr-only, t.d. úr data-telja) inni í rennunni.
+       Annars „sleppur“ hann út þegar færslurnar hætta að hafa translate, og iPhone-Safari teygir þá
+       síðuna langt til hægri og minnkar hana. */
+    position: relative;
     overflow-x: auto;
     overscroll-behavior-x: contain;
     padding: 4px var(--gutter) 20px;

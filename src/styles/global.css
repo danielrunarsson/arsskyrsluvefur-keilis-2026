@@ -1195,6 +1195,7 @@ html.hreyfing [data-vaxa].synilegt .b-sulur__sula {
   position: relative;
 }
 .b-tafla {
+  position: relative; /* heldur .sr-only inni í rennunni – annars teygist síðan til hægri í iPhone */
   overflow-x: auto;
   overscroll-behavior-x: contain;
   scrollbar-width: thin;
