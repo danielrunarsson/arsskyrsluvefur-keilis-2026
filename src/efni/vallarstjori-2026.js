@@ -17,7 +17,7 @@ const sida = {
     { t: "hluti", snid: "hetja",
       vinstri: [
         { t: "p", texti: "Árið 2026 var viðburðaríkt og annasamt hjá okkur á vellinum. Þótt Íslandsmótið hafi ekki verið haldið á Hvaleyrarvelli í ár var verkefnalistinn síður en svo styttri." },
-        { t: "p", texti: "Mikil umferð var um báða vellina og alls voru leiknir um **51.000 hringir** á Hvaleyrarvelli og Sveinskotsvelli. Golfsumarið hófst á hreinsunardeginum 14. maí og vellirnir voru formlega opnaðir **18. maí**." }],
+        { t: "p", texti: "Mikil umferð var um báða vellina og alls voru leiknir tæplega **49.400 hringir** á Hvaleyrarvelli og Sveinskotsvelli. Golfsumarið hófst á hreinsunardeginum 14. maí og vellirnir voru formlega opnaðir **18. maí**." }],
       haegri: [
         { t: "timabil", titill: "Hvaleyrarvöllur var opinn í 177 daga",
           atridi: [
@@ -28,7 +28,7 @@ const sida = {
     // ───────── Lykiltölur ─────────
     { t: "hluti", blokkir: [
       { t: "tolukort", atridi: [
-        { heiti: "Leiknir hringir", tala: "51.000", texti: "um það bil, á báðum völlum" },
+        { heiti: "Leiknir hringir", tala: "49.400", texti: "tæplega, á báðum völlum" },
         { heiti: "Opið á Hvaleyrarvelli", tala: "177", texti: "dagar, 165 árið 2025" },
         { heiti: "Maí", tala: "2,4°", texti: "kaldari en í fyrra" },
         { heiti: "Brýnd sláttukefli", tala: "283", texti: "í brýningarþjónustu Keilis" }] }] },
