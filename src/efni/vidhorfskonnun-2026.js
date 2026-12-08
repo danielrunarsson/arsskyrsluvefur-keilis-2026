@@ -93,7 +93,7 @@ const sida = {
           ["Þrif og snyrtimennska", "3,7", "3,9"],
           ["Æfingaaðstaðan í heild sinni", "4,0", "4,1"]] },
         { t: "p", texti: "Einkunnir á kvarðanum 1–5. Sjálfsafgreiðslukerfið var GolfMore árið 2025 en GolfNext árið 2026." }] },
-    { t: "mynd", breidd: "full", stada: "center 45%", src: M + "golfskalinn.jpg", alt: "Golfskáli Keilis á Hvaleyri; áhorfendur og sjónvarpsmyndavél á palli við flötina fyrir framan skálann.", texti: "Golfskálinn á Hvaleyri" },
+    { t: "mynd", breidd: "full", stada: "center 45%", src: "myndir/vidhorfskonnun-2026/golfskali-islandsmot.jpg", alt: "Fjöldi áhorfenda umhverfis flötina fyrir framan golfskála Keilis; kylfingur á flötinni og sjórinn í baksýn.", texti: "Golfskálinn á Hvaleyri" },
 
     // ───────── Hvað liggur félagsmönnum á hjarta ─────────
     { t: "hluti", afast: true, jafnt: true,

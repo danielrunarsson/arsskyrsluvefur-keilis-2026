@@ -177,7 +177,7 @@ const sidur = [
         vinstri: [
           { t: "mynd", src: M + "styrktarherbergi.jpg", alt: "Styrktarherbergi með viðargólfi: lyftingarekki, lóð og handlóð á standi og sjónvarpsskjár á vegg.", texti: "Nýja styrktarherbergið á efri hæð Hvalalaugarinnar. Mynd: Birgir Björn Magnússon" }],
         haegri: [
-          { t: "mynd", src: M + "skoflustunga-skalinn.jpg", alt: "Þrír menn standa í golfskálanum við fána Keilis; einn þeirra lyftir skóflu á loft.", texti: "Frá athöfninni við fyrstu skóflustunguna að stækkun golfskálans, 30. september." }] },
+          { t: "mynd", src: M + "framkvaemdir-golfskali.jpg", alt: "Loftmynd af golfskála Keilis og bílastæði; grafa og jarðrask við skálann þar sem stækkunin hefst.", texti: "Framkvæmdir hafnar við golfskálann eftir fyrstu skóflustunguna 30. september." }] },
 
       { t: "hluti", afast: true, jafnt: true, kort: true,
         vinstri: [

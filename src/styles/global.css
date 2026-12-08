@@ -2462,6 +2462,10 @@ html.hreyfing [data-vaxa].synilegt .b-sulur__sula {
   width: min(100%, 320px);
   margin-inline: auto;
 }
+/* Lítil mynd (breidd: "litil"): eins og mjó en mest 240px, fyrir litlar frummyndir svo þær verði ekki óskýrar */
+.hluti .b-mynd--litil {
+  width: min(100%, 240px);
+}
 .hluti .b-mynd--mjo .b-mynd__img {
   aspect-ratio: 4 / 5;
 }
