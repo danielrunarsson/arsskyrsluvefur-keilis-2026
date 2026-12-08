@@ -54,21 +54,13 @@ const sida = {
           { heiti: "Kristbjörg Bjarkadóttir", gildi: "20,25" },
           { heiti: "Jóhanna Guðrún Guðmundsdóttir", gildi: "20" }] }] },
 
-    // ───────── Nándarverðlaun og uppskeruhóf ─────────
+    // ───────── Uppskeruhóf ─────────
     { t: "hluti", afast: true, jafnt: true,
       vinstri: [
-        { t: "h2", texti: "Indverskur matur og nándarverðlaun" },
-        { t: "p", texti: "Uppskeruhóf mótaraðarinnar fór fram í golfskálanum fimmtudaginn 24. september. Hrefna og hennar fólk í veitingasölunni buðu upp á indverskan mat, og stemningin var góð." },
-        { t: "p", texti: "Auk verðlauna í flokkunum voru veitt nándarverðlaun sumarsins á par 3 holum beggja valla. Næst holu komst Hafdís Hafberg á 12. holu Hvaleyrarvallar, aðeins 138 cm frá." },
-        { t: "mynd", src: M + "uppskeruhof-matur.jpg", alt: "Hlaðborð með indverskum réttum í hitapottum og diskum á hvítdúkuðu borði.", texti: "Indverska hlaðborðið á uppskeruhófinu" }],
+        { t: "h2", texti: "Indverskur matur og frábær stemning" },
+        { t: "p", texti: "Uppskeruhóf mótaraðarinnar fór fram í golfskálanum fimmtudaginn 24. september. Hrefna og hennar fólk í veitingasölunni buðu upp á indverskan mat, og stemningin var góð." }],
       haegri: [
-        { t: "tafla", snid: "texti", titill: "Nándarverðlaun sumarsins", dalkar: ["Hola", "Kylfingur", "Frá holu"], radir: [
-          ["Hvaleyri 4. hola, 27. maí", "Unnur Sæmundsdóttir", "2 m"],
-          ["Hvaleyri 6. hola, 24. júní", "Rósa Lyng Svavarsdóttir", "6,69 m"],
-          ["Hvaleyri 12. hola, 2. sept.", "Hafdís Hafberg", "**1,38 m**"],
-          ["Hvaleyri 17. hola, 19. júlí", "Helga Huld Bjarnadóttir", "1 m"],
-          ["Sveinskot 8. hola, 2. sept.", "Fjóla Rún Þorleifsdóttir", "4,06 m"],
-          ["Sveinskot 9. hola, 24. júní", "Brimrún Björgúlfsdóttir", "6,2 m"]] }] },
+        { t: "mynd", src: M + "uppskeruhof-matur.jpg", alt: "Hlaðborð með indverskum réttum í hitapottum og diskum á hvítdúkuðu borði.", texti: "Indverska hlaðborðið á uppskeruhófinu" }] },
 
     // ───────── Haustferðin ─────────
     { t: "hluti", snid: "kort",
