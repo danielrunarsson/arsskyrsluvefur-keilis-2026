@@ -16,7 +16,7 @@ const sida = {
     { t: "hluti", snid: "hetja",
       vinstri: [
         { t: "p", texti: "Mótahald er stór hluti af starfi Keilis. Mótin skapa félagslíf, laða gesti á Hvaleyrarvöll og skila klúbbnum umtalsverðum tekjum. En hvert mót tekur líka rástíma frá félagsmönnum, og þeir tímar eru eftirsóknarverðir um helgar yfir hásumarið." },
-        { t: "p", texti: "Árið 2026 léku **1.752 kylfingar** í þeim mótum mótaskrárinnar sem tölur liggja fyrir um, 122 fleiri en áætlað var." },
+        { t: "p", texti: "Árið 2026 léku **1.775 kylfingar** í þeim mótum mótaskrárinnar sem tölur liggja fyrir um, 145 fleiri en áætlað var." },
         { t: "p", texti: "Í mótaskrá ársins 2027 er stigið skref í átt að því að **forgangsraða félagsmönnum**: mótum fækkar úr 15 í 12 og nýjar reglur gilda um hvenær boðsmót fyrirtækja mega hefjast." }],
       haegri: [
         { t: "motaskrar", dalkar: ["Mótaskrá 2026", "Drög 2027"], athugasemd: "Drögin eru úr mótaáætlun 2027 sem kynnt var stjórn 18. nóvember 2026. Mótin eru aðeins sett á mánuð; dagsetningar verða ákveðnar þegar mótaskráin kemur út í vor.", atridi: [
@@ -31,20 +31,20 @@ const sida = {
     // ───────── Lykiltölur ─────────
     { t: "hluti", blokkir: [
       { t: "tolukort", atridi: [
-        { heiti: "Keppendur í mótum", tala: "1.752", texti: "í 13 mótum, áætlun 1.630" },
+        { heiti: "Keppendur í mótum", tala: "1.775", texti: "í 13 mótum, 145 fleiri en áætlað" },
         { heiti: "Mót á mótaskrá", tala: "15", texti: "þar af átta um helgar" },
-        { heiti: "Meistaramótið", tala: "324", texti: "stærsta mót ársins" },
+        { heiti: "Meistaramótið", tala: "347", texti: "stærsta mót ársins" },
         { heiti: "Mót á mótaskrá 2027", tala: "12", texti: "þrjú helgarmót falla niður" }] }] },
 
     // ───────── Mótahald 2026 ─────────
     { t: "hluti", snid: "kort",
       blokkir: [
         { t: "h2", texti: "Mótahald 2026" },
-        { t: "p", texti: "Á árinu voru 15 mót á mótaskrá Keilis og áætlun gerði ráð fyrir 1.850 þátttakendum. Átta mótanna voru haldin um helgar, sex á laugardegi og tvö á sunnudegi. Í þeim þrettán mótum sem fjöldi liggur fyrir um léku 1.752 kylfingar, 122 fleiri en áætlað var." },
+        { t: "p", texti: "Á árinu voru 15 mót á mótaskrá Keilis og áætlun gerði ráð fyrir 1.850 þátttakendum í þeim öllum. Átta mótanna voru haldin um helgar, sex á laugardegi og tvö á sunnudegi. Í þeim þrettán mótum sem fjöldi liggur fyrir um léku 1.775 kylfingar, 145 fleiri en áætlað var fyrir þau mót." },
         { t: "p", texti: "Meistaramótið er sem fyrr hornsteinn mótahaldsins. Þátttaka þar hefur verið mjög stöðug, 324 til 374 keppendur á ári frá 2020. FH-mótið, Haukamótið og Jónsmessan fóru langt fram úr áætlun." }],
       vinstri: [
         { t: "topplisti", titill: "Helgarmót, skráðir keppendur", athugasemd: "Í Fyrirtækjakeppninni eru talin lið.", atridi: [
-          { heiti: "Meistaramótið", gildi: "324", birta: "324 · áætlun 340" },
+          { heiti: "Meistaramótið", gildi: "347", birta: "347 · áætlun 340" },
           { heiti: "Opna kvennamótið", gildi: "161", birta: "161 · áætlun 150" },
           { heiti: "Opna Icewear", gildi: "153", birta: "153 · áætlun 140" },
           { heiti: "Opna NOCCO", gildi: "152", birta: "152 · áætlun 140" },
@@ -71,7 +71,7 @@ const sida = {
         { t: "h3", texti: "Þátttakendur í mótum Keilis" },
         { t: "arasulur", titill: "Heildarfjöldi þátttakenda í mótum Keilis 2020–2024 og 2026", eining: "þátttakendur", aukastafir: 0, skyring: false, atridi: [
           { ar: "2020", gildi: "1.706" }, { ar: "2021", gildi: "1.982" }, { ar: "2022", gildi: "1.940" },
-          { ar: "2023", gildi: "2.137" }, { ar: "2024", gildi: "2.115" }, { ar: "2026", gildi: "1.752", aherslu: true }] },
+          { ar: "2023", gildi: "2.137" }, { ar: "2024", gildi: "2.115" }, { ar: "2026", gildi: "1.775", aherslu: true }] },
         { t: "p", texti: "Tala ársins 2026 nær yfir 13 mót. Tölur fyrir 2025 eru ekki í heimildinni." }] },
     { t: "mynd", breidd: "full", stada: "center 45%", src: M + "islandsmot-flot-tjorn.jpg", alt: "Kylfingar og kylfuberar á flöt handan við tjörn; fjöldi áhorfenda situr í brekkunni fyrir ofan og golfskálinn í baksýn.", texti: "Áhorfendur í brekkunni við flötina handan tjarnarinnar á Íslandsmótinu í golfi á Hvaleyrarvelli 2025" },
 
@@ -85,7 +85,7 @@ const sida = {
         { t: "tafla", titill: "Mótaraðir félagsmanna 2026", dalkar: ["Mótaröð", "Umferðir", "Skráningar"], radir: [
           ["Kvennamótaröð, Hvaleyrarvöllur", "11", "294"],
           ["Kvennamótaröð, Sveinskotsvöllur", "11", "141"],
-          ["Mótaröð 65+", "5", "105"],
+          ["Mótaröð 65+", "6", "175"],
           ["Sbarro-mótaröðin, Sveinskotsvöllur", "2", "94"]] }] },
 
     // ───────── Innanfélagsmót og skemmtanir ─────────

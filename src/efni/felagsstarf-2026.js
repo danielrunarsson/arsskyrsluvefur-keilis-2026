@@ -35,7 +35,7 @@ const sida = {
     // ───────── Lykiltölur ─────────
     { t: "hluti", blokkir: [
       { t: "tolukort", atridi: [
-        { heiti: "Keppendur í mótum", tala: "1.752", texti: "í 13 mótum á mótaskrá" },
+        { heiti: "Keppendur í mótum", tala: "1.775", texti: "í 13 mótum á mótaskrá" },
         { heiti: "Konur í mótaröðinni", tala: "130", texti: "um það bil, í miðvikudagsmótaröðinni" },
         { heiti: "Kylfingar í mótaröð 65+", tala: "68", texti: "sex mót haldin" },
         { heiti: "Konur í haustferðinni", tala: "95", texti: "á Hótel Hamri í Borgarnesi" }] }] },
