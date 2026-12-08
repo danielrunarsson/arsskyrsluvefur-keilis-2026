@@ -452,8 +452,6 @@ const sidur = [
 
   // ───────── Rekstraráætlun 2027 ─────────
   {
-    // FALIN fram að aðalfundi: eyðið línunni „stada: "vantar"“ hér að neðan til að birta síðuna aftur.
-    stada: "vantar",
     slug: "aaetlun", kafli: "fjarmal", heiti: "Rekstraráætlun 2027", snid: "heilsida",
     fyrirsogn: "Áætlun 2027: ", fyrirsognSkaletrun: "varfærnari vöxtur", kicker: "Ársreikningur 2026 · Rekstraráætlun 2027",
     blokkir: [
