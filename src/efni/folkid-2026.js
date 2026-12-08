@@ -89,7 +89,7 @@ const sida = {
         { t: "h2", texti: "Á vellinum í sumar" },
         { t: "p", texti: "Alls störfuðu **20** á völlunum í sumar, fimm fastráðnir og 15 með tímabundna ráðningu, einum fleiri en árið 2025." }],
       haegri: [
-        { t: "mynd", src: "myndir/u/2025/12/IMG-20251204-WA0014-600x450.jpg", alt: "Vallarstarfsmaður á flatarsláttuvél á Hvaleyrarvelli í morgunsól; sólin lágt á lofti yfir byggðinni.", texti: "Morgunsláttur á Hvaleyrarvelli" }],
+        { t: "mynd", stada: "center 25%", src: "myndir/folk-2026/vorslattur.jpg", alt: "Tveir vallarstarfsmenn slá flöt á Hvaleyrarvelli með handsláttuvélum; röndótt nýslegið gras.", texti: "Vorsláttur á Hvaleyrarvelli" }],
       eftir: [
         { t: "nofn", titill: "Starfsfólk með tímabundna ráðningu 2026", atridi: ["Arnar Ómarsson", "Arnór Egill Einarsson", "Ásgeir Bent Ómarsson", "Björgvin Árni Atlason", "Eiríkur Þróttur Helgason", "Elvar Sigþórsson", "Hannes Ívar Ingólfsson", "Haraldur Breki Davíðsson", "Heiðar Bjarki Davíðsson", "Helgi Valur Ingólfsson", "Jakub Lukas", "Jón Örn Ingólfsson", "Kristján Ólafsson", "Tómas Örn Meyer", "Tristan Snær Daníelsson"] }] },
 
