@@ -31,7 +31,7 @@ const sidur = [
         { t: "tolukort", atridi: [
           { heiti: "Iðkendur", tala: "246", texti: "230 árið 2025" },
           { heiti: "Í barna- og unglingastarfi", tala: "213", texti: "194 árið 2025" },
-          { heiti: "Börn í Golfleikjaskóla Keilis", tala: "228", texti: "210 árið 2025" },
+          { heiti: "Börn í Golfleikjaskóla Keilis", tala: "228", texti: "213 árið 2025" },
           { heiti: "Keppendur á mótaröðum GSÍ", tala: "86", texti: "70 árið 2025" },
           { heiti: "Verðlaunasæti á skráðum mótum", tala: "73", texti: "1.–3. sæti, 59 árið 2025" },
           { heiti: "Íslandsmeistaratitlar", tala: "6", texti: "í einstaklingskeppni, 7 árið 2025" },
@@ -66,7 +66,7 @@ const sidur = [
       { t: "hluti", snid: "hetja",
         vinstri: [
           { t: "p", texti: "Iðkendum fjölgaði úr 230 í **246** á milli ára, um 7%. Í barna- og unglingastarfi voru 213 iðkendur, samanborið við 194 árið 2025, og 33 iðkendur 18 ára og eldri æfðu með meistaraflokki og fyrsta flokki Keilis." },
-          { t: "p", texti: "Golfleikjaskóli Keilis var sóttur af **228 börnum** á aldrinum 6–12 ára, en þau voru 210 árið 2025. Keppnishópur 50+ hélt áfram með vikulegum æfingum og voru 17 kylfingar í hópnum." }],
+          { t: "p", texti: "Golfleikjaskóli Keilis var sóttur af **228 börnum** á aldrinum 6–12 ára, en þau voru 213 árið 2025. Keppnishópur 50+ hélt áfram með vikulegum æfingum og voru 17 kylfingar í hópnum." }],
         haegri: [
           { t: "h3", texti: "Iðkendur Keilis 2021–2026" },
           { t: "arasulur", titill: "Iðkendur Keilis 2021–2026", eining: "iðkendur", aukastafir: 0, skyring: false, atridi: [

@@ -31,7 +31,7 @@ const sida = {
         { heiti: "Meðalhringur allra mældra ráshópa", tala: "4:23", texti: "4:28 árið 2025" },
         { heiti: "Hringir meira en hálftíma yfir viðmiði", tala: "7%", texti: "helmingi færri en árið 2025, þegar þeir voru 15%" },
         { heiti: "Ráshópar mældir", tala: "2.925", texti: "2.232 árið 2025" }] },
-      { t: "p", texti: "Árið 2026 var mælt frá 17. maí til 11. október, lengur en árið áður. Hringir á vorin og haustin eru styttri, svo hluti af styttingunni skýrist af lengra tímabili. Yfir sömu sumarmánuði var hraðinn svipaður bæði árin." }] },
+      { t: "p", texti: "Árið 2026 var mælt frá 18. maí til 11. október, lengur en árið áður. Hringir á vorin og haustin eru styttri, svo hluti af styttingunni skýrist af lengra tímabili. Yfir sömu sumarmánuði var hraðinn svipaður bæði árin." }] },
 
     // ───────── Hve mikið var mælt ─────────
     // 2.925 mældir ráshópar af 8.579 bókuðum á mælingardögum (Golfbox, 18. maí – 11. okt.) = 34%.
