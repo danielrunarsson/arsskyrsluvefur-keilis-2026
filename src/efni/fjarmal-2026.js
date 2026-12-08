@@ -190,7 +190,7 @@ const sidur = [
       { t: "hluti", afast: true,
         vinstri: [
           { t: "h2", texti: "Tekjurnar: Hraunkot og Hvaleyrarvöllur slógu í gegn" },
-          { t: "p", texti: "Heildartekjur námu 632,4 m.kr. og hækkuðu um 63 milljónir. Félagsgjöld eru sem fyrr um 40% tekna og hækkuðu um 12,5%, að mestu vegna fjölgunar á Sveinskotsvelli. Í lok október voru félagar 2.367." },
+          { t: "p", texti: "Heildartekjur námu 632,4 m.kr. og hækkuðu um 63 milljónir. Félagsgjöld eru sem fyrr um 40% tekna og hækkuðu um 12,5%, að mestu vegna fjölgunar á Sveinskotsvelli. Í lok október voru félagar 2.340." },
           { t: "p", texti: "Mesta stökkið var á æfingasvæðinu: tekjur Hraunkots jukust um 27%, eða um 15 milljónir, og boltasalan ein stendur fyrir um 13 milljónum af aukningunni. Fleiri gestir og hærra verð skiluðu um 31% aukningu í flatargjöldum. Íslandsmótið í golfi 2025 reyndist góð auglýsing fyrir Hvaleyrarvöll og fleiri kylfingar vildu spila völlinn í sumar." },
           { t: "mynd", src: M + "islandsmot-ahorfendur.jpg", alt: "Fjöldi áhorfenda fylgist með kylfingi á flöt fyrir framan golfskálann á Íslandsmótinu 2025; sjórinn í baksýn.", texti: "Íslandsmótið í golfi 2025 dró fjölda áhorfenda á Hvaleyrarvöll" },
           { t: "p", texti: "Lestu töfluna eins og skorkort: hver tekjuliður er hola. Gyllta súlan sýnir 2026, lóðrétta strikið stöðuna 2025." }],
