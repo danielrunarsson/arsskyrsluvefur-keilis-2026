@@ -117,6 +117,45 @@ const sidur = [
           { t: "p", texti: "Hápunkturinn var Íslandsmót unglinga í höggleik á Hvaleyrarvelli í ágúst. Þar komust allir 18 keppendur Keilis í gegnum niðurskurð, flestir allra klúbba, og Keilisfólk náði fjórum verðlaunasætum og tveimur Íslandsmeistaratitlum, fleiri titlum en nokkur annar klúbbur. Á lokamótinu, N1-mótinu hjá GR í september, náði Keilisfólk aftur fjórum verðlaunasætum, þeim næstflestu á eftir GKG." },
           { t: "mynd", stada: "center 20%", src: M + "mottaka-oliver-eli.jpg", alt: "Maður í jakkafötum afhendir Óliver Elí blómvönd í golfskálanum; á skjá í bakgrunni er mynd af golfvelli.", texti: "Móttaka fyrir Óliver Elí í golfskála Keilis 18. ágúst. Húsið var fullt. Mynd: keilir.is" }] },
 
+      { t: "hluti", snid: "kort",
+        blokkir: [
+          { t: "h2", texti: "Æfingagjöld og æfingatími" },
+          { t: "p", texti: "Æfingagjöld í barna- og unglingastarfi Keilis hafa hækkað um 9–48% á mánuð frá 2022, mest hjá elstu iðkendunum. Á sama tíma hafa æfingar hvers hóps lengst, og með nýju skipulagi frá 2026 nýtist aðstaðan betur." },
+          { t: "p", texti: "Í æfingagjaldinu er félagsgjald í Keili og tvær golfæfingar í viku með PGA-þjálfurum. Öll verð eru listaverð úr Abler, áður en systkinaafsláttur og frístundastyrkur eru dregnir frá." }],
+        vinstri: [
+          { t: "h3", texti: "Þróun æfingagjalda 2022–2026/27" },
+          { t: "p", texti: "Mánaðarverð fyrir U16–U18 hefur hækkað úr 6.900 kr. árið 2022 í **10.200 kr.**, eða um 48%. Hjá U12–U14 er hækkunin 28% og hjá U8–U10 9%." },
+          { t: "p", texti: "Árið 2022 greiddu allir aldurshópar sama gjald, 65.000 kr. Síðan hefur verið greitt eftir aldri. Árið 2023 var mánaðarverðið lægst fyrir yngstu iðkendurna, 5.300 kr., og frá því nemur hækkunin 42%." },
+          { t: "p", texti: "Heildargjald 2026/27 (2. nóvember 2026 – 24. september 2027) er 80.500 kr. fyrir U8–U10, 94.000 kr. fyrir U12–U14 og 109.700 kr. fyrir U16–U18." }],
+        haegri: [
+          { t: "h3", texti: "Æfingagjald á mánuð, þúsundir króna" },
+          { t: "linurit", titill: "Æfingagjald á mánuð eftir aldurshópum 2022–2026/27, þúsundir króna", eining: "þús. kr.", aukastafir: 1, skref: 2,
+            ar: ["2022", "2023", "2024", "2025", "2026", "2026/27"],
+            radir: [
+              { heiti: "U16–U18", gildi: ["6,9", "6,7", "7,9", "8,5", "9,8", "10,2"] },
+              { heiti: "U12–U14", gildi: ["6,9", "6,7", "7,9", "8,5", "8,6", "8,8"] },
+              { heiti: "U8–U10", gildi: ["6,9", "5,3", "6,0", "6,2", "6,9", "7,5"] }],
+            athugasemd: "Heimild: Abler, sótt 7. desember 2026. Heildarverð hvers tímabils deilt með fjölda mánaða í því (8,7–11,3 mánuðir), námundað að næstu 100 kr. Árið 2026 er miðað við ódýrara verðið í hverjum aldurshópi (U12 og U16). Golfleikjaskóli, sumarnámskeið og stök haust- og sumargjöld eru ekki talin með." }] },
+
+      { t: "hluti", afast: true, jafnt: true,
+        vinstri: [
+          { t: "h3", texti: "Lengri æfingar á færri klukkustundum" },
+          { t: "p", texti: "Með nýju skipulagi sem sett var á laggirnar 2026 æfa margir æfingahópar nú á sama tíma. Þótt iðkendum hafi fjölgað og æfingatími hvers æfingahóps hafi lengst tekur íþróttastarfið nú færri klukkustundir undir æfingar sínar en áður. Ástæðan er betri nýting á aðstöðunni." },
+          { t: "p", texti: "Í vetrarviku 2024 tóku almennar golfæfingar **15,7 klukkustundir** í vikuáætlun en **10,3 klukkustundir** veturinn 2026/27, sem er þriðjungi færri. Í sumarviku fór talan úr 17,8 klukkustundum árið 2025 í 8,3 árið 2026. Á sama tíma fær hver iðkandi lengri æfingar en áður:" },
+          { t: "tafla", snid: "texti", titill: "Lengd golfæfinga og æfingatími á viku 2022–2026/27", dalkar: ["Ár", "Lengd golfæfingar", "Golfæfingar á viku"], radir: [
+            ["2022", "50 mín.", "1,7–2,5 klst."],
+            ["2023", "50 mín.", "1,7–2,5 klst."],
+            ["2024", "50 mín.", "1,7–2,5 klst."],
+            ["2025", "50–60 mín.", "1,7–2 klst."],
+            ["2026", "80–90 mín.", "2,7–3 klst."],
+            ["2026/27", "80–90 mín.", "2,7–3 klst."]] }],
+        haegri: [
+          { t: "h3", texti: "Klukkustundir æfinga í vetrarviku" },
+          { t: "arasulur", titill: "Klukkustundir á viku þar sem einhver æfingahópur er á almennri golfæfingu, vetrarvika 2022–2026/27", eining: "klst.", aukastafir: 1, allarTolur: true, skyring: false, atridi: [
+            { ar: "2022", gildi: "9,2" }, { ar: "2023", gildi: "11,7" }, { ar: "2024", gildi: "15,7" },
+            { ar: "2025", gildi: "15,2" }, { ar: "2026", gildi: "8,3", aherslu: true }, { ar: "2026/27", gildi: "10,3", stutt: "’26/27", aherslu: true }] },
+          { t: "p", texti: "Ein vetrarvika (febrúar) hvers árs úr dagatali Abler; veturinn 2026/27 er vikan 30. nóvember – 6. desember 2026. Nýtt skipulag tók gildi 2026 (gylltar súlur). Mót, fundir, fjölskyldugolf, styrktarþjálfun og afreksþjálfun eru ekki talin með." }] },
+
       { t: "mynd", breidd: "full", stada: "center 45%", src: M + "aefingaferd-spann.jpg", alt: "Um fjörutíu iðkendur Keilis í dökkum fötum stilla sér upp á golfvelli á Spáni, með pálmatré og hótel í baksýn.", texti: "Iðkendur Keilis í æfingaferðinni á Spáni í vor. Mynd: keilir.is" },
 
       { t: "hluti", afast: true, jafnt: true,
