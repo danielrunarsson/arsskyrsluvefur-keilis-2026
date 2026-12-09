@@ -26,9 +26,7 @@ export default {
   ar: "2026",
   heiti: "Ársskýrsla 2026",
   adalfundur: "Aðalfundur 8. desember 2026",
-  // FALIÐ fram að aðalfundi: setjið kynningu stjórnar 2026 hér (t.d. S + "kynning-adalfundur-2026.pdf");
-  // á meðan kynningPdf er null birtast „Sækja PDF“-hlekkirnir ekki.
-  kynningPdf: null,
+  kynningPdf: S + "Keilir-Kynning-Adalfundur-08Des2026.pdf",
   kaflar: [
     { id: "stjorn", heiti: "Skýrsla stjórnar" },
     { id: "ithrottir", heiti: "Íþróttastarf" },
